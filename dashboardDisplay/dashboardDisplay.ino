@@ -34,18 +34,25 @@ const int markerRadius = radius + 20;
 // Calculate the angle between each rectangle
 float angleStep = 180.0 / 25; // Divide the half-circle into 25 segments
 
+// Timing test
+// unsigned long startTime;
+// unsigned long readStart;
+// unsigned long updateStart;
+
 void setup() {
   myGLCD.InitLCD();
   myGLCD.clrScr();
-  myTouch.InitTouch();
-  myTouch.setPrecision(PREC_MEDIUM);
+  // myTouch.InitTouch();
+  // myTouch.setPrecision(PREC_MEDIUM);
 
+  // startTime = millis();
+  // Draw the home screen
   drawHomeScreen();
   currentPage = '0';
   selectedUnit = '0';
 
   // Open serial communications:
-  Serial.begin(19200);
+  Serial.begin(9600);
 }
 
 void loop() {
@@ -54,19 +61,30 @@ void loop() {
     speed = Serial.parseFloat();        // convert speed to float
     Serial.read();                      // Consume the comma
 
-    // Update the display with the new values
     if (currentPage == '0') {
       updateInformation();
     }
   }
-
-  // Home Screen
-  if (currentPage == '0' && myTouch.dataAvailable()) {
-    myTouch.read();
-    x = myTouch.getX();
-    y = myTouch.getY();
-  }
 }
+
+String readSerialMessage() {
+  String message = "";
+  while (Serial.available() > 0) {
+    char c = Serial.read();
+    if (c == '<') {
+      // Start of message
+      message = "";
+    } else if (c == '>') {
+      // End of message
+      return message;
+    } else {
+      // Add character to the message
+      message += c;
+    }
+  }
+  return ""; // Incomplete message
+}
+
 
 void updateInformation() {
   if (batteryCharge != prevBatteryCharge) {
@@ -99,7 +117,7 @@ void updateBattery() {
 
 void updateSpeedometer() {
   // Display the current speed inside the circle
-  myGLCD.setColor(0, 0, 0); // Grey
+  myGLCD.setColor(0, 0, 0); // Black
   myGLCD.setFont(SevenSegNumFont);
 // //  myGLCD.print("888", centerX - 51, centerY + 35);
 //  myGLCD.fillRect(centerX - 51, centerY + 35, centerX + 51, centerY + 85);
