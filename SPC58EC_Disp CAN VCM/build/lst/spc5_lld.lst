@@ -1,4 +1,4 @@
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cci6Mmdz.s 			page 1
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cceM8RY5.s 			page 1
 
 
    1              		.file	"spc5_lld.c"
@@ -58,7 +58,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cci6Mmdz.s 			page 1
   55 002c 00000000 		.4byte	.LASF0
   56 0030 02       		.uleb128 0x2
   57 0031 01       		.byte	0x1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cci6Mmdz.s 			page 2
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cceM8RY5.s 			page 2
 
 
   58 0032 08       		.byte	0x8
@@ -118,7 +118,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cci6Mmdz.s 			page 1
  112 0003 25       		.uleb128 0x25
  113 0004 0E       		.uleb128 0xe
  114 0005 13       		.uleb128 0x13
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cci6Mmdz.s 			page 3
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cceM8RY5.s 			page 3
 
 
  115 0006 0B       		.uleb128 0xb
@@ -178,7 +178,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cci6Mmdz.s 			page 1
  169 003c 40       		.uleb128 0x40
  170 003d 06       		.uleb128 0x6
  171 003e 9642     		.uleb128 0x2116
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cci6Mmdz.s 			page 4
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cceM8RY5.s 			page 4
 
 
  172 0040 0C       		.uleb128 0xc
@@ -238,7 +238,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cci6Mmdz.s 			page 1
  219              	.LASF5:
  220 000d 6C6F6E67 		.string	"long unsigned int"
  220      20756E73 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cci6Mmdz.s 			page 5
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cceM8RY5.s 			page 5
 
 
  220      69676E65 
@@ -254,73 +254,73 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cci6Mmdz.s 			page 1
  224      7369676E 
  224      65642069 
  224      6E7400
- 225              	.LASF10:
- 226 003e 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
- 226      4320342E 
- 226      392E3420 
- 226      32303136 
- 226      30373236 
- 227 007a 75696C64 		.ascii	"uild.sh"
- 227      2E7368
- 228 0081 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
- 228      3D676438 
- 228      62366332 
- 228      3020733D 
- 228      46343934 
- 229              	.LASF11:
- 230 0182 2E2F636F 		.string	"./components/spc58ecxx_low_level_drivers_component_rla/lib/src/spc5_lld.c"
- 230      6D706F6E 
- 230      656E7473 
- 230      2F737063 
- 230      35386563 
- 231              	.LASF13:
- 232 01cc 73706335 		.string	"spc5LLDInit"
- 232      4C4C4449 
- 232      6E697400 
- 233              	.LASF1:
- 234 01d8 756E7369 		.string	"unsigned char"
- 234      676E6564 
- 234      20636861 
- 234      7200
- 235              	.LASF4:
- 236 01e6 6C6F6E67 		.string	"long int"
- 236      20696E74 
- 236      00
- 237              	.LASF9:
- 238 01ef 73697A65 		.string	"sizetype"
- 238      74797065 
+ 225              	.LASF12:
+ 226 003e 433A5C55 		.string	"C:\\Users\\amsb9\\Documents\\GitHub\\vcu\\SPC58EC_Disp CAN VCM"
+ 226      73657273 
+ 226      5C616D73 
+ 226      62395C44 
+ 226      6F63756D 
+ 227              	.LASF10:
+ 228 0077 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
+ 228      4320342E 
+ 228      392E3420 
+ 228      32303136 
+ 228      30373236 
+ 229 00b3 75696C64 		.ascii	"uild.sh"
+ 229      2E7368
+ 230 00ba 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
+ 230      3D676438 
+ 230      62366332 
+ 230      3020733D 
+ 230      46343934 
+ 231              	.LASF11:
+ 232 01bb 2E2F636F 		.string	"./components/spc58ecxx_low_level_drivers_component_rla/lib/src/spc5_lld.c"
+ 232      6D706F6E 
+ 232      656E7473 
+ 232      2F737063 
+ 232      35386563 
+ 233              	.LASF13:
+ 234 0205 73706335 		.string	"spc5LLDInit"
+ 234      4C4C4449 
+ 234      6E697400 
+ 235              	.LASF1:
+ 236 0211 756E7369 		.string	"unsigned char"
+ 236      676E6564 
+ 236      20636861 
+ 236      7200
+ 237              	.LASF4:
+ 238 021f 6C6F6E67 		.string	"long int"
+ 238      20696E74 
  238      00
- 239              	.LASF2:
- 240 01f8 73686F72 		.string	"short int"
- 240      7420696E 
- 240      7400
- 241              	.LASF7:
- 242 0202 6C6F6E67 		.string	"long long unsigned int"
- 242      206C6F6E 
- 242      6720756E 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cci6Mmdz.s 			page 6
+ 239              	.LASF9:
+ 240 0228 73697A65 		.string	"sizetype"
+ 240      74797065 
+ 240      00
+ 241              	.LASF2:
+ 242 0231 73686F72 		.string	"short int"
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cceM8RY5.s 			page 6
 
 
- 242      7369676E 
- 242      65642069 
- 243              	.LASF12:
- 244 0219 433A5C53 		.string	"C:\\SPC5Studio-6.0\\workspace\\SPC58ECxx_RLA CAN Test Application for DiscoveryPlus"
- 244      50433553 
- 244      74756469 
- 244      6F2D362E 
- 244      305C776F 
+ 242      7420696E 
+ 242      7400
+ 243              	.LASF7:
+ 244 023b 6C6F6E67 		.string	"long long unsigned int"
+ 244      206C6F6E 
+ 244      6720756E 
+ 244      7369676E 
+ 244      65642069 
  245              	.LASF6:
- 246 026a 6C6F6E67 		.string	"long long int"
+ 246 0252 6C6F6E67 		.string	"long long int"
  246      206C6F6E 
  246      6720696E 
  246      7400
  247              		.ident	"GCC: (GNU) 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         build.sh rev=gd8b6c20 s=F4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cci6Mmdz.s 			page 7
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cceM8RY5.s 			page 7
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 spc5_lld.c
-C:\Users\amsb9\AppData\Local\Temp\cci6Mmdz.s:10     .text.spc5LLDInit:00000000 spc5LLDInit
+C:\Users\amsb9\AppData\Local\Temp\cceM8RY5.s:10     .text.spc5LLDInit:00000000 spc5LLDInit
 
 UNDEFINED SYMBOLS
 edmaInit

@@ -1,4 +1,4 @@
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 1
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccnjUyRk.s 			page 1
 
 
    1              		.file	"irq.c"
@@ -58,7 +58,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 1
   55              	.LFB3:
   56              		.loc 1 98 0
   57              		.cfi_startproc
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 2
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccnjUyRk.s 			page 2
 
 
   58              		.loc 1 100 0
@@ -118,7 +118,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 1
  112 0053 00000000 		.4byte	.LASF4
  113 0057 03       		.uleb128 0x3
  114 0058 00000000 		.4byte	.LASF6
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 3
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccnjUyRk.s 			page 3
 
 
  115 005c 02       		.byte	0x2
@@ -178,7 +178,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 1
  169 00c5 00000000 		.4byte	.LFE3
  170 00c9 02       		.byte	0x2
  171 00ca 71       		.byte	0x71
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 4
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccnjUyRk.s 			page 4
 
 
  172 00cb 00       		.sleb128 0
@@ -238,7 +238,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 1
  226 0023 03       		.uleb128 0x3
  227 0024 0E       		.uleb128 0xe
  228 0025 3A       		.uleb128 0x3a
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 5
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccnjUyRk.s 			page 5
 
 
  229 0026 0B       		.uleb128 0xb
@@ -298,7 +298,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 1
  283 005d 11       		.uleb128 0x11
  284 005e 01       		.uleb128 0x1
  285 005f 12       		.uleb128 0x12
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 6
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccnjUyRk.s 			page 6
 
 
  286 0060 01       		.uleb128 0x1
@@ -358,7 +358,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 1
  340 0016 71       		.byte	0x71
  341 0017 08       		.sleb128 8
  342 0018 00000000 		.4byte	.LCFI1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 7
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccnjUyRk.s 			page 7
 
 
  343 001c 00000000 		.4byte	.LFE2
@@ -418,7 +418,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 1
  381      3D676438 
  381      62366332 
  381      3020733D 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 8
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccnjUyRk.s 			page 8
 
 
  381      46343934 
@@ -448,68 +448,68 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 1
  391 01ca 5F5F7569 		.string	"__uint8_t"
  391      6E74385F 
  391      7400
- 392              	.LASF18:
- 393 01d4 433A5C53 		.string	"C:\\SPC5Studio-6.0\\workspace\\SPC58ECxx_RLA CAN Test Application for DiscoveryPlus"
- 393      50433553 
- 393      74756469 
- 393      6F2D362E 
- 393      305C776F 
- 394              	.LASF14:
- 395 0225 69727149 		.string	"irqInit"
- 395      6E697400 
- 396              	.LASF11:
- 397 022d 75696E74 		.string	"uint8_t"
- 397      385F7400 
- 398              	.LASF1:
- 399 0235 756E7369 		.string	"unsigned char"
- 399      676E6564 
- 399      20636861 
- 399      7200
- 400              	.LASF12:
- 401 0243 75696E74 		.string	"uint32_t"
- 401      33325F74 
+ 392              	.LASF14:
+ 393 01d4 69727149 		.string	"irqInit"
+ 393      6E697400 
+ 394              	.LASF11:
+ 395 01dc 75696E74 		.string	"uint8_t"
+ 395      385F7400 
+ 396              	.LASF1:
+ 397 01e4 756E7369 		.string	"unsigned char"
+ 397      676E6564 
+ 397      20636861 
+ 397      7200
+ 398              	.LASF12:
+ 399 01f2 75696E74 		.string	"uint32_t"
+ 399      33325F74 
+ 399      00
+ 400              	.LASF4:
+ 401 01fb 6C6F6E67 		.string	"long int"
+ 401      20696E74 
  401      00
- 402              	.LASF4:
- 403 024c 6C6F6E67 		.string	"long int"
- 403      20696E74 
+ 402              	.LASF19:
+ 403 0204 5F766563 		.string	"_vectors"
+ 403      746F7273 
  403      00
- 404              	.LASF19:
- 405 0255 5F766563 		.string	"_vectors"
- 405      746F7273 
- 405      00
- 406              	.LASF3:
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 9
+ 404              	.LASF3:
+ 405 020d 73686F72 		.string	"short unsigned int"
+ 405      7420756E 
+ 405      7369676E 
+ 405      65642069 
+ 405      6E7400
+ 406              	.LASF0:
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccnjUyRk.s 			page 9
 
 
- 407 025e 73686F72 		.string	"short unsigned int"
- 407      7420756E 
- 407      7369676E 
- 407      65642069 
- 407      6E7400
- 408              	.LASF0:
- 409 0271 7369676E 		.string	"signed char"
- 409      65642063 
- 409      68617200 
- 410              	.LASF15:
- 411 027d 69727153 		.string	"irqSysHalt"
- 411      79734861 
- 411      6C7400
+ 407 0220 7369676E 		.string	"signed char"
+ 407      65642063 
+ 407      68617200 
+ 408              	.LASF15:
+ 409 022c 69727153 		.string	"irqSysHalt"
+ 409      79734861 
+ 409      6C7400
+ 410              	.LASF18:
+ 411 0237 433A5C55 		.string	"C:\\Users\\amsb9\\Documents\\GitHub\\vcu\\SPC58EC_Disp CAN VCM"
+ 411      73657273 
+ 411      5C616D73 
+ 411      62395C44 
+ 411      6F63756D 
  412              	.LASF2:
- 413 0288 73686F72 		.string	"short int"
+ 413 0270 73686F72 		.string	"short int"
  413      7420696E 
  413      7400
  414              	.LASF13:
- 415 0292 73697A65 		.string	"sizetype"
+ 415 027a 73697A65 		.string	"sizetype"
  415      74797065 
  415      00
  416              		.ident	"GCC: (GNU) 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         build.sh rev=gd8b6c20 s=F4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s 			page 10
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccnjUyRk.s 			page 10
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 irq.c
-C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s:10     .text.irqInit:00000000 irqInit
-C:\Users\amsb9\AppData\Local\Temp\cc6bZi6B.s:54     .text.irqSysHalt:00000000 irqSysHalt
+C:\Users\amsb9\AppData\Local\Temp\ccnjUyRk.s:10     .text.irqInit:00000000 irqInit
+C:\Users\amsb9\AppData\Local\Temp\ccnjUyRk.s:54     .text.irqSysHalt:00000000 irqSysHalt
 
 UNDEFINED SYMBOLS
 irq_cfg_init

@@ -1,4 +1,4 @@
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 1
 
 
    1              		.file	"cache.c"
@@ -58,7 +58,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
   55 004a 9871     		se_stb %r7,8(%r1)
   56              	.L3:
   57              		.loc 1 126 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 2
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 2
 
 
   58 004c 30E1002C 		e_lbz %r7,44(%r1)
@@ -118,7 +118,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  112 00c0 7CE00026 		mfcr %r7
  113 00c4 74E7E007 		e_rlwinm %r7,%r7,28,0xf0000000
  114 00c8 7CE80120 		mtcrf 128,%r7
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 3
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 3
 
 
  115 00cc 7A02000E 		e_bne %cr0,.L8
@@ -178,7 +178,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  169 0138 7CE80120 		mtcrf 128,%r7
  170 013c 7A02000E 		e_bne %cr0,.L13
  171              		.loc 1 141 0 is_stmt 0 discriminator 1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 4
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 4
 
 
  172              	 # 141 "./components/spc58ecxx_platform_component_rla/lib/src/cache.c" 1
@@ -238,7 +238,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  226 01a2 C771     		se_lwz %r7,28(%r1)
  227 01a4 2A07     		se_cmpi %r7,0
  228 01a6 7F800020 		e_mcrf %cr7,%cr0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 5
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 5
 
 
  229 01aa 7CE00026 		mfcr %r7
@@ -298,7 +298,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  283 0214 00C7     		se_extzb %r7
  284 0216 7F863840 		cmpl %cr7,%r6,%r7
  285 021a 7CE00026 		mfcr %r7
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 6
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 6
 
 
  286 021e 74E7E007 		e_rlwinm %r7,%r7,28,0xf0000000
@@ -358,7 +358,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  340              	.LCFI1:
  341              		.cfi_def_cfa_offset 0
  342 0298 0004     		se_blr
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 7
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 7
 
 
  343              		.cfi_endproc
@@ -418,7 +418,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  397 0054 C271     		se_lwz %r7,8(%r1)
  398              	 # 177 "./components/spc58ecxx_platform_component_rla/lib/src/cache.c" 1
  399 0056 7CF3FBA6 		mtspr 1011, %r7
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 8
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 8
 
 
  400              	 # 0 "" 2
@@ -478,7 +478,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  454 0032 C271     		se_lwz %r7,8(%r1)
  455 0034 61F7     		se_bclri %r7,31
  456 0036 D271     		se_stw %r7,8(%r1)
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 9
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 9
 
 
  457              		.loc 1 188 0
@@ -538,7 +538,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  511 0024 78000001 		e_bl cache_get_cfg
  512 0028 0137     		se_mr %r7,%r3
  513 002a 2A07     		se_cmpi %r7,0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 10
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 10
 
 
  514 002c 7F800020 		e_mcrf %cr7,%cr0
@@ -598,7 +598,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  568 000a 4807     		se_li %r7,0
  569 000c D271     		se_stw %r7,8(%r1)
  570              		.loc 1 217 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 11
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 11
 
 
  571 000e C631     		se_lwz %r3,24(%r1)
@@ -658,7 +658,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  625              		.globl cache_enable
  626              		.type	cache_enable, @function
  627              	cache_enable:
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 12
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 12
 
 
  628              	.LFB5:
@@ -718,7 +718,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  682 0066 4814     		se_li %r4,1
  683 0068 78000001 		e_bl idc_enable
  684 006c 7800000C 		e_b .L50
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 13
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 13
 
 
  685              	.L49:
@@ -778,7 +778,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  739              	.L52:
  740              		.loc 1 276 0
  741 0036 70E00201 		e_li %r7,513
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 14
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 14
 
 
  742              	 # 276 "./components/spc58ecxx_platform_component_rla/lib/src/cache.c" 1
@@ -838,7 +838,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  796              		.type	cache_disable, @function
  797              	cache_disable:
  798              	.LFB7:
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 15
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 15
 
 
  799              		.loc 1 297 0
@@ -898,7 +898,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  853 005c 21F1     		se_addi %r1,32
  854              	.LCFI15:
  855              		.cfi_def_cfa_offset 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 16
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 16
 
 
  856 005e 0004     		se_blr
@@ -958,7 +958,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  910              		.loc 1 337 0
  911 0052 C271     		se_lwz %r7,8(%r1)
  912 0054 74E7057F 		e_rlwinm %r7,%r7,0,21,31
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 17
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 17
 
 
  913 0058 D271     		se_stw %r7,8(%r1)
@@ -1018,7 +1018,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  967 0034 70E00201 		e_li %r7,513
  968              	 # 360 "./components/spc58ecxx_platform_component_rla/lib/src/cache.c" 1
  969 0038 7CF5FBA6 		mtspr 1013, %r7
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 18
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 18
 
 
  970              	 # 0 "" 2
@@ -1078,7 +1078,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1024 001a 7F800020 		e_mcrf %cr7,%cr0
  1025 001e 7CE00026 		mfcr %r7
  1026 0022 74E7E007 		e_rlwinm %r7,%r7,28,0xf0000000
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 19
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 19
 
 
  1027 0026 7CE80120 		mtcrf 128,%r7
@@ -1138,7 +1138,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1081              	.LCFI22:
  1082              		.cfi_def_cfa_offset 32
  1083 0004 D631     		se_stw %r3,24(%r1)
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 20
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 20
 
 
  1084 0006 0147     		se_mr %r7,%r4
@@ -1198,7 +1198,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1138 0060 0476     		se_add %r6,%r7
  1139 0062 C271     		se_lwz %r7,8(%r1)
  1140 0064 7F863840 		cmpl %cr7,%r6,%r7
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 21
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 21
 
 
  1141 0068 7CE00026 		mfcr %r7
@@ -1258,7 +1258,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1195 004a 00000000 		.4byte	.LASF4
  1196 004e 02       		.byte	0x2
  1197 004f 2B       		.byte	0x2b
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 22
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 22
 
 
  1198 0050 00000054 		.4byte	0x54
@@ -1318,7 +1318,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1252 00b9 06       		.uleb128 0x6
  1253 00ba 00000000 		.4byte	.LASF15
  1254 00be 00       		.sleb128 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 23
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 23
 
 
  1255 00bf 06       		.uleb128 0x6
@@ -1378,7 +1378,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1309 012b 00000000 		.4byte	.LLST0
  1310 012f 01       		.byte	0x1
  1311 0130 000001BD 		.4byte	0x1bd
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 24
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 24
 
 
  1312 0134 08       		.uleb128 0x8
@@ -1438,7 +1438,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1366 0190 91       		.byte	0x91
  1367 0191 60       		.sleb128 -32
  1368 0192 0A       		.uleb128 0xa
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 25
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 25
 
 
  1369 0193 73707200 		.string	"spr"
@@ -1498,7 +1498,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1423 01f9 00000089 		.4byte	0x89
  1424 01fd 02       		.byte	0x2
  1425 01fe 91       		.byte	0x91
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 26
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 26
 
 
  1426 01ff 68       		.sleb128 -24
@@ -1558,7 +1558,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1480 026b 01       		.byte	0x1
  1481 026c 00000089 		.4byte	0x89
  1482 0270 00000000 		.4byte	.LFB4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 27
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 27
 
 
  1483 0274 00000000 		.4byte	.LFE4
@@ -1618,7 +1618,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1537 02e0 010E     		.2byte	0x10e
  1538 02e2 01       		.byte	0x1
  1539 02e3 0000010C 		.4byte	0x10c
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 28
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 28
 
 
  1540 02e7 00000000 		.4byte	.LFB6
@@ -1678,7 +1678,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1594 035c 0000010C 		.4byte	0x10c
  1595 0360 02       		.byte	0x2
  1596 0361 91       		.byte	0x91
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 29
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 29
 
 
  1597 0362 68       		.sleb128 -24
@@ -1738,7 +1738,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1651 03d6 0163     		.2byte	0x163
  1652 03d8 0000010C 		.4byte	0x10c
  1653 03dc 02       		.byte	0x2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 30
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 30
 
 
  1654 03dd 91       		.byte	0x91
@@ -1798,7 +1798,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1708 0446 0000010C 		.4byte	0x10c
  1709 044a 00000000 		.4byte	.LFB11
  1710 044e 00000000 		.4byte	.LFE11
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 31
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 31
 
 
  1711 0452 00000000 		.4byte	.LLST11
@@ -1858,7 +1858,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1765 0010 01       		.uleb128 0x1
  1766 0011 10       		.uleb128 0x10
  1767 0012 06       		.uleb128 0x6
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 32
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 32
 
 
  1768 0013 00       		.byte	0
@@ -1918,7 +1918,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1822 0049 0E       		.uleb128 0xe
  1823 004a 1C       		.uleb128 0x1c
  1824 004b 0D       		.uleb128 0xd
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 33
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 33
 
 
  1825 004c 00       		.byte	0
@@ -1978,7 +1978,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1879 0083 0A       		.uleb128 0xa
  1880 0084 00       		.byte	0
  1881 0085 00       		.byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 34
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 34
 
 
  1882 0086 0A       		.uleb128 0xa
@@ -2038,7 +2038,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1936 00bd 2E       		.uleb128 0x2e
  1937 00be 01       		.byte	0x1
  1938 00bf 03       		.uleb128 0x3
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 35
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 35
 
 
  1939 00c0 0E       		.uleb128 0xe
@@ -2098,7 +2098,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  1993 00f8 0E       		.uleb128 0xe
  1994 00f9 3A       		.uleb128 0x3a
  1995 00fa 0B       		.uleb128 0xb
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 36
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 36
 
 
  1996 00fb 3B       		.uleb128 0x3b
@@ -2158,7 +2158,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  2050 0132 0E       		.uleb128 0xe
  2051 0133 3A       		.uleb128 0x3a
  2052 0134 0B       		.uleb128 0xb
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 37
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 37
 
 
  2053 0135 3B       		.uleb128 0x3b
@@ -2218,7 +2218,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  2107 016c 9742     		.uleb128 0x2117
  2108 016e 0C       		.uleb128 0xc
  2109 016f 00       		.byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 38
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 38
 
 
  2110 0170 00       		.byte	0
@@ -2278,7 +2278,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  2164 007a 71       		.byte	0x71
  2165 007b 00       		.sleb128 0
  2166 007c 00000000 		.4byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 39
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 39
 
 
  2167 0080 00000000 		.4byte	0
@@ -2338,7 +2338,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  2221 0104 00000000 		.4byte	0
  2222              	.LLST6:
  2223 0108 00000000 		.4byte	.LFB6
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 40
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 40
 
 
  2224 010c 00000000 		.4byte	.LCFI12
@@ -2398,7 +2398,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  2278 0190 00000000 		.4byte	.LCFI18
  2279 0194 0002     		.2byte	0x2
  2280 0196 71       		.byte	0x71
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 41
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 41
 
 
  2281 0197 00       		.sleb128 0
@@ -2458,7 +2458,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  2335 000b 00       		.byte	0
  2336 000c 0000     		.2byte	0
  2337 000e 0000     		.2byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 42
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 42
 
 
  2338 0010 00000000 		.4byte	.LFB0
@@ -2518,7 +2518,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  2392              		.section	.debug_line,"",@progbits
  2393              	.Ldebug_line0:
  2394 0000 000003D9 		.section	.debug_str,"MS",@progbits,1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 43
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 43
 
 
  2394      00020000 
@@ -2535,261 +2535,261 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 1
  2400 000a 63616368 		.string	"cache_cfg_t"
  2400      655F6366 
  2400      675F7400 
- 2401              	.LASF36:
- 2402 0016 63616368 		.string	"cache_get_status"
- 2402      655F6765 
- 2402      745F7374 
- 2402      61747573 
- 2402      00
- 2403              	.LASF2:
- 2404 0027 73686F72 		.string	"short int"
- 2404      7420696E 
- 2404      7400
- 2405              	.LASF25:
- 2406 0031 63747970 		.string	"ctype"
- 2406      6500
- 2407              	.LASF7:
- 2408 0037 5F5F7569 		.string	"__uint32_t"
- 2408      6E743332 
- 2408      5F7400
- 2409              	.LASF4:
- 2410 0042 5F5F7569 		.string	"__uint16_t"
- 2410      6E743136 
+ 2401              	.LASF50:
+ 2402 0016 433A5C55 		.string	"C:\\Users\\amsb9\\Documents\\GitHub\\vcu\\SPC58EC_Disp CAN VCM"
+ 2402      73657273 
+ 2402      5C616D73 
+ 2402      62395C44 
+ 2402      6F63756D 
+ 2403              	.LASF36:
+ 2404 004f 63616368 		.string	"cache_get_status"
+ 2404      655F6765 
+ 2404      745F7374 
+ 2404      61747573 
+ 2404      00
+ 2405              	.LASF2:
+ 2406 0060 73686F72 		.string	"short int"
+ 2406      7420696E 
+ 2406      7400
+ 2407              	.LASF25:
+ 2408 006a 63747970 		.string	"ctype"
+ 2408      6500
+ 2409              	.LASF7:
+ 2410 0070 5F5F7569 		.string	"__uint32_t"
+ 2410      6E743332 
  2410      5F7400
- 2411              	.LASF22:
- 2412 004d 49434443 		.string	"ICDC_ERROR_UNAVAILABLE"
- 2412      5F455252 
- 2412      4F525F55 
- 2412      4E415641 
- 2412      494C4142 
- 2413              	.LASF12:
- 2414 0064 75696E74 		.string	"uint8_t"
- 2414      385F7400 
- 2415              	.LASF40:
- 2416 006c 63616368 		.string	"cache_disable"
- 2416      655F6469 
- 2416      7361626C 
- 2416      6500
- 2417              	.LASF33:
- 2418 007a 6964635F 		.string	"idc_disable"
- 2418      64697361 
- 2418      626C6500 
- 2419              	.LASF49:
- 2420 0086 2E2F636F 		.string	"./components/spc58ecxx_platform_component_rla/lib/src/cache.c"
- 2420      6D706F6E 
- 2420      656E7473 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 44
+ 2411              	.LASF4:
+ 2412 007b 5F5F7569 		.string	"__uint16_t"
+ 2412      6E743136 
+ 2412      5F7400
+ 2413              	.LASF22:
+ 2414 0086 49434443 		.string	"ICDC_ERROR_UNAVAILABLE"
+ 2414      5F455252 
+ 2414      4F525F55 
+ 2414      4E415641 
+ 2414      494C4142 
+ 2415              	.LASF12:
+ 2416 009d 75696E74 		.string	"uint8_t"
+ 2416      385F7400 
+ 2417              	.LASF40:
+ 2418 00a5 63616368 		.string	"cache_disable"
+ 2418      655F6469 
+ 2418      7361626C 
+ 2418      6500
+ 2419              	.LASF33:
+ 2420 00b3 6964635F 		.string	"idc_disable"
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 44
 
 
- 2420      2F737063 
- 2420      35386563 
- 2421              	.LASF43:
- 2422 00c4 63616368 		.string	"cache_invalidate"
- 2422      655F696E 
- 2422      76616C69 
- 2422      64617465 
- 2422      00
- 2423              	.LASF9:
- 2424 00d5 6C6F6E67 		.string	"long long int"
- 2424      206C6F6E 
- 2424      6720696E 
- 2424      7400
- 2425              	.LASF19:
- 2426 00e3 44435F44 		.string	"DC_DCSIZE"
- 2426      4353495A 
- 2426      4500
- 2427              	.LASF17:
- 2428 00ed 63616368 		.string	"cache_type_t"
- 2428      655F7479 
- 2428      70655F74 
- 2428      00
- 2429              	.LASF6:
- 2430 00fa 6C6F6E67 		.string	"long int"
- 2430      20696E74 
+ 2420      64697361 
+ 2420      626C6500 
+ 2421              	.LASF49:
+ 2422 00bf 2E2F636F 		.string	"./components/spc58ecxx_platform_component_rla/lib/src/cache.c"
+ 2422      6D706F6E 
+ 2422      656E7473 
+ 2422      2F737063 
+ 2422      35386563 
+ 2423              	.LASF43:
+ 2424 00fd 63616368 		.string	"cache_invalidate"
+ 2424      655F696E 
+ 2424      76616C69 
+ 2424      64617465 
+ 2424      00
+ 2425              	.LASF9:
+ 2426 010e 6C6F6E67 		.string	"long long int"
+ 2426      206C6F6E 
+ 2426      6720696E 
+ 2426      7400
+ 2427              	.LASF19:
+ 2428 011c 44435F44 		.string	"DC_DCSIZE"
+ 2428      4353495A 
+ 2428      4500
+ 2429              	.LASF17:
+ 2430 0126 63616368 		.string	"cache_type_t"
+ 2430      655F7479 
+ 2430      70655F74 
  2430      00
- 2431              	.LASF42:
- 2432 0103 63636667 		.string	"ccfg"
+ 2431              	.LASF6:
+ 2432 0133 6C6F6E67 		.string	"long int"
+ 2432      20696E74 
  2432      00
- 2433              	.LASF28:
- 2434 0108 696E765F 		.string	"inv_val"
- 2434      76616C00 
- 2435              	.LASF3:
- 2436 0110 5F5F7569 		.string	"__uint8_t"
- 2436      6E74385F 
- 2436      7400
- 2437              	.LASF37:
- 2438 011a 63616368 		.string	"cache_enable"
- 2438      655F656E 
- 2438      61626C65 
- 2438      00
- 2439              	.LASF47:
- 2440 0127 63616464 		.string	"caddr"
- 2440      7200
- 2441              	.LASF1:
- 2442 012d 756E7369 		.string	"unsigned char"
- 2442      676E6564 
- 2442      20636861 
+ 2433              	.LASF42:
+ 2434 013c 63636667 		.string	"ccfg"
+ 2434      00
+ 2435              	.LASF28:
+ 2436 0141 696E765F 		.string	"inv_val"
+ 2436      76616C00 
+ 2437              	.LASF3:
+ 2438 0149 5F5F7569 		.string	"__uint8_t"
+ 2438      6E74385F 
+ 2438      7400
+ 2439              	.LASF37:
+ 2440 0153 63616368 		.string	"cache_enable"
+ 2440      655F656E 
+ 2440      61626C65 
+ 2440      00
+ 2441              	.LASF47:
+ 2442 0160 63616464 		.string	"caddr"
  2442      7200
- 2443              	.LASF24:
- 2444 013b 63616368 		.string	"cache_result_t"
- 2444      655F7265 
- 2444      73756C74 
- 2444      5F7400
- 2445              	.LASF0:
- 2446 014a 7369676E 		.string	"signed char"
- 2446      65642063 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 45
+ 2443              	.LASF1:
+ 2444 0166 756E7369 		.string	"unsigned char"
+ 2444      676E6564 
+ 2444      20636861 
+ 2444      7200
+ 2445              	.LASF24:
+ 2446 0174 63616368 		.string	"cache_result_t"
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 45
 
 
- 2446      68617200 
- 2447              	.LASF10:
- 2448 0156 6C6F6E67 		.string	"long long unsigned int"
- 2448      206C6F6E 
- 2448      6720756E 
- 2448      7369676E 
- 2448      65642069 
- 2449              	.LASF41:
- 2450 016d 63616368 		.string	"cache_get_cfg"
- 2450      655F6765 
- 2450      745F6366 
- 2450      6700
- 2451              	.LASF14:
- 2452 017b 75696E74 		.string	"uint32_t"
- 2452      33325F74 
- 2452      00
- 2453              	.LASF11:
- 2454 0184 756E7369 		.string	"unsigned int"
- 2454      676E6564 
- 2454      20696E74 
+ 2446      655F7265 
+ 2446      73756C74 
+ 2446      5F7400
+ 2447              	.LASF0:
+ 2448 0183 7369676E 		.string	"signed char"
+ 2448      65642063 
+ 2448      68617200 
+ 2449              	.LASF10:
+ 2450 018f 6C6F6E67 		.string	"long long unsigned int"
+ 2450      206C6F6E 
+ 2450      6720756E 
+ 2450      7369676E 
+ 2450      65642069 
+ 2451              	.LASF41:
+ 2452 01a6 63616368 		.string	"cache_get_cfg"
+ 2452      655F6765 
+ 2452      745F6366 
+ 2452      6700
+ 2453              	.LASF14:
+ 2454 01b4 75696E74 		.string	"uint32_t"
+ 2454      33325F74 
  2454      00
- 2455              	.LASF31:
- 2456 0191 63726573 		.string	"cres"
+ 2455              	.LASF11:
+ 2456 01bd 756E7369 		.string	"unsigned int"
+ 2456      676E6564 
+ 2456      20696E74 
  2456      00
- 2457              	.LASF13:
- 2458 0196 75696E74 		.string	"uint16_t"
- 2458      31365F74 
+ 2457              	.LASF31:
+ 2458 01ca 63726573 		.string	"cres"
  2458      00
- 2459              	.LASF16:
- 2460 019f 49435F54 		.string	"IC_TYPE"
- 2460      59504500 
- 2461              	.LASF5:
- 2462 01a7 73686F72 		.string	"short unsigned int"
- 2462      7420756E 
- 2462      7369676E 
- 2462      65642069 
- 2462      6E7400
- 2463              	.LASF26:
- 2464 01ba 73617665 		.string	"savectx"
- 2464      63747800 
- 2465              	.LASF34:
- 2466 01c2 6964635F 		.string	"idc_invalidate"
- 2466      696E7661 
- 2466      6C696461 
- 2466      746500
- 2467              	.LASF18:
- 2468 01d1 49435F49 		.string	"IC_ICSIZE"
- 2468      4353495A 
- 2468      4500
- 2469              	.LASF29:
- 2470 01db 61626F5F 		.string	"abo_val"
- 2470      76616C00 
- 2471              	.LASF30:
- 2472 01e3 63636163 		.string	"ccache"
- 2472      686500
- 2473              	.LASF27:
- 2474 01ea 73657473 		.string	"sets"
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 46
+ 2459              	.LASF13:
+ 2460 01cf 75696E74 		.string	"uint16_t"
+ 2460      31365F74 
+ 2460      00
+ 2461              	.LASF16:
+ 2462 01d8 49435F54 		.string	"IC_TYPE"
+ 2462      59504500 
+ 2463              	.LASF5:
+ 2464 01e0 73686F72 		.string	"short unsigned int"
+ 2464      7420756E 
+ 2464      7369676E 
+ 2464      65642069 
+ 2464      6E7400
+ 2465              	.LASF26:
+ 2466 01f3 73617665 		.string	"savectx"
+ 2466      63747800 
+ 2467              	.LASF34:
+ 2468 01fb 6964635F 		.string	"idc_invalidate"
+ 2468      696E7661 
+ 2468      6C696461 
+ 2468      746500
+ 2469              	.LASF18:
+ 2470 020a 49435F49 		.string	"IC_ICSIZE"
+ 2470      4353495A 
+ 2470      4500
+ 2471              	.LASF29:
+ 2472 0214 61626F5F 		.string	"abo_val"
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 46
 
 
- 2474      00
- 2475              	.LASF35:
- 2476 01ef 6964635F 		.string	"idc_exist"
- 2476      65786973 
- 2476      7400
- 2477              	.LASF8:
- 2478 01f9 6C6F6E67 		.string	"long unsigned int"
- 2478      20756E73 
- 2478      69676E65 
- 2478      6420696E 
+ 2472      76616C00 
+ 2473              	.LASF30:
+ 2474 021c 63636163 		.string	"ccache"
+ 2474      686500
+ 2475              	.LASF27:
+ 2476 0223 73657473 		.string	"sets"
+ 2476      00
+ 2477              	.LASF35:
+ 2478 0228 6964635F 		.string	"idc_exist"
+ 2478      65786973 
  2478      7400
- 2479              	.LASF50:
- 2480 020b 433A5C53 		.string	"C:\\SPC5Studio-6.0\\workspace\\SPC58ECxx_RLA CAN Test Application for DiscoveryPlus"
- 2480      50433553 
- 2480      74756469 
- 2480      6F2D362E 
- 2480      305C776F 
+ 2479              	.LASF8:
+ 2480 0232 6C6F6E67 		.string	"long unsigned int"
+ 2480      20756E73 
+ 2480      69676E65 
+ 2480      6420696E 
+ 2480      7400
  2481              	.LASF21:
- 2482 025c 49434443 		.string	"ICDC_NO_ERROR"
+ 2482 0244 49434443 		.string	"ICDC_NO_ERROR"
  2482      5F4E4F5F 
  2482      4552524F 
  2482      5200
  2483              	.LASF46:
- 2484 026a 73697A65 		.string	"size"
+ 2484 0252 73697A65 		.string	"size"
  2484      00
  2485              	.LASF44:
- 2486 026f 63616368 		.string	"cache_flush_range"
+ 2486 0257 63616368 		.string	"cache_flush_range"
  2486      655F666C 
  2486      7573685F 
  2486      72616E67 
  2486      6500
  2487              	.LASF23:
- 2488 0281 49434443 		.string	"ICDC_ERROR_ABORTED"
+ 2488 0269 49434443 		.string	"ICDC_ERROR_ABORTED"
  2488      5F455252 
  2488      4F525F41 
  2488      424F5254 
  2488      454400
  2489              	.LASF15:
- 2490 0294 44435F54 		.string	"DC_TYPE"
+ 2490 027c 44435F54 		.string	"DC_TYPE"
  2490      59504500 
  2491              	.LASF51:
- 2492 029c 63616368 		.string	"cache_invalidate_range"
+ 2492 0284 63616368 		.string	"cache_invalidate_range"
  2492      655F696E 
  2492      76616C69 
  2492      64617465 
  2492      5F72616E 
  2493              	.LASF38:
- 2494 02b3 63616368 		.string	"cache_set_control"
+ 2494 029b 63616368 		.string	"cache_set_control"
  2494      655F7365 
  2494      745F636F 
  2494      6E74726F 
  2494      6C00
  2495              	.LASF48:
- 2496 02c5 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
+ 2496 02ad 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
  2496      4320342E 
  2496      392E3420 
  2496      32303136 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 47
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 47
 
 
  2496      30373236 
- 2497 0301 75696C64 		.ascii	"uild.sh"
+ 2497 02e9 75696C64 		.ascii	"uild.sh"
  2497      2E7368
- 2498 0308 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
+ 2498 02f0 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
  2498      3D676438 
  2498      62366332 
  2498      3020733D 
  2498      46343934 
  2499              	.LASF32:
- 2500 0409 6964635F 		.string	"idc_enable"
+ 2500 03f1 6964635F 		.string	"idc_enable"
  2500      656E6162 
  2500      6C6500
  2501              		.ident	"GCC: (GNU) 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         build.sh rev=gd8b6c20 s=F4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s 			page 48
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s 			page 48
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 cache.c
-C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s:9      .text.idc_invalidate:00000000 idc_invalidate
-C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s:350    .text.idc_enable:00000000 idc_enable
-C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s:421    .text.idc_disable:00000000 idc_disable
-C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s:490    .text.idc_exist:00000000 idc_exist
-C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s:865    .text.cache_get_cfg:00000000 cache_get_cfg
-C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s:556    .text.cache_get_status:00000000 cache_get_status
-C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s:627    .text.cache_enable:00000000 cache_enable
-C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s:710    .text.cache_set_control:00000000 cache_set_control
-C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s:797    .text.cache_disable:00000000 cache_disable
-C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s:937    .text.cache_invalidate:00000000 cache_invalidate
-C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s:1002   .text.cache_flush_range:00000000 cache_flush_range
-C:\Users\amsb9\AppData\Local\Temp\cciafOaw.s:1076   .text.cache_invalidate_range:00000000 cache_invalidate_range
+C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s:9      .text.idc_invalidate:00000000 idc_invalidate
+C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s:350    .text.idc_enable:00000000 idc_enable
+C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s:421    .text.idc_disable:00000000 idc_disable
+C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s:490    .text.idc_exist:00000000 idc_exist
+C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s:865    .text.cache_get_cfg:00000000 cache_get_cfg
+C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s:556    .text.cache_get_status:00000000 cache_get_status
+C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s:627    .text.cache_enable:00000000 cache_enable
+C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s:710    .text.cache_set_control:00000000 cache_set_control
+C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s:797    .text.cache_disable:00000000 cache_disable
+C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s:937    .text.cache_invalidate:00000000 cache_invalidate
+C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s:1002   .text.cache_flush_range:00000000 cache_flush_range
+C:\Users\amsb9\AppData\Local\Temp\ccNgEOvh.s:1076   .text.cache_invalidate_range:00000000 cache_invalidate_range
 
 NO UNDEFINED SYMBOLS

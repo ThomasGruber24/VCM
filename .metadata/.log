@@ -9901,3 +9901,69 @@ java.lang.RuntimeException
 
 !ENTRY org.eclipse.cdt.core 1 0 2024-03-05 18:49:19.703
 !MESSAGE Indexed 'SPC58EC_Disp CAN VCM' (59 sources, 90 headers) in 1.52 sec: 18,543 declarations; 20,110 references; 5 unresolved inclusions; 1 syntax errors; 657 unresolved names (1.7%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2024-03-05 18:58:35.182
+!MESSAGE Indexed 'SPC58EC_Disp CAN VCM' (59 sources, 90 headers) in 1.18 sec: 18,543 declarations; 20,110 references; 5 unresolved inclusions; 1 syntax errors; 657 unresolved names (1.7%)
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:06:33.494
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:06:33.494
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.cdt.core 1 0 2024-03-05 19:10:50.395
+!MESSAGE Indexed 'SPC58EC_Disp CAN VCM' (59 sources, 90 headers) in 1.14 sec: 18,552 declarations; 20,023 references; 5 unresolved inclusions; 1 syntax errors; 670 unresolved names (1.7%)
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:11:20.635
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:11:20.635
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:18:05.663
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:18:05.670
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:20:48.717
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:20:48.717
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:21:13.310
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:21:13.318
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:22:09.520
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:22:09.520
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:25:10.262
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:25:10.266
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:27:29.695
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:27:29.695
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:28:28.616
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:28:28.616
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:33:01.471
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.
+
+!ENTRY org.eclipse.core.filebuffers 4 0 2024-03-05 19:33:01.471
+!MESSAGE The content type with id "org.eclipse.cdt.make.core.makefile" specified in the extension point does not exist.

@@ -1,4 +1,4 @@
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 1
 
 
    1              		.file	"osal.c"
@@ -58,7 +58,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
   55 0010 68F7     		se_srwi %r7,15
   56 0012 2E17     		se_andi %r7,1
   57              		.loc 1 105 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 2
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 2
 
 
   58 0014 0173     		se_mr %r3,%r7
@@ -118,7 +118,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  112              	.LFE2:
  113              		.size	osal_getpir, .-osal_getpir
  114              		.section	.bss.osalTimeOps,"aw",@nobits
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 3
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 3
 
 
  115              		.align 2
@@ -178,7 +178,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  165              		.loc 3 106 0
  166 0014 C231     		se_lwz %r3,8(%r1)
  167 0016 78000001 		e_bl sysTimeSetup
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 4
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 4
 
 
  168              		.loc 3 108 0
@@ -238,7 +238,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  222 0006 70E0E000 		e_lis %r7,osal_ticks_per_sec@ha
  223 000a 50C70000 		e_lwz %r6,osal_ticks_per_sec@l(%r7)
  224 000e C271     		se_lwz %r7,8(%r1)
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 5
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 5
 
 
  225 0010 0567     		se_mullw %r7,%r6
@@ -298,7 +298,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  279              	.LFE6:
  280              		.size	osalSysTime_MS2ST, .-osalSysTime_MS2ST
  281              		.section	.text.osalSysTime_US2ST,"axv",@progbits
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 6
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 6
 
 
  282              		.align 1
@@ -358,7 +358,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  336              	.LCFI16:
  337              		.cfi_def_cfa_offset 16
  338 0004 D231     		se_stw %r3,8(%r1)
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 7
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 7
 
 
  339              		.loc 3 177 0
@@ -418,7 +418,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  393              		.loc 3 205 0
  394 0006 C261     		se_lwz %r6,8(%r1)
  395 0008 70E0E00F 		e_lis %r7,0xf
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 8
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 8
 
 
  396 000c 70E8C240 		e_or2i %r7,16960
@@ -478,7 +478,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  450              	.LCFI24:
  451              		.cfi_def_cfa_offset 32
  452 0004 D631     		se_stw %r3,24(%r1)
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 9
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 9
 
 
  453              		.loc 3 233 0
@@ -538,7 +538,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  507 0004 0080     		se_mflr %r0
  508 0006 D301     		se_stw %r0,12(%r1)
  509              		.cfi_offset 65, 4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 10
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 10
 
 
  510              		.loc 3 262 0
@@ -598,7 +598,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  564 0004 50E70000 		e_lwz %r7,osalIsrCnt@l(%r7)
  565 0008 18C784FF 		e_addi %r6,%r7,-1
  566 000c 70E0E000 		e_lis %r7,osalIsrCnt@ha
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 11
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 11
 
 
  567 0010 54C70000 		e_stw %r6,osalIsrCnt@l(%r7)
@@ -658,7 +658,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  621              		.loc 3 306 0
  622 0024 78000001 		e_bl osalSysTimeReset
  623              		.loc 3 309 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 12
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 12
 
 
  624 0028 C301     		se_lwz %r0,12(%r1)
@@ -718,7 +718,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  678              		.section	.text.osalThreadDelayMilliseconds,"axv",@progbits
  679              		.align 1
  680              		.p2align 4,,15
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 13
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 13
 
 
  681              		.globl osalThreadDelayMilliseconds
@@ -778,7 +778,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  735 0004 0080     		se_mflr %r0
  736 0006 D701     		se_stw %r0,28(%r1)
  737 0008 D5F1     		se_stw %r31,20(%r1)
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 14
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 14
 
 
  738              		.cfi_offset 65, 4
@@ -838,7 +838,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  792 0022 00B7     		se_mtctr %r7
  793 0024 0007     		se_bctrl
  794 0026 0137     		se_mr %r7,%r3
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 15
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 15
 
 
  795 0028 0173     		se_mr %r3,%r7
@@ -898,7 +898,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  849              		.size	osalThreadGetMilliseconds, .-osalThreadGetMilliseconds
  850              		.section	.text.osalThreadGetMicroseconds,"axv",@progbits
  851              		.align 1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 16
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 16
 
 
  852              		.p2align 4,,15
@@ -958,7 +958,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  906              		.loc 3 400 0
  907 0008 78000001 		e_bl osal_getpir
  908 000c 0137     		se_mr %r7,%r3
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 17
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 17
 
 
  909 000e 0175     		se_mr %r5,%r7
@@ -1018,7 +1018,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  963              		.section	.text.osalEnterCriticalFromISR,"axv",@progbits
  964              		.align 1
  965              		.p2align 4,,15
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 18
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 18
 
 
  966              		.globl osalEnterCriticalFromISR
@@ -1078,7 +1078,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1020 002e 1CE70000 		e_la %r7,osalTimeOps@l(%r7)
  1021 0032 70C0E000 		e_lis %r6,osalSysTimeGetTicks@ha
  1022 0036 1CC60000 		e_la %r6,osalSysTimeGetTicks@l(%r6)
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 19
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 19
 
 
  1023 003a D967     		se_stw %r6,36(%r7)
@@ -1138,7 +1138,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1077 0038 04       		.byte	0x4
  1078 0039 05       		.byte	0x5
  1079 003a 00000000 		.4byte	.LASF1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 20
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 20
 
 
  1080 003e 03       		.uleb128 0x3
@@ -1198,7 +1198,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1134 00a1 15       		.byte	0x15
  1135 00a2 00000045 		.4byte	0x45
  1136 00a6 04       		.uleb128 0x4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 21
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 21
 
 
  1137 00a7 00000000 		.4byte	.LASF14
@@ -1258,7 +1258,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1191 011c 0C       		.uleb128 0xc
  1192 011d 00000000 		.4byte	.LASF20
  1193 0121 03       		.byte	0x3
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 22
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 22
 
 
  1194 0122 2F       		.byte	0x2f
@@ -1318,7 +1318,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1248 018b 00       		.byte	0
  1249 018c 0F       		.uleb128 0xf
  1250 018d 00000000 		.4byte	.LASF26
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 23
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 23
 
 
  1251 0191 01       		.byte	0x1
@@ -1378,7 +1378,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1305 0209 000000A6 		.4byte	0xa6
  1306 020d 02       		.byte	0x2
  1307 020e 91       		.byte	0x91
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 24
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 24
 
 
  1308 020f 78       		.sleb128 -8
@@ -1438,7 +1438,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1362 0284 00       		.byte	0
  1363 0285 0D       		.uleb128 0xd
  1364 0286 00000000 		.4byte	.LASF32
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 25
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 25
 
 
  1365 028a 03       		.byte	0x3
@@ -1498,7 +1498,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1419 0305 02       		.byte	0x2
  1420 0306 91       		.byte	0x91
  1421 0307 78       		.sleb128 -8
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 26
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 26
 
 
  1422 0308 00       		.byte	0
@@ -1558,7 +1558,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1476 037d 91       		.byte	0x91
  1477 037e 68       		.sleb128 -24
  1478 037f 00       		.byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 27
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 27
 
 
  1479 0380 17       		.uleb128 0x17
@@ -1618,7 +1618,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1533 03f6 73656300 		.string	"sec"
  1534 03fa 03       		.byte	0x3
  1535 03fb 0148     		.2byte	0x148
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 28
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 28
 
 
  1536 03fd 000000A6 		.4byte	0xa6
@@ -1678,7 +1678,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1590 0471 00000000 		.4byte	.LLST18
  1591 0475 01       		.byte	0x1
  1592 0476 1E       		.uleb128 0x1e
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 29
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 29
 
 
  1593 0477 01       		.byte	0x1
@@ -1738,7 +1738,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1647 04f1 01       		.byte	0x1
  1648 04f2 00000000 		.4byte	.LASF53
  1649 04f6 03       		.byte	0x3
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 30
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 30
 
 
  1650 04f7 01AD     		.2byte	0x1ad
@@ -1798,7 +1798,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1704 056b 4F       		.byte	0x4f
  1705 056c 000000A6 		.4byte	0xa6
  1706 0570 05       		.byte	0x5
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 31
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 31
 
 
  1707 0571 03       		.byte	0x3
@@ -1858,7 +1858,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1761 0029 00       		.byte	0
  1762 002a 00       		.byte	0
  1763 002b 04       		.uleb128 0x4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 32
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 32
 
 
  1764 002c 16       		.uleb128 0x16
@@ -1918,7 +1918,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1818 0062 27       		.uleb128 0x27
  1819 0063 0C       		.uleb128 0xc
  1820 0064 49       		.uleb128 0x49
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 33
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 33
 
 
  1821 0065 13       		.uleb128 0x13
@@ -1978,7 +1978,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1875 009c 01       		.uleb128 0x1
  1876 009d 13       		.uleb128 0x13
  1877 009e 00       		.byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 34
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 34
 
 
  1878 009f 00       		.byte	0
@@ -2038,7 +2038,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1932 00d6 49       		.uleb128 0x49
  1933 00d7 13       		.uleb128 0x13
  1934 00d8 11       		.uleb128 0x11
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 35
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 35
 
 
  1935 00d9 01       		.uleb128 0x1
@@ -2098,7 +2098,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  1989 0111 3A       		.uleb128 0x3a
  1990 0112 0B       		.uleb128 0xb
  1991 0113 3B       		.uleb128 0x3b
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 36
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 36
 
 
  1992 0114 0B       		.uleb128 0xb
@@ -2158,7 +2158,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2046 014c 03       		.uleb128 0x3
  2047 014d 0E       		.uleb128 0xe
  2048 014e 3A       		.uleb128 0x3a
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 37
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 37
 
 
  2049 014f 0B       		.uleb128 0xb
@@ -2218,7 +2218,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2103 0187 2E       		.uleb128 0x2e
  2104 0188 00       		.byte	0
  2105 0189 03       		.uleb128 0x3
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 38
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 38
 
 
  2106 018a 0E       		.uleb128 0xe
@@ -2278,7 +2278,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2160 01c2 01       		.uleb128 0x1
  2161 01c3 12       		.uleb128 0x12
  2162 01c4 01       		.uleb128 0x1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 39
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 39
 
 
  2163 01c5 40       		.uleb128 0x40
@@ -2338,7 +2338,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2217 01fc 01       		.uleb128 0x1
  2218 01fd 12       		.uleb128 0x12
  2219 01fe 01       		.uleb128 0x1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 40
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 40
 
 
  2220 01ff 40       		.uleb128 0x40
@@ -2398,7 +2398,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2274 000a 71       		.byte	0x71
  2275 000b 00       		.sleb128 0
  2276 000c 00000000 		.4byte	.LCFI0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 41
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 41
 
 
  2277 0010 00000000 		.4byte	.LCFI1
@@ -2458,7 +2458,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2331 0094 00000000 		.4byte	.LCFI7
  2332 0098 0002     		.2byte	0x2
  2333 009a 71       		.byte	0x71
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 42
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 42
 
 
  2334 009b 10       		.sleb128 16
@@ -2518,7 +2518,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2388 011f 10       		.sleb128 16
  2389 0120 00000000 		.4byte	.LCFI13
  2390 0124 00000000 		.4byte	.LFE6
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 43
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 43
 
 
  2391 0128 0002     		.2byte	0x2
@@ -2578,7 +2578,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2445 01ac 0002     		.2byte	0x2
  2446 01ae 71       		.byte	0x71
  2447 01af 00       		.sleb128 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 44
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 44
 
 
  2448 01b0 00000000 		.4byte	0
@@ -2638,7 +2638,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2502 0234 00000000 		.4byte	0
  2503 0238 00000000 		.4byte	0
  2504              	.LLST13:
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 45
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 45
 
 
  2505 023c 00000000 		.4byte	.LFB14
@@ -2698,7 +2698,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2559 02c0 00000000 		.4byte	.LFB18
  2560 02c4 00000000 		.4byte	.LCFI32
  2561 02c8 0002     		.2byte	0x2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 46
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 46
 
 
  2562 02ca 71       		.byte	0x71
@@ -2758,7 +2758,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2616 034e 71       		.byte	0x71
  2617 034f 00       		.sleb128 0
  2618 0350 00000000 		.4byte	.LCFI38
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 47
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 47
 
 
  2619 0354 00000000 		.4byte	.LCFI39
@@ -2818,7 +2818,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2673 03d8 00000000 		.4byte	.LCFI45
  2674 03dc 0002     		.2byte	0x2
  2675 03de 71       		.byte	0x71
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 48
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 48
 
 
  2676 03df 08       		.sleb128 8
@@ -2878,7 +2878,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2730 0060 00000000 		.4byte	.LFB10
  2731 0064 00000024 		.4byte	.LFE10-.LFB10
  2732 0068 00000000 		.4byte	.LFB11
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 49
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 49
 
 
  2733 006c 00000022 		.4byte	.LFE11-.LFB11
@@ -2938,7 +2938,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2787 0044 00000000 		.4byte	.LFE8
  2788 0048 00000000 		.4byte	.LFB9
  2789 004c 00000000 		.4byte	.LFE9
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 50
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 50
 
 
  2790 0050 00000000 		.4byte	.LFB10
@@ -2995,394 +2995,394 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 1
  2834      61644465 
  2834      6C61794D 
  2834      696C6C69 
- 2835              	.LASF42:
- 2836 0022 6F73616C 		.string	"osalSysTimeReset"
- 2836      53797354 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 51
+ 2835              	.LASF62:
+ 2836 0022 433A5C55 		.string	"C:\\Users\\amsb9\\Documents\\GitHub\\vcu\\SPC58EC_Disp CAN VCM"
+ 2836      73657273 
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 51
 
 
- 2836      696D6552 
- 2836      65736574 
- 2836      00
- 2837              	.LASF29:
- 2838 0033 7469636B 		.string	"ticks_per_sec"
- 2838      735F7065 
- 2838      725F7365 
- 2838      6300
- 2839              	.LASF4:
- 2840 0041 73686F72 		.string	"short int"
- 2840      7420696E 
- 2840      7400
- 2841              	.LASF11:
- 2842 004b 73697A65 		.string	"sizetype"
- 2842      74797065 
- 2842      00
- 2843              	.LASF53:
- 2844 0054 6F73616C 		.string	"osalExitCriticalFromISR"
- 2844      45786974 
- 2844      43726974 
- 2844      6963616C 
- 2844      46726F6D 
- 2845              	.LASF36:
- 2846 006c 6F73616C 		.string	"osalSysTime_ST2MS"
- 2846      53797354 
- 2846      696D655F 
- 2846      5354324D 
- 2846      5300
- 2847              	.LASF7:
- 2848 007e 5F5F7569 		.string	"__uint32_t"
- 2848      6E743332 
- 2848      5F7400
- 2849              	.LASF20:
- 2850 0089 64656C61 		.string	"delayTicks"
- 2850      79546963 
- 2850      6B7300
- 2851              	.LASF55:
- 2852 0094 6F73616C 		.string	"osalTimeOps"
- 2852      54696D65 
- 2852      4F707300 
- 2853              	.LASF32:
- 2854 00a0 6F73616C 		.string	"osalSysTime_US2ST"
- 2854      53797354 
- 2854      696D655F 
- 2854      55533253 
- 2854      5400
- 2855              	.LASF15:
- 2856 00b2 6F73616C 		.string	"osalsystime_t"
- 2856      73797374 
+ 2836      5C616D73 
+ 2836      62395C44 
+ 2836      6F63756D 
+ 2837              	.LASF42:
+ 2838 005b 6F73616C 		.string	"osalSysTimeReset"
+ 2838      53797354 
+ 2838      696D6552 
+ 2838      65736574 
+ 2838      00
+ 2839              	.LASF29:
+ 2840 006c 7469636B 		.string	"ticks_per_sec"
+ 2840      735F7065 
+ 2840      725F7365 
+ 2840      6300
+ 2841              	.LASF4:
+ 2842 007a 73686F72 		.string	"short int"
+ 2842      7420696E 
+ 2842      7400
+ 2843              	.LASF11:
+ 2844 0084 73697A65 		.string	"sizetype"
+ 2844      74797065 
+ 2844      00
+ 2845              	.LASF53:
+ 2846 008d 6F73616C 		.string	"osalExitCriticalFromISR"
+ 2846      45786974 
+ 2846      43726974 
+ 2846      6963616C 
+ 2846      46726F6D 
+ 2847              	.LASF36:
+ 2848 00a5 6F73616C 		.string	"osalSysTime_ST2MS"
+ 2848      53797354 
+ 2848      696D655F 
+ 2848      5354324D 
+ 2848      5300
+ 2849              	.LASF7:
+ 2850 00b7 5F5F7569 		.string	"__uint32_t"
+ 2850      6E743332 
+ 2850      5F7400
+ 2851              	.LASF20:
+ 2852 00c2 64656C61 		.string	"delayTicks"
+ 2852      79546963 
+ 2852      6B7300
+ 2853              	.LASF55:
+ 2854 00cd 6F73616C 		.string	"osalTimeOps"
+ 2854      54696D65 
+ 2854      4F707300 
+ 2855              	.LASF32:
+ 2856 00d9 6F73616C 		.string	"osalSysTime_US2ST"
+ 2856      53797354 
  2856      696D655F 
- 2856      7400
- 2857              	.LASF16:
- 2858 00c0 64656C61 		.string	"delayTicks_t"
- 2858      79546963 
- 2858      6B735F74 
- 2858      00
- 2859              	.LASF44:
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 52
+ 2856      55533253 
+ 2856      5400
+ 2857              	.LASF15:
+ 2858 00eb 6F73616C 		.string	"osalsystime_t"
+ 2858      73797374 
+ 2858      696D655F 
+ 2858      7400
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 52
 
 
- 2860 00cd 6F73616C 		.string	"osalThreadDelaySeconds"
- 2860      54687265 
- 2860      61644465 
- 2860      6C617953 
- 2860      65636F6E 
- 2861              	.LASF13:
- 2862 00e4 75696E74 		.string	"uint8_t"
- 2862      385F7400 
- 2863              	.LASF37:
- 2864 00ec 6F73616C 		.string	"osalSysTime_ST2US"
- 2864      53797354 
- 2864      696D655F 
- 2864      53543255 
- 2864      5300
- 2865              	.LASF19:
- 2866 00fe 65786974 		.string	"exitCritical_t"
- 2866      43726974 
- 2866      6963616C 
- 2866      5F7400
- 2867              	.LASF21:
- 2868 010d 67657454 		.string	"getTicks"
- 2868      69636B73 
- 2868      00
- 2869              	.LASF58:
- 2870 0116 6F73616C 		.string	"osalIsrCnt"
- 2870      49737243 
- 2870      6E7400
- 2871              	.LASF41:
- 2872 0121 6F73616C 		.string	"osalIsrEnable"
- 2872      49737245 
- 2872      6E61626C 
- 2872      6500
- 2873              	.LASF9:
- 2874 012f 6C6F6E67 		.string	"long long int"
- 2874      206C6F6E 
- 2874      6720696E 
- 2874      7400
- 2875              	.LASF1:
- 2876 013d 6C6F6E67 		.string	"long int"
- 2876      20696E74 
- 2876      00
- 2877              	.LASF30:
- 2878 0146 6F73616C 		.string	"osalSysTime_MS2ST"
- 2878      53797354 
- 2878      696D655F 
- 2878      4D533253 
- 2878      5400
- 2879              	.LASF23:
- 2880 0158 65786974 		.string	"exitCritical"
- 2880      43726974 
- 2880      6963616C 
- 2880      00
- 2881              	.LASF6:
- 2882 0165 5F5F7569 		.string	"__uint8_t"
- 2882      6E74385F 
- 2882      7400
- 2883              	.LASF17:
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 53
+ 2859              	.LASF16:
+ 2860 00f9 64656C61 		.string	"delayTicks_t"
+ 2860      79546963 
+ 2860      6B735F74 
+ 2860      00
+ 2861              	.LASF44:
+ 2862 0106 6F73616C 		.string	"osalThreadDelaySeconds"
+ 2862      54687265 
+ 2862      61644465 
+ 2862      6C617953 
+ 2862      65636F6E 
+ 2863              	.LASF13:
+ 2864 011d 75696E74 		.string	"uint8_t"
+ 2864      385F7400 
+ 2865              	.LASF37:
+ 2866 0125 6F73616C 		.string	"osalSysTime_ST2US"
+ 2866      53797354 
+ 2866      696D655F 
+ 2866      53543255 
+ 2866      5300
+ 2867              	.LASF19:
+ 2868 0137 65786974 		.string	"exitCritical_t"
+ 2868      43726974 
+ 2868      6963616C 
+ 2868      5F7400
+ 2869              	.LASF21:
+ 2870 0146 67657454 		.string	"getTicks"
+ 2870      69636B73 
+ 2870      00
+ 2871              	.LASF58:
+ 2872 014f 6F73616C 		.string	"osalIsrCnt"
+ 2872      49737243 
+ 2872      6E7400
+ 2873              	.LASF41:
+ 2874 015a 6F73616C 		.string	"osalIsrEnable"
+ 2874      49737245 
+ 2874      6E61626C 
+ 2874      6500
+ 2875              	.LASF9:
+ 2876 0168 6C6F6E67 		.string	"long long int"
+ 2876      206C6F6E 
+ 2876      6720696E 
+ 2876      7400
+ 2877              	.LASF1:
+ 2878 0176 6C6F6E67 		.string	"long int"
+ 2878      20696E74 
+ 2878      00
+ 2879              	.LASF30:
+ 2880 017f 6F73616C 		.string	"osalSysTime_MS2ST"
+ 2880      53797354 
+ 2880      696D655F 
+ 2880      4D533253 
+ 2880      5400
+ 2881              	.LASF23:
+ 2882 0191 65786974 		.string	"exitCritical"
+ 2882      43726974 
+ 2882      6963616C 
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 53
 
 
- 2884 016f 67657454 		.string	"getTicks_t"
- 2884      69636B73 
- 2884      5F7400
- 2885              	.LASF47:
- 2886 017a 6F73616C 		.string	"osalThreadGetSeconds"
- 2886      54687265 
- 2886      61644765 
- 2886      74536563 
- 2886      6F6E6473 
- 2887              	.LASF50:
- 2888 018f 6F73616C 		.string	"osalEnterCritical"
- 2888      456E7465 
- 2888      72437269 
- 2888      74696361 
- 2888      6C00
- 2889              	.LASF54:
- 2890 01a1 6F73616C 		.string	"osalInit"
- 2890      496E6974 
- 2890      00
- 2891              	.LASF59:
- 2892 01aa 6F73616C 		.string	"osalIsExtIntEnable"
- 2892      49734578 
- 2892      74496E74 
- 2892      456E6162 
- 2892      6C6500
- 2893              	.LASF3:
- 2894 01bd 756E7369 		.string	"unsigned char"
- 2894      676E6564 
- 2894      20636861 
- 2894      7200
- 2895              	.LASF63:
- 2896 01cb 6F73616C 		.string	"osalTime_s"
- 2896      54696D65 
- 2896      5F7300
- 2897              	.LASF24:
- 2898 01d6 6F73616C 		.string	"osalTime_t"
+ 2882      00
+ 2883              	.LASF6:
+ 2884 019e 5F5F7569 		.string	"__uint8_t"
+ 2884      6E74385F 
+ 2884      7400
+ 2885              	.LASF17:
+ 2886 01a8 67657454 		.string	"getTicks_t"
+ 2886      69636B73 
+ 2886      5F7400
+ 2887              	.LASF47:
+ 2888 01b3 6F73616C 		.string	"osalThreadGetSeconds"
+ 2888      54687265 
+ 2888      61644765 
+ 2888      74536563 
+ 2888      6F6E6473 
+ 2889              	.LASF50:
+ 2890 01c8 6F73616C 		.string	"osalEnterCritical"
+ 2890      456E7465 
+ 2890      72437269 
+ 2890      74696361 
+ 2890      6C00
+ 2891              	.LASF54:
+ 2892 01da 6F73616C 		.string	"osalInit"
+ 2892      496E6974 
+ 2892      00
+ 2893              	.LASF59:
+ 2894 01e3 6F73616C 		.string	"osalIsExtIntEnable"
+ 2894      49734578 
+ 2894      74496E74 
+ 2894      456E6162 
+ 2894      6C6500
+ 2895              	.LASF3:
+ 2896 01f6 756E7369 		.string	"unsigned char"
+ 2896      676E6564 
+ 2896      20636861 
+ 2896      7200
+ 2897              	.LASF63:
+ 2898 0204 6F73616C 		.string	"osalTime_s"
  2898      54696D65 
- 2898      5F7400
- 2899              	.LASF57:
- 2900 01e1 6F73616C 		.string	"osalsystime"
- 2900      73797374 
- 2900      696D6500 
- 2901              	.LASF2:
- 2902 01ed 7369676E 		.string	"signed char"
- 2902      65642063 
- 2902      68617200 
- 2903              	.LASF10:
- 2904 01f9 6C6F6E67 		.string	"long long unsigned int"
- 2904      206C6F6E 
- 2904      6720756E 
- 2904      7369676E 
- 2904      65642069 
- 2905              	.LASF14:
- 2906 0210 75696E74 		.string	"uint32_t"
- 2906      33325F74 
- 2906      00
- 2907              	.LASF64:
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 54
+ 2898      5F7300
+ 2899              	.LASF24:
+ 2900 020f 6F73616C 		.string	"osalTime_t"
+ 2900      54696D65 
+ 2900      5F7400
+ 2901              	.LASF57:
+ 2902 021a 6F73616C 		.string	"osalsystime"
+ 2902      73797374 
+ 2902      696D6500 
+ 2903              	.LASF2:
+ 2904 0226 7369676E 		.string	"signed char"
+ 2904      65642063 
+ 2904      68617200 
+ 2905              	.LASF10:
+ 2906 0232 6C6F6E67 		.string	"long long unsigned int"
+ 2906      206C6F6E 
+ 2906      6720756E 
+ 2906      7369676E 
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 54
 
 
- 2908 0219 6F73616C 		.string	"osalSysTimeSetup"
- 2908      53797354 
- 2908      696D6553 
- 2908      65747570 
+ 2906      65642069 
+ 2907              	.LASF14:
+ 2908 0249 75696E74 		.string	"uint32_t"
+ 2908      33325F74 
  2908      00
- 2909              	.LASF0:
- 2910 022a 756E7369 		.string	"unsigned int"
- 2910      676E6564 
- 2910      20696E74 
+ 2909              	.LASF64:
+ 2910 0252 6F73616C 		.string	"osalSysTimeSetup"
+ 2910      53797354 
+ 2910      696D6553 
+ 2910      65747570 
  2910      00
- 2911              	.LASF27:
- 2912 0237 6F73616C 		.string	"osal_getpir"
- 2912      5F676574 
- 2912      70697200 
- 2913              	.LASF38:
- 2914 0243 63757272 		.string	"current"
- 2914      656E7400 
- 2915              	.LASF25:
- 2916 024b 69727147 		.string	"irqGetMsr"
- 2916      65744D73 
- 2916      7200
- 2917              	.LASF52:
- 2918 0255 6F73616C 		.string	"osalEnterCriticalFromISR"
- 2918      456E7465 
- 2918      72437269 
- 2918      74696361 
- 2918      6C46726F 
- 2919              	.LASF5:
- 2920 026e 73686F72 		.string	"short unsigned int"
- 2920      7420756E 
- 2920      7369676E 
- 2920      65642069 
- 2920      6E7400
- 2921              	.LASF12:
- 2922 0281 63686172 		.string	"char"
- 2922      00
- 2923              	.LASF51:
- 2924 0286 6F73616C 		.string	"osalExitCritical"
- 2924      45786974 
- 2924      43726974 
- 2924      6963616C 
+ 2911              	.LASF0:
+ 2912 0263 756E7369 		.string	"unsigned int"
+ 2912      676E6564 
+ 2912      20696E74 
+ 2912      00
+ 2913              	.LASF27:
+ 2914 0270 6F73616C 		.string	"osal_getpir"
+ 2914      5F676574 
+ 2914      70697200 
+ 2915              	.LASF38:
+ 2916 027c 63757272 		.string	"current"
+ 2916      656E7400 
+ 2917              	.LASF25:
+ 2918 0284 69727147 		.string	"irqGetMsr"
+ 2918      65744D73 
+ 2918      7200
+ 2919              	.LASF52:
+ 2920 028e 6F73616C 		.string	"osalEnterCriticalFromISR"
+ 2920      456E7465 
+ 2920      72437269 
+ 2920      74696361 
+ 2920      6C46726F 
+ 2921              	.LASF5:
+ 2922 02a7 73686F72 		.string	"short unsigned int"
+ 2922      7420756E 
+ 2922      7369676E 
+ 2922      65642069 
+ 2922      6E7400
+ 2923              	.LASF12:
+ 2924 02ba 63686172 		.string	"char"
  2924      00
- 2925              	.LASF56:
- 2926 0297 6F73616C 		.string	"osal_ticks_per_sec"
- 2926      5F746963 
- 2926      6B735F70 
- 2926      65725F73 
- 2926      656300
- 2927              	.LASF48:
- 2928 02aa 6F73616C 		.string	"osalThreadGetMilliseconds"
- 2928      54687265 
- 2928      61644765 
- 2928      744D696C 
- 2928      6C697365 
- 2929              	.LASF28:
- 2930 02c4 6F73616C 		.string	"osalSysTime_S2ST"
- 2930      53797354 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 55
+ 2925              	.LASF51:
+ 2926 02bf 6F73616C 		.string	"osalExitCritical"
+ 2926      45786974 
+ 2926      43726974 
+ 2926      6963616C 
+ 2926      00
+ 2927              	.LASF56:
+ 2928 02d0 6F73616C 		.string	"osal_ticks_per_sec"
+ 2928      5F746963 
+ 2928      6B735F70 
+ 2928      65725F73 
+ 2928      656300
+ 2929              	.LASF48:
+ 2930 02e3 6F73616C 		.string	"osalThreadGetMilliseconds"
+ 2930      54687265 
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 55
 
 
- 2930      696D655F 
- 2930      53325354 
- 2930      00
- 2931              	.LASF46:
- 2932 02d5 6F73616C 		.string	"osalThreadDelayMicroseconds"
- 2932      54687265 
- 2932      61644465 
- 2932      6C61794D 
- 2932      6963726F 
- 2933              	.LASF22:
- 2934 02f1 656E7465 		.string	"enterCritical"
- 2934      72437269 
- 2934      74696361 
- 2934      6C00
- 2935              	.LASF43:
- 2936 02ff 76656374 		.string	"vector226"
- 2936      6F723232 
- 2936      3600
- 2937              	.LASF8:
- 2938 0309 6C6F6E67 		.string	"long unsigned int"
- 2938      20756E73 
- 2938      69676E65 
- 2938      6420696E 
- 2938      7400
- 2939              	.LASF61:
- 2940 031b 2E2F636F 		.string	"./components/spc58ecxx_osal_component_rla/lib/src/osal.c"
- 2940      6D706F6E 
- 2940      656E7473 
- 2940      2F737063 
- 2940      35386563 
- 2941              	.LASF65:
- 2942 0354 6F73616C 		.string	"osalSysTimeDelayTicks"
- 2942      53797354 
- 2942      696D6544 
- 2942      656C6179 
- 2942      5469636B 
- 2943              	.LASF62:
- 2944 036a 433A5C53 		.string	"C:\\SPC5Studio-6.0\\workspace\\SPC58ECxx_RLA CAN Test Application for DiscoveryPlus"
- 2944      50433553 
- 2944      74756469 
- 2944      6F2D362E 
- 2944      305C776F 
+ 2930      61644765 
+ 2930      744D696C 
+ 2930      6C697365 
+ 2931              	.LASF28:
+ 2932 02fd 6F73616C 		.string	"osalSysTime_S2ST"
+ 2932      53797354 
+ 2932      696D655F 
+ 2932      53325354 
+ 2932      00
+ 2933              	.LASF46:
+ 2934 030e 6F73616C 		.string	"osalThreadDelayMicroseconds"
+ 2934      54687265 
+ 2934      61644465 
+ 2934      6C61794D 
+ 2934      6963726F 
+ 2935              	.LASF22:
+ 2936 032a 656E7465 		.string	"enterCritical"
+ 2936      72437269 
+ 2936      74696361 
+ 2936      6C00
+ 2937              	.LASF43:
+ 2938 0338 76656374 		.string	"vector226"
+ 2938      6F723232 
+ 2938      3600
+ 2939              	.LASF8:
+ 2940 0342 6C6F6E67 		.string	"long unsigned int"
+ 2940      20756E73 
+ 2940      69676E65 
+ 2940      6420696E 
+ 2940      7400
+ 2941              	.LASF61:
+ 2942 0354 2E2F636F 		.string	"./components/spc58ecxx_osal_component_rla/lib/src/osal.c"
+ 2942      6D706F6E 
+ 2942      656E7473 
+ 2942      2F737063 
+ 2942      35386563 
+ 2943              	.LASF65:
+ 2944 038d 6F73616C 		.string	"osalSysTimeDelayTicks"
+ 2944      53797354 
+ 2944      696D6544 
+ 2944      656C6179 
+ 2944      5469636B 
  2945              	.LASF39:
- 2946 03bb 6F73616C 		.string	"osalSysTimeInit"
+ 2946 03a3 6F73616C 		.string	"osalSysTimeInit"
  2946      53797354 
  2946      696D6549 
  2946      6E697400 
  2947              	.LASF34:
- 2948 03cb 6F73616C 		.string	"osalSysTime_ST2S"
+ 2948 03b3 6F73616C 		.string	"osalSysTime_ST2S"
  2948      53797354 
  2948      696D655F 
  2948      53543253 
  2948      00
  2949              	.LASF66:
- 2950 03dc 6F73616C 		.string	"osalSysTimeGetTicks"
+ 2950 03c4 6F73616C 		.string	"osalSysTimeGetTicks"
  2950      53797354 
  2950      696D6547 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 56
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 56
 
 
  2950      65745469 
  2950      636B7300 
  2951              	.LASF49:
- 2952 03f0 6F73616C 		.string	"osalThreadGetMicroseconds"
+ 2952 03d8 6F73616C 		.string	"osalThreadGetMicroseconds"
  2952      54687265 
  2952      61644765 
  2952      744D6963 
  2952      726F7365 
  2953              	.LASF33:
- 2954 040a 75736563 		.string	"usec"
+ 2954 03f2 75736563 		.string	"usec"
  2954      00
  2955              	.LASF18:
- 2956 040f 656E7465 		.string	"enterCritical_t"
+ 2956 03f7 656E7465 		.string	"enterCritical_t"
  2956      72437269 
  2956      74696361 
  2956      6C5F7400 
  2957              	.LASF26:
- 2958 041f 69727147 		.string	"irqGetExtIntEnable"
+ 2958 0407 69727147 		.string	"irqGetExtIntEnable"
  2958      65744578 
  2958      74496E74 
  2958      456E6162 
  2958      6C6500
  2959              	.LASF31:
- 2960 0432 6D736563 		.string	"msec"
+ 2960 041a 6D736563 		.string	"msec"
  2960      00
  2961              	.LASF60:
- 2962 0437 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
+ 2962 041f 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
  2962      4320342E 
  2962      392E3420 
  2962      32303136 
  2962      30373236 
- 2963 0473 75696C64 		.ascii	"uild.sh"
+ 2963 045b 75696C64 		.ascii	"uild.sh"
  2963      2E7368
- 2964 047a 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
+ 2964 0462 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
  2964      3D676438 
  2964      62366332 
  2964      3020733D 
  2964      46343934 
  2965              	.LASF40:
- 2966 057b 6F73616C 		.string	"osalIsrDisable"
+ 2966 0563 6F73616C 		.string	"osalIsrDisable"
  2966      49737244 
  2966      69736162 
  2966      6C6500
  2967              		.ident	"GCC: (GNU) 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         build.sh rev=gd8b6c20 s=F4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s 			page 57
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s 			page 57
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 osal.c
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:9      .text.irqGetMsr:00000000 irqGetMsr
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:40     .text.irqGetExtIntEnable:00000000 irqGetExtIntEnable
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:72     .text.osal_getpir:00000000 osal_getpir
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:118    .bss.osalTimeOps:00000000 osalTimeOps
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:124    .bss.osal_ticks_per_sec:00000000 osal_ticks_per_sec
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:130    .bss.osalsystime:00000000 osalsystime
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:136    .bss.osalIsrCnt:00000000 osalIsrCnt
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:142    .bss.osalIsExtIntEnable:00000000 osalIsExtIntEnable
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:149    .text.osalSysTimeSetup:00000000 osalSysTimeSetup
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:187    .text.osalSysTimeReset:00000000 osalSysTimeReset
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:213    .text.osalSysTime_S2ST:00000000 osalSysTime_S2ST
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:239    .text.osalSysTime_MS2ST:00000000 osalSysTime_MS2ST
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:285    .text.osalSysTime_US2ST:00000000 osalSysTime_US2ST
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:331    .text.osalSysTime_ST2S:00000000 osalSysTime_ST2S
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:357    .text.osalSysTime_ST2MS:00000000 osalSysTime_ST2MS
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:385    .text.osalSysTime_ST2US:00000000 osalSysTime_ST2US
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:414    .text.osalSysTimeInit:00000000 osalSysTimeInit
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:445    .text.osalSysTimeDelayTicks:00000000 osalSysTimeDelayTicks
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:483    .text.osalSysTimeGetTicks:00000000 osalSysTimeGetTicks
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:500    .text.osalIsrDisable:00000000 osalIsrDisable
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:558    .text.osalIsrEnable:00000000 osalIsrEnable
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:601    .text.vector226:00000000 vector226
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:968    .text.osalEnterCriticalFromISR:00000000 osalEnterCriticalFromISR
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:982    .text.osalExitCriticalFromISR:00000000 osalExitCriticalFromISR
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:638    .text.osalThreadDelaySeconds:00000000 osalThreadDelaySeconds
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:683    .text.osalThreadDelayMilliseconds:00000000 osalThreadDelayMilliseconds
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:728    .text.osalThreadDelayMicroseconds:00000000 osalThreadDelayMicroseconds
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:773    .text.osalThreadGetSeconds:00000000 osalThreadGetSeconds
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:814    .text.osalThreadGetMilliseconds:00000000 osalThreadGetMilliseconds
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:855    .text.osalThreadGetMicroseconds:00000000 osalThreadGetMicroseconds
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:896    .text.osalEnterCritical:00000000 osalEnterCritical
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:932    .text.osalExitCritical:00000000 osalExitCritical
-C:\Users\amsb9\AppData\Local\Temp\ccr5rkWH.s:996    .text.osalInit:00000000 osalInit
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:9      .text.irqGetMsr:00000000 irqGetMsr
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:40     .text.irqGetExtIntEnable:00000000 irqGetExtIntEnable
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:72     .text.osal_getpir:00000000 osal_getpir
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:118    .bss.osalTimeOps:00000000 osalTimeOps
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:124    .bss.osal_ticks_per_sec:00000000 osal_ticks_per_sec
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:130    .bss.osalsystime:00000000 osalsystime
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:136    .bss.osalIsrCnt:00000000 osalIsrCnt
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:142    .bss.osalIsExtIntEnable:00000000 osalIsExtIntEnable
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:149    .text.osalSysTimeSetup:00000000 osalSysTimeSetup
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:187    .text.osalSysTimeReset:00000000 osalSysTimeReset
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:213    .text.osalSysTime_S2ST:00000000 osalSysTime_S2ST
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:239    .text.osalSysTime_MS2ST:00000000 osalSysTime_MS2ST
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:285    .text.osalSysTime_US2ST:00000000 osalSysTime_US2ST
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:331    .text.osalSysTime_ST2S:00000000 osalSysTime_ST2S
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:357    .text.osalSysTime_ST2MS:00000000 osalSysTime_ST2MS
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:385    .text.osalSysTime_ST2US:00000000 osalSysTime_ST2US
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:414    .text.osalSysTimeInit:00000000 osalSysTimeInit
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:445    .text.osalSysTimeDelayTicks:00000000 osalSysTimeDelayTicks
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:483    .text.osalSysTimeGetTicks:00000000 osalSysTimeGetTicks
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:500    .text.osalIsrDisable:00000000 osalIsrDisable
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:558    .text.osalIsrEnable:00000000 osalIsrEnable
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:601    .text.vector226:00000000 vector226
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:968    .text.osalEnterCriticalFromISR:00000000 osalEnterCriticalFromISR
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:982    .text.osalExitCriticalFromISR:00000000 osalExitCriticalFromISR
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:638    .text.osalThreadDelaySeconds:00000000 osalThreadDelaySeconds
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:683    .text.osalThreadDelayMilliseconds:00000000 osalThreadDelayMilliseconds
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:728    .text.osalThreadDelayMicroseconds:00000000 osalThreadDelayMicroseconds
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:773    .text.osalThreadGetSeconds:00000000 osalThreadGetSeconds
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:814    .text.osalThreadGetMilliseconds:00000000 osalThreadGetMilliseconds
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:855    .text.osalThreadGetMicroseconds:00000000 osalThreadGetMicroseconds
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:896    .text.osalEnterCritical:00000000 osalEnterCritical
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:932    .text.osalExitCritical:00000000 osalExitCritical
+C:\Users\amsb9\AppData\Local\Temp\ccFT2bca.s:996    .text.osalInit:00000000 osalInit
 
 UNDEFINED SYMBOLS
 sysTimeSetup

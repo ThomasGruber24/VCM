@@ -7,7 +7,7 @@ start address 0x400a8030
 
 Program Header:
     LOAD off    0x00008000 vaddr 0x400a8000 paddr 0x400a8000 align 2**15
-         filesz 0x000083c4 memsz 0x00008528 flags rwx 10000000
+         filesz 0x00008268 memsz 0x000083dc flags rwx 10000000
     LOAD off    0x00018000 vaddr 0x50800000 paddr 0x50800000 align 2**15
          filesz 0x00000000 memsz 0x00000800 flags rw-
     LOAD off    0x00018000 vaddr 0x52800000 paddr 0x52800000 align 2**15
@@ -19,50 +19,50 @@ Idx Name          Size      VMA       LMA       File off  Algn
                   CONTENTS, ALLOC, LOAD, READONLY, CODE, VLE
   1 .boot1        00001d52  400a82b0  400a82b0  000082b0  2**4
                   CONTENTS, ALLOC, LOAD, READONLY, CODE, VLE
-  2 .text         00006176  400aa010  400aa010  0000a010  2**4
+  2 .text         000060c6  400aa010  400aa010  0000a010  2**4
                   CONTENTS, ALLOC, LOAD, READONLY, CODE, VLE
-  3 .rodata       0000001c  400b0190  400b0190  00010190  2**4
+  3 .rodata       0000001c  400b00e0  400b00e0  000100e0  2**4
                   CONTENTS, ALLOC, LOAD, READONLY, DATA
   4 .core0_stacks 00000800  50800000  50800000  00018000  2**4
                   ALLOC
   5 .core2_stacks 00000800  52800000  52800000  00018000  2**4
                   ALLOC
-  6 .data         00000214  400b01b0  400b01b0  000101b0  2**2
+  6 .data         00000168  400b0100  400b0100  00010100  2**2
                   CONTENTS, ALLOC, LOAD, DATA
-  7 .sdata        00000000  400b03c4  400b03c4  000103c4  2**0
+  7 .sdata        00000000  400b0268  400b0268  00010268  2**0
                   CONTENTS, ALLOC, LOAD, DATA
-  8 .bss          00000164  400b03c4  400b03c4  000103c4  2**2
+  8 .bss          00000174  400b0268  400b0268  00010268  2**2
                   ALLOC
-  9 .PPC.EMB.apuinfo 00000018  00000000  00000000  000103c4  2**0
+  9 .PPC.EMB.apuinfo 00000018  00000000  00000000  00010268  2**0
                   CONTENTS, READONLY
- 10 .comment      0000008e  00000000  00000000  000103dc  2**0
+ 10 .comment      0000008e  00000000  00000000  00010280  2**0
                   CONTENTS, READONLY
- 11 .debug_info   0001cdf2  00000000  00000000  0001046a  2**0
+ 11 .debug_info   0001cea3  00000000  00000000  0001030e  2**0
                   CONTENTS, READONLY, DEBUGGING
- 12 .debug_abbrev 000015db  00000000  00000000  0002d25c  2**0
+ 12 .debug_abbrev 000015e6  00000000  00000000  0002d1b1  2**0
                   CONTENTS, READONLY, DEBUGGING
- 13 .debug_loc    00001a6f  00000000  00000000  0002e837  2**0
+ 13 .debug_loc    00001a9b  00000000  00000000  0002e797  2**0
                   CONTENTS, READONLY, DEBUGGING
- 14 .debug_aranges 000006c8  00000000  00000000  000302a6  2**0
+ 14 .debug_aranges 000006d0  00000000  00000000  00030232  2**0
                   CONTENTS, READONLY, DEBUGGING
- 15 .debug_ranges 00000598  00000000  00000000  0003096e  2**0
+ 15 .debug_ranges 000005a0  00000000  00000000  00030902  2**0
                   CONTENTS, READONLY, DEBUGGING
- 16 .debug_line   000032c8  00000000  00000000  00030f06  2**0
+ 16 .debug_line   000032d2  00000000  00000000  00030ea2  2**0
                   CONTENTS, READONLY, DEBUGGING
- 17 .debug_str    00005272  00000000  00000000  000341ce  2**0
+ 17 .debug_str    000052c1  00000000  00000000  00034174  2**0
                   CONTENTS, READONLY, DEBUGGING
- 18 .debug_frame  0000123c  00000000  00000000  00039440  2**2
+ 18 .debug_frame  00001258  00000000  00000000  00039438  2**2
                   CONTENTS, READONLY, DEBUGGING
 SYMBOL TABLE:
 400a8000 l    d  .boot0	00000000 .boot0
 400a82b0 l    d  .boot1	00000000 .boot1
 400aa010 l    d  .text	00000000 .text
-400b0190 l    d  .rodata	00000000 .rodata
+400b00e0 l    d  .rodata	00000000 .rodata
 50800000 l    d  .core0_stacks	00000000 .core0_stacks
 52800000 l    d  .core2_stacks	00000000 .core2_stacks
-400b01b0 l    d  .data	00000000 .data
-400b03c4 l    d  .sdata	00000000 .sdata
-400b03c4 l    d  .bss	00000000 .bss
+400b0100 l    d  .data	00000000 .data
+400b0268 l    d  .sdata	00000000 .sdata
+400b0268 l    d  .bss	00000000 .bss
 00000000 l    d  .PPC.EMB.apuinfo	00000000 .PPC.EMB.apuinfo
 00000000 l    d  .comment	00000000 .comment
 00000000 l    d  .debug_info	00000000 .debug_info
@@ -95,46 +95,46 @@ SYMBOL TABLE:
 400a8294 l       .boot0	00000000 .bssend
 00000000 l    df *ABS*	00000000 spc5_lld.c
 00000000 l    df *ABS*	00000000 spc5_edma.c
-400b01b0 l     O .data	00000010 dma1_g0
-400b01c0 l     O .data	00000010 dma1_g1
-400b01d0 l     O .data	00000010 dma1_g2
-400b01e0 l     O .data	00000010 dma1_g3
-400b03c4 l     O .bss	00000100 channels
+400b0100 l     O .data	00000010 dma1_g0
+400b0110 l     O .data	00000010 dma1_g1
+400b0120 l     O .data	00000010 dma1_g2
+400b0130 l     O .data	00000010 dma1_g3
+400b0268 l     O .bss	00000100 channels
 00000000 l    df *ABS*	00000000 can_lld.c
 400ac4f0 l     F .text	00000834 can_lld_l0_handler
 400acd30 l     F .text	0000078c can_lld_l1_handler
 00000000 l    df *ABS*	00000000 pal.c
 00000000 l    df *ABS*	00000000 clock.c
-400aeb80 l     F .text	00000128 spc_clear_fccu_rgm
-400aecb0 l     F .text	0000018c SPCSetPFlashController
-400aee40 l     F .text	000000c2 SPCSetPRamController
+400aec30 l     F .text	00000128 spc_clear_fccu_rgm
+400aed60 l     F .text	0000018c SPCSetPFlashController
+400aeef0 l     F .text	000000c2 SPCSetPRamController
 00000000 l    df *ABS*	00000000 irq.c
 00000000 l    df *ABS*	00000000 eirq.c
 00000000 l    df *ABS*	00000000 swirq.c
 00000000 l    df *ABS*	00000000 osal.c
-400af970 l     F .text	00000016 irqGetMsr
-400af990 l     F .text	0000001e irqGetExtIntEnable
-400af9b0 l     F .text	00000038 osal_getpir
-400b04e4 l     O .bss	00000030 osalTimeOps
-400b0514 l     O .bss	00000004 osal_ticks_per_sec
-400b0518 l     O .bss	00000004 osalsystime
-400b051c l     O .bss	00000004 osalIsrCnt
-400b0520 l     O .bss	00000004 osalIsExtIntEnable
-400afa40 l     F .text	0000004a osalSysTime_MS2ST
-400afa90 l     F .text	00000022 osalSysTimeInit
-400afac0 l     F .text	00000038 osalSysTimeDelayTicks
-400afb00 l     F .text	0000000c osalSysTimeGetTicks
-400afb10 l     F .text	00000072 osalIsrDisable
-400afb90 l     F .text	00000056 osalIsrEnable
+400afa20 l     F .text	00000016 irqGetMsr
+400afa40 l     F .text	0000001e irqGetExtIntEnable
+400afa60 l     F .text	00000038 osal_getpir
+400b0398 l     O .bss	00000030 osalTimeOps
+400b03c8 l     O .bss	00000004 osal_ticks_per_sec
+400b03cc l     O .bss	00000004 osalsystime
+400b03d0 l     O .bss	00000004 osalIsrCnt
+400b03d4 l     O .bss	00000004 osalIsExtIntEnable
+400afaf0 l     F .text	0000004a osalSysTime_MS2ST
+400afb40 l     F .text	00000022 osalSysTimeInit
+400afb70 l     F .text	00000038 osalSysTimeDelayTicks
+400afbb0 l     F .text	0000000c osalSysTimeGetTicks
+400afbc0 l     F .text	00000072 osalIsrDisable
+400afc40 l     F .text	00000056 osalIsrEnable
 00000000 l    df *ABS*	00000000 systimer.c
 00000000 l    df *ABS*	00000000 board.c
-400b0348 l     O .data	00000054 spc_mscr_io_init
-400b039c l     O .data	00000018 spc_mscr_mux_init
-400b03b4 l     O .data	00000008 pal_default_config
+400b01ec l     O .data	00000054 spc_mscr_io_init
+400b0240 l     O .data	00000018 spc_mscr_mux_init
+400b0258 l     O .data	00000008 pal_default_config
 00000000 l    df *ABS*	00000000 irq_cfg.c
 00000000 l    df *ABS*	00000000 swirq_cfg.c
 00000000 l    df *ABS*	00000000 main.c
-400b0524 l     O .bss	00000004 counter
+400b03d8 l     O .bss	00000004 counter
 00000000 l    df *ABS*	00000000 components.c
 00000000 l    df *ABS*	00000000 memcpy.c
 00000000 l    df *ABS*	00000000 memset.c
@@ -189,10 +189,10 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector185
 400a81f0  w      .boot0	00000000 _C0_IVOR15
 400aa000  w      .boot1	00000000 vector760
-400afc80 g     F .text	0000006c osalInit
+400afd30 g     F .text	0000006c osalInit
 400aa000  w      .boot1	00000000 vector942
 400aa000  w      .boot1	00000000 vector748
-400b01b0 g       .data	00000000 __data_start__
+400b0100 g       .data	00000000 __data_start__
 400aa000  w      .boot1	00000000 vector580
 400aa000  w      .boot1	00000000 vector333
 400aa000  w      .boot1	00000000 vector817
@@ -211,9 +211,9 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector156
 400aa000  w      .boot1	00000000 vector975
 400aa000  w      .boot1	00000000 vector615
-400af6d0 g     F .text	0000007a vector245
+400af780 g     F .text	0000007a vector245
 400aa000  w      .boot1	00000000 vector816
-400b83c4 g       .sdata	00000000 __sdata_start__
+400b8268 g       .sdata	00000000 __sdata_start__
 400aa000  w      .boot1	00000000 vector306
 400aa000  w      .boot1	00000000 vector1014
 400aa000  w      .boot1	00000000 vector539
@@ -239,7 +239,6 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector928
 400aa7c0 g     F .text	00000060 vector67
 400aa000  w      .boot1	00000000 vector974
-400afe70 g     F .text	00000062 mcanconf1_rxreceive
 400aa000  w      .boot1	00000000 vector562
 400aa000  w      .boot1	00000000 vector773
 400aa000  w      .boot1	00000000 vector138
@@ -268,12 +267,12 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector919
 400aa000  w      .boot1	00000000 vector522
 400aa000  w      .boot1	00000000 vector172
-400b81b0 g       .rodata	00000000 __sdata2_start__
+400b8100 g       .rodata	00000000 __sdata2_start__
 400aa000  w      .boot1	00000000 vector877
 400aa000  w      .boot1	00000000 vector461
 400aa000  w      .boot1	00000000 vector611
 400aa000  w      .boot1	00000000 vector241
-400af950 g     F .text	00000014 swirqInit
+400afa00 g     F .text	00000014 swirqInit
 400aa000  w      .boot1	00000000 vector876
 400aa000  w      .boot1	00000000 vector623
 400aa000  w      .boot1	00000000 vector253
@@ -290,7 +289,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector332
 400aa000  w      .boot1	00000000 vector227
 400aa000  w      .boot1	00000000 vector834
-400b0528 g       .bss	00000000 __heap_base__
+400b03dc g       .bss	00000000 __heap_base__
 400aa000  w      .boot1	00000000 vector363
 400aa000  w      .boot1	00000000 vector983
 400aa000  w      .boot1	00000000 vector210
@@ -348,13 +347,13 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector1013
 400aa000  w      .boot1	00000000 vector217
 400aa000  w      .boot1	00000000 vector355
-400b01b0 g       .rodata	00000000 __romdata_start__
+400b0100 g       .rodata	00000000 __romdata_start__
 400aa000  w      .boot1	00000000 vector661
 400aa000  w      .boot1	00000000 vector291
 400aa000  w      .boot1	00000000 vector970
 400aa000  w      .boot1	00000000 vector998
 400aa000  w      .boot1	00000000 vector436
-400b0150 g     F .text	0000001a memcpy
+400b00a0 g     F .text	0000001a memcpy
 400aa000  w      .boot1	00000000 vector650
 400aa000  w      .boot1	00000000 vector280
 400aa000  w      .boot1	00000000 vector980
@@ -362,7 +361,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector528
 400aa000  w      .boot1	00000000 vector178
 400aa000  w      .boot1	00000000 vector38
-400ad520 g     F .text	0000001c vector695
+400ad560 g     F .text	0000001c vector695
 400aa000  w      .boot1	00000000 vector953
 400aa000  w      .boot1	00000000 vector652
 400aa000  w      .boot1	00000000 vector282
@@ -379,7 +378,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector274
 400aa000  w      .boot1	00000000 vector737
 400aa000  w      .boot1	00000000 vector967
-400aa000  w      .boot1	00000000 vector687
+400ad4e0 g     F .text	0000001c vector687
 400aa000  w      .boot1	00000000 vector929
 400aa000  w      .boot1	00000000 vector349
 400aa000  w      .boot1	00000000 vector354
@@ -392,7 +391,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector798
 400aa000  w      .boot1	00000000 vector362
 400ab680 g     F .text	00000066 vector101
-400ae3e0 g     F .text	000002f6 can_lld_transmit
+400ae490 g     F .text	000002f6 can_lld_transmit
 400aa000  w      .boot1	00000000 vector211
 400aa000  w      .boot1	00000000 vector418
 400aa000  w      .boot1	00000000 vector889
@@ -402,10 +401,11 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector924
 400aa000  w      .boot1	00000000 vector993
 400aa000  w      .boot1	00000000 vector613
-400af5d0 g     F .text	0000007a vector243
+400af680 g     F .text	0000007a vector243
 400a81f4  w      .boot0	00000000 _IVOR8
 400aa000  w      .boot1	00000000 vector492
 400aa000  w      .boot1	00000000 vector495
+400b0368 g     O .bss	00000010 CAND1
 400aa000  w      .boot1	00000000 vector128
 400aa000  w      .boot1	00000000 vector753
 400aa000  w      .boot1	00000000 vector844
@@ -424,7 +424,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector595
 400aa000  w      .boot1	00000000 vector946
 400aa000  w      .boot1	00000000 vector839
-400af7d0 g     F .text	0000017a eirqInit
+400af880 g     F .text	0000017a eirqInit
 400aa000  w      .boot1	00000000 vector989
 400aa000  w      .boot1	00000000 vector610
 400aa000  w      .boot1	00000000 vector240
@@ -432,24 +432,24 @@ SYMBOL TABLE:
 400aa2e0 g     F .text	00000060 vector54
 400aa000  w      .boot1	00000000 vector19
 40108000 g       *ABS*	00000000 __heap_end__
-400b03c4 g       .sdata	00000000 __bss_start__
+400b0268 g       .sdata	00000000 __bss_start__
 400a81f4  w      .boot0	00000000 _IVOR3
 400aa000  w      .boot1	00000000 vector453
 400aa000  w      .boot1	00000000 vector846
 400aa000  w      .boot1	00000000 vector305
-400ae6e0 g     F .text	00000348 can_lld_receive
+400ae790 g     F .text	00000348 can_lld_receive
 400ab290 g     F .text	00000066 vector92
 400a81f0  w      .boot0	00000000 _C0_IVOR3
 400aa000  w      .boot1	00000000 vector733
 400aa000  w      .boot1	00000000 vector778
 400aa000  w      .boot1	00000000 vector614
-400af650 g     F .text	0000007a vector244
+400af700 g     F .text	0000007a vector244
 400aa000  w      .boot1	00000000 vector1006
 400aa000  w      .boot1	00000000 vector140
 400aa000  w      .boot1	00000000 vector498
 400aa000  w      .boot1	00000000 vector806
 400aa000  w      .boot1	00000000 vector797
-400aef10 g     F .text	00000032 clockInit
+400aefc0 g     F .text	00000032 clockInit
 400aa000  w      .boot1	00000000 vector45
 400aace0 g     F .text	00000066 vector79
 400aa000  w      .boot1	00000000 vector229
@@ -476,7 +476,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector440
 400aa000  w      .boot1	00000000 vector840
 400aa000  w      .boot1	00000000 vector409
-400ad4c0 g     F .text	0000001c vector688
+400ad500 g     F .text	0000001c vector688
 400aa000  w      .boot1	00000000 vector313
 400aa000  w      .boot1	00000000 vector895
 400aa000  w      .boot1	00000000 vector483
@@ -519,14 +519,14 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector170
 400aa000  w      .boot1	00000000 vector136
 400aa000  w      .boot1	00000000 vector10
-400ad500 g     F .text	0000001c vector694
+400ad540 g     F .text	0000001c vector694
 400aa000  w      .boot1	00000000 vector808
 400aa000  w      .boot1	00000000 vector206
 400aa000  w      .boot1	00000000 vector560
 400aa000  w      .boot1	00000000 vector922
 400aa000  w      .boot1	00000000 vector625
 400aa000  w      .boot1	00000000 vector255
-400af4b0 g     F .text	0000003c irqInit
+400af560 g     F .text	0000003c irqInit
 400aa000  w      .boot1	00000000 vector400
 400aa000  w      .boot1	00000000 vector317
 400aa000  w      .boot1	00000000 vector371
@@ -547,7 +547,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector212
 400aa000  w      .boot1	00000000 vector856
 00000000 g       *ABS*	00000000 __core0_irq_stack_size__
-400afde0 g     F .text	0000000c mcanconf_errorcb
+400afe90 g     F .text	0000000c mcanconf_errorcb
 400aa000  w      .boot1	00000000 vector672
 400aa000  w      .boot1	00000000 vector576
 400aa000  w      .boot1	00000000 vector899
@@ -570,7 +570,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector130
 400aa000  w      .boot1	00000000 vector788
 400aa000  w      .boot1	00000000 vector616
-400af750 g     F .text	0000007a vector246
+400af800 g     F .text	0000007a vector246
 400aa000  w      .boot1	00000000 vector858
 400aa000  w      .boot1	00000000 vector705
 400aa000  w      .boot1	00000000 vector331
@@ -619,7 +619,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector601
 400aa000  w      .boot1	00000000 vector231
 400aa000  w      .boot1	00000000 vector968
-400afcf0 g     F .text	00000076 sysTimeSetup
+400afda0 g     F .text	00000076 sysTimeSetup
 400aa760 g     F .text	00000060 vector66
 400aa000  w      .boot1	00000000 vector29
 400aa000  w      .boot1	00000000 vector135
@@ -639,7 +639,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector262
 400abd80 g     F .text	00000154 edmaInit
 400aa000  w      .boot1	00000000 vector996
-400afc70 g     F .text	00000002 osalExitCriticalFromISR
+400afd20 g     F .text	00000002 osalExitCriticalFromISR
 400aa000  w      .boot1	00000000 vector751
 400aa000  w      .boot1	00000000 vector208
 400aa000  w      .boot1	00000000 vector482
@@ -659,21 +659,21 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector194
 400aa000  w      .boot1	00000000 vector32
 400aa000  w      .boot1	00000000 vector693
-400af9f0 g     F .text	0000002c osalSysTimeSetup
+400afaa0 g     F .text	0000002c osalSysTimeSetup
 400aa000  w      .boot1	00000000 vector951
 400aa000  w      .boot1	00000000 vector810
 400aa000  w      .boot1	00000000 vector549
 400aa000  w      .boot1	00000000 vector199
 400aa000  w      .boot1	00000000 vector741
 400aa000  w      .boot1	00000000 vector448
-400af440 g     F .text	00000062 SPCSetPeripheralClockMode
+400af4f0 g     F .text	00000062 SPCSetPeripheralClockMode
 400aa000  w      .boot1	00000000 vector589
 400ac3d0 g     F .text	00000118 can_lld_getDLC
 400aa000  w      .boot1	00000000 vector131
 400aa000  w      .boot1	00000000 vector775
 400aa000  w      .boot1	00000000 vector622
 400aa000  w      .boot1	00000000 vector252
-400b03c4 g       .sdata	00000000 __data_end__
+400b0268 g       .sdata	00000000 __data_end__
 400aa000  w      .boot1	00000000 vector0
 400aa000  w      .boot1	00000000 vector828
 400aa000  w      .boot1	00000000 vector667
@@ -685,7 +685,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector651
 400aa000  w      .boot1	00000000 vector281
 400aa000  w      .boot1	00000000 vector805
-400af4f0  w    F .text	00000008 irqSysHalt
+400af5a0  w    F .text	00000008 irqSysHalt
 400aa000  w      .boot1	00000000 vector1021
 400aa000  w      .boot1	00000000 vector570
 400aa000  w      .boot1	00000000 vector422
@@ -695,8 +695,8 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector145
 400aa000  w      .boot1	00000000 vector777
 400aa000  w      .boot1	00000000 vector964
-400b0528 g       .bss	00000000 __bss_end__
-400b03bc g     O .data	00000008 eirqconf
+400b03dc g       .bss	00000000 __bss_end__
+400b0260 g     O .data	00000008 eirqconf
 400ab920 g     F .text	00000066 vector107
 400aa000  w      .boot1	00000000 vector40
 400aa000  w      .boot1	00000000 vector732
@@ -762,14 +762,14 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector887
 400aa000  w      .boot1	00000000 vector634
 400aa000  w      .boot1	00000000 vector264
-400b04c4 g     O .bss	00000010 CAND2
+400b0378 g     O .bss	00000010 CAND2
 400aa000  w      .boot1	00000000 vector916
 400aa960 g     F .text	00000066 vector71
 400aa000  w      .boot1	00000000 vector842
 400aa000  w      .boot1	00000000 vector510
 400aa000  w      .boot1	00000000 vector160
 400a82a6  w    F .boot0	00000000 __late_init
-400af500 g     F .text	000000c8 manage_eirq_interrupt
+400af5b0 g     F .text	000000c8 manage_eirq_interrupt
 400aa000  w      .boot1	00000000 vector344
 400aa000  w      .boot1	00000000 vector559
 400aa000  w      .boot1	00000000 vector215
@@ -779,19 +779,19 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector507
 400aa000  w      .boot1	00000000 vector157
 400aa000  w      .boot1	00000000 vector416
-400b0150  w    F .text	0000001a largememcpy
+400b00a0  w    F .text	0000001a largememcpy
 400aa000  w      .boot1	00000000 vector490
 400abb50 g     F .text	00000066 vector112
 400aa000  w      .boot1	00000000 vector727
 400aa000  w      .boot1	00000000 vector423
-400af3b0 g     F .text	00000086 SPCSetRunMode
+400af460 g     F .text	00000086 SPCSetRunMode
 00010000 g       *ABS*	00000000 __dram0_size__
 400aa000  w      .boot1	00000000 vector995
-400b01f0 g     O .data	000000ac can_config_mcanconf
+400b0140 g     O .data	000000ac can_config_mcanconf
 400aa000  w      .boot1	00000000 vector826
 400aa000  w      .boot1	00000000 vector532
 400aa000  w      .boot1	00000000 vector182
-400ad650 g     F .text	00000d86 can_lld_start
+400ad6d0 g     F .text	00000dba can_lld_start
 400aa000  w      .boot1	00000000 vector466
 400aa000  w      .boot1	00000000 vector950
 400aa000  w      .boot1	00000000 vector1000
@@ -825,11 +825,11 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector818
 400aa000  w      .boot1	00000000 vector943
 400ab3e0 g     F .text	00000066 vector95
-400afc20 g     F .text	0000003e osalThreadDelayMilliseconds
+400afcd0 g     F .text	0000003e osalThreadDelayMilliseconds
 400aa000  w      .boot1	00000000 vector731
 400aa000  w      .boot1	00000000 vector830
 400aa000  w      .boot1	00000000 vector991
-400afbf0 g     F .text	00000030 vector226
+400afca0 g     F .text	00000030 vector226
 400aa000  w      .boot1	00000000 vector670
 400aa000  w      .boot1	00000000 vector49
 400aa000  w      .boot1	00000000 vector44
@@ -847,7 +847,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector442
 400aa000  w      .boot1	00000000 vector911
 400aa000  w      .boot1	00000000 vector336
-400aa000  w      .boot1	00000000 vector686
+400ad4c0 g     F .text	0000001c vector686
 400aae30 g     F .text	00000066 vector82
 400aa000  w      .boot1	00000000 vector379
 400aa000  w      .boot1	00000000 vector426
@@ -864,17 +864,17 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector729
 400aa000  w      .boot1	00000000 vector342
 400aa000  w      .boot1	00000000 vector149
-400aea30 g     F .text	0000014c pal_init
+400aeae0 g     F .text	0000014c pal_init
 400aa000  w      .boot1	00000000 vector407
 400aa000  w      .boot1	00000000 vector878
-400b0170 g     F .text	00000016 memset
+400b00c0 g     F .text	00000016 memset
 400aa000  w      .boot1	00000000 vector387
 400a81f4  w      .boot0	00000000 _IVOR7
 400aa000  w      .boot1	00000000 vector933
 400a81f4  w      .boot0	00000000 _IVOR2
 400aa000  w      .boot1	00000000 vector602
 400aa000  w      .boot1	00000000 vector232
-400afee0 g     F .text	0000023c main
+400aff90 g     F .text	000000de main
 400aa000  w      .boot1	00000000 vector635
 400aa000  w      .boot1	00000000 vector265
 400aa000  w      .boot1	00000000 vector880
@@ -895,7 +895,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector774
 400aa000  w      .boot1	00000000 vector604
 400aa000  w      .boot1	00000000 vector234
-400ad4e0 g     F .text	0000001c vector689
+400ad520 g     F .text	0000001c vector689
 400aa5e0 g     F .text	00000060 vector62
 400aa000  w      .boot1	00000000 vector25
 400aa000  w      .boot1	00000000 vector710
@@ -925,7 +925,7 @@ SYMBOL TABLE:
 400ab0d0 g     F .text	00000066 vector88
 400aa000  w      .boot1	00000000 vector722
 400aa000  w      .boot1	00000000 vector769
-400afdc0 g     F .text	00000002 irq_cfg_init
+400afe70 g     F .text	00000002 irq_cfg_init
 400aa000  w      .boot1	00000000 vector569
 400aa000  w      .boot1	00000000 vector664
 400aa000  w      .boot1	00000000 vector294
@@ -948,7 +948,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector223
 400aa000  w      .boot1	00000000 vector881
 400aa000  w      .boot1	00000000 vector945
-400afdf0 g     F .text	00000078 mcanconf_rxreceive
+400afea0 g     F .text	000000ee mcanconf_rxreceive
 400aa000  w      .boot1	00000000 vector892
 400a81f4  w      .boot0	00000000 _IVOR11
 400aa000  w      .boot1	00000000 vector410
@@ -977,13 +977,13 @@ SYMBOL TABLE:
 400a8300 g       .boot1	00000000 C0_IVORS
 400aa000  w      .boot1	00000000 vector225
 400aa000  w      .boot1	00000000 vector886
-400afdd0 g     F .text	00000002 swirq_init_prio
+400afe80 g     F .text	00000002 swirq_init_prio
 400aa000  w      .boot1	00000000 vector909
 400aa000  w      .boot1	00000000 vector308
 400aa000  w      .boot1	00000000 vector537
 400aa000  w      .boot1	00000000 vector187
 400aa000  w      .boot1	00000000 vector1015
-400ad540 g     F .text	0000010a can_lld_init
+400ad580 g     F .text	00000144 can_lld_init
 400aa000  w      .boot1	00000000 vector804
 400aa000  w      .boot1	00000000 vector370
 400aa000  w      .boot1	00000000 vector337
@@ -1017,7 +1017,7 @@ SYMBOL TABLE:
 400aa460 g     F .text	00000060 vector58
 400aa000  w      .boot1	00000000 vector618
 400aa000  w      .boot1	00000000 vector248
-400b04d4 g     O .bss	00000010 CAND7
+400b0388 g     O .bss	00000010 CAND7
 400aa000  w      .boot1	00000000 vector479
 400aa000  w      .boot1	00000000 vector343
 400a81f4  w      .boot0	00000000 _IVOR0
@@ -1040,7 +1040,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector684
 400aa000  w      .boot1	00000000 vector987
 400aa000  w      .boot1	00000000 vector139
-400aef50 g     F .text	00000432 spc_clock_init
+400af000 g     F .text	00000432 spc_clock_init
 400aa000  w      .boot1	00000000 vector503
 400aa000  w      .boot1	00000000 vector153
 400aa000  w      .boot1	00000000 vector514
@@ -1137,11 +1137,11 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector593
 400aa000  w      .boot1	00000000 vector742
 400aa000  w      .boot1	00000000 vector780
-400afd70 g     F .text	0000002e sysTimeReset
+400afe20 g     F .text	0000002e sysTimeReset
 400aa000  w      .boot1	00000000 vector413
 400a81f4  w      .boot0	00000000 _IVOR9
 400aa000  w      .boot1	00000000 vector866
-400afa20 g     F .text	00000014 osalSysTimeReset
+400afad0 g     F .text	00000014 osalSysTimeReset
 52800000 g       .core2_stacks	00000000 __irq_stack_base__
 52800000 g       .core2_stacks	00000000 __main_thread_stack_base__
 400aa000  w      .boot1	00000000 vector821
@@ -1216,10 +1216,9 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector692
 400aa000  w      .boot1	00000000 vector847
 00000800 g       *ABS*	00000000 __core0_process_stack_size__
-400b0120 g     F .text	0000002c componentsInit
+400b0070 g     F .text	0000002c componentsInit
 400aa000  w      .boot1	00000000 vector48
-400afda0 g     F .text	0000001c boardInit
-400b029c g     O .data	000000ac can_config_mcanconf1
+400afe50 g     F .text	0000001c boardInit
 400aa000  w      .boot1	00000000 vector659
 400aa000  w      .boot1	00000000 vector289
 400aa000  w      .boot1	00000000 vector663
@@ -1254,7 +1253,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector800
 50800000 g       .boot0	00000000 __dram0_start__
 400aa000  w      .boot1	00000000 vector385
-400af390 g     F .text	00000014 __early_init
+400af440 g     F .text	00000014 __early_init
 400a81f0  w      .boot0	00000000 _C0_IVOR13
 400aa000  w      .boot1	00000000 vector338
 400aa000  w      .boot1	00000000 vector969
@@ -1277,7 +1276,7 @@ SYMBOL TABLE:
 400aa000  w      .boot1	00000000 vector350
 400aa000  w      .boot1	00000000 vector997
 400aa000  w      .boot1	00000000 vector854
-400afc60 g     F .text	00000002 osalEnterCriticalFromISR
+400afd10 g     F .text	00000002 osalEnterCriticalFromISR
 400aa000  w      .boot1	00000000 vector941
 400aa000  w      .boot1	00000000 vector454
 400aa000  w      .boot1	00000000 vector708

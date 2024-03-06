@@ -1,0 +1,298 @@
+18:58:35 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling boot.s
+Compiling crt0.s
+Compiling vectors.s
+Compiling ivor.s
+Compiling core0.c
+Compiling cache.c
+Compiling spc5_lld.c
+Compiling spc5_edma.c
+Compiling can_lld.c
+Compiling pal.c
+Compiling clock.c
+Compiling irq.c
+Compiling eirq.c
+Compiling swirq.c
+Compiling osal.c
+Compiling systimer.c
+Compiling can_lld_cfg.c
+Compiling board.c
+Compiling irq_cfg.c
+Compiling eirq_cfg.c
+Compiling swirq_cfg.c
+Compiling main.c
+Compiling components.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  33166	    532	   4452	  38150	   9506	build/out.elf
+
+Done
+19:02:18 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+19:06:35 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'mcanconf_rxreceive':
+main.c:78:13: warning: implicit declaration of function 'palSetPad' [-Wimplicit-function-declaration]
+             palSetPad(PORT_LED9, PAD_LED9);
+             ^
+main.c:78:23: error: 'PORT_LED9' undeclared (first use in this function)
+             palSetPad(PORT_LED9, PAD_LED9);
+                       ^
+main.c:78:23: note: each undeclared identifier is reported only once for each function it appears in
+main.c:78:34: error: 'PAD_LED9' undeclared (first use in this function)
+             palSetPad(PORT_LED9, PAD_LED9);
+                                  ^
+main.c:80:13: warning: implicit declaration of function 'palClearPad' [-Wimplicit-function-declaration]
+             palClearPad(PORT_LED9, PAD_LED9);
+             ^
+main.c:87:23: error: 'PORT_LED10' undeclared (first use in this function)
+             palSetPad(PORT_LED10, PAD_LED10);
+                       ^
+main.c:87:35: error: 'PAD_LED10' undeclared (first use in this function)
+             palSetPad(PORT_LED10, PAD_LED10);
+                                   ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:10:50 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling core0.c
+Compiling main.c
+Compiling components.c
+main.c: In function 'mcanconf_rxreceive':
+main.c:78:13: warning: implicit declaration of function 'palSetPad' [-Wimplicit-function-declaration]
+             palSetPad(PORT_LED9, PAD_LED9);
+             ^
+main.c:78:23: error: 'PORT_LED9' undeclared (first use in this function)
+             palSetPad(PORT_LED9, PAD_LED9);
+                       ^
+main.c:78:23: note: each undeclared identifier is reported only once for each function it appears in
+main.c:78:34: error: 'PAD_LED9' undeclared (first use in this function)
+             palSetPad(PORT_LED9, PAD_LED9);
+                                  ^
+main.c:80:13: warning: implicit declaration of function 'palClearPad' [-Wimplicit-function-declaration]
+             palClearPad(PORT_LED9, PAD_LED9);
+             ^
+main.c:87:23: error: 'PORT_LED10' undeclared (first use in this function)
+             palSetPad(PORT_LED10, PAD_LED10);
+                       ^
+main.c:87:35: error: 'PAD_LED10' undeclared (first use in this function)
+             palSetPad(PORT_LED10, PAD_LED10);
+                                   ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:11:25 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+build/obj/can_lld_cfg.o:(.data.can_config_mcanconf1+0x14): undefined reference to `mcanconf1_rxreceive'
+collect2.exe: error: ld returned 1 exit status
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:164: build/out.elf] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:18:04 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Linking build/out.elf
+build/obj/can_lld_cfg.o:(.data.can_config_mcanconf1+0x14): undefined reference to `mcanconf1_rxreceive'
+collect2.exe: error: ld returned 1 exit status
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:164: build/out.elf] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:18:15 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+In file included from ./components/spc58ecxx_platform_component_rla/lib/include/platform.h:28:0,
+                 from ./components/components.h:35,
+                 from main.c:9:
+./components/spc58ecxx_platform_component_rla/lib/include/spc58xcxx.h:17203:51: error: expected identifier or '(' before 'volatile'
+ #define SIUL2                                  (*(volatile struct SIUL2_tag *) 0xf7fc0000UL)
+                                                   ^
+./components/spc58ecxx_board_initialization_component_rla/lib/include/pal.h:439:4: note: in expansion of macro 'SIUL2'
+   (SIUL2.GPDO[((port) * 16U) + (pad)].R = ~SIUL2.GPDO[((port) * 16U) + (pad)].R)
+    ^
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/siul_lld.h:84:50: note: in expansion of macro 'pal_togglepad'
+ #define siul_lld_togglepad(port, pin)            pal_togglepad(port, pin)
+                                                  ^
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/siul_lld.h:139:50: note: in expansion of macro 'siul_lld_togglepad'
+ #define pal_lld_togglepad(port, pin)             siul_lld_togglepad(port, pin)
+                                                  ^
+main.c:13:1: note: in expansion of macro 'pal_lld_togglepad'
+ pal_lld_togglepad(PORT_F, PF_LED2);
+ ^
+./components/spc58ecxx_platform_component_rla/lib/include/spc58xcxx.h:17203:80: error: expected ')' before numeric constant
+ #define SIUL2                                  (*(volatile struct SIUL2_tag *) 0xf7fc0000UL)
+                                                                                ^
+./components/spc58ecxx_board_initialization_component_rla/lib/include/pal.h:439:4: note: in expansion of macro 'SIUL2'
+   (SIUL2.GPDO[((port) * 16U) + (pad)].R = ~SIUL2.GPDO[((port) * 16U) + (pad)].R)
+    ^
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/siul_lld.h:84:50: note: in expansion of macro 'pal_togglepad'
+ #define siul_lld_togglepad(port, pin)            pal_togglepad(port, pin)
+                                                  ^
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/siul_lld.h:139:50: note: in expansion of macro 'siul_lld_togglepad'
+ #define pal_lld_togglepad(port, pin)             siul_lld_togglepad(port, pin)
+                                                  ^
+main.c:13:1: note: in expansion of macro 'pal_lld_togglepad'
+ pal_lld_togglepad(PORT_F, PF_LED2);
+ ^
+In file included from ./components/spc58ecxx_board_initialization_component_rla/cfg/board.h:16:0,
+                 from ./components/components.h:36,
+                 from main.c:9:
+./components/spc58ecxx_board_initialization_component_rla/lib/include/pal.h:439:9: error: expected ')' before '.' token
+   (SIUL2.GPDO[((port) * 16U) + (pad)].R = ~SIUL2.GPDO[((port) * 16U) + (pad)].R)
+         ^
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/siul_lld.h:84:50: note: in expansion of macro 'pal_togglepad'
+ #define siul_lld_togglepad(port, pin)            pal_togglepad(port, pin)
+                                                  ^
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/siul_lld.h:139:50: note: in expansion of macro 'siul_lld_togglepad'
+ #define pal_lld_togglepad(port, pin)             siul_lld_togglepad(port, pin)
+                                                  ^
+main.c:13:1: note: in expansion of macro 'pal_lld_togglepad'
+ pal_lld_togglepad(PORT_F, PF_LED2);
+ ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:19:25 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+In file included from ./components/spc58ecxx_platform_component_rla/lib/include/platform.h:28:0,
+                 from ./components/components.h:35,
+                 from main.c:9:
+./components/spc58ecxx_platform_component_rla/lib/include/spc58xcxx.h:17203:51: error: expected identifier or '(' before 'volatile'
+ #define SIUL2                                  (*(volatile struct SIUL2_tag *) 0xf7fc0000UL)
+                                                   ^
+./components/spc58ecxx_board_initialization_component_rla/lib/include/pal.h:439:4: note: in expansion of macro 'SIUL2'
+   (SIUL2.GPDO[((port) * 16U) + (pad)].R = ~SIUL2.GPDO[((port) * 16U) + (pad)].R)
+    ^
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/siul_lld.h:84:50: note: in expansion of macro 'pal_togglepad'
+ #define siul_lld_togglepad(port, pin)            pal_togglepad(port, pin)
+                                                  ^
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/siul_lld.h:139:50: note: in expansion of macro 'siul_lld_togglepad'
+ #define pal_lld_togglepad(port, pin)             siul_lld_togglepad(port, pin)
+                                                  ^
+main.c:13:1: note: in expansion of macro 'pal_lld_togglepad'
+ pal_lld_togglepad(PORT_F, PF_LED2);
+ ^
+./components/spc58ecxx_platform_component_rla/lib/include/spc58xcxx.h:17203:80: error: expected ')' before numeric constant
+ #define SIUL2                                  (*(volatile struct SIUL2_tag *) 0xf7fc0000UL)
+                                                                                ^
+./components/spc58ecxx_board_initialization_component_rla/lib/include/pal.h:439:4: note: in expansion of macro 'SIUL2'
+   (SIUL2.GPDO[((port) * 16U) + (pad)].R = ~SIUL2.GPDO[((port) * 16U) + (pad)].R)
+    ^
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/siul_lld.h:84:50: note: in expansion of macro 'pal_togglepad'
+ #define siul_lld_togglepad(port, pin)            pal_togglepad(port, pin)
+                                                  ^
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/siul_lld.h:139:50: note: in expansion of macro 'siul_lld_togglepad'
+ #define pal_lld_togglepad(port, pin)             siul_lld_togglepad(port, pin)
+                                                  ^
+main.c:13:1: note: in expansion of macro 'pal_lld_togglepad'
+ pal_lld_togglepad(PORT_F, PF_LED2);
+ ^
+In file included from ./components/spc58ecxx_board_initialization_component_rla/cfg/board.h:16:0,
+                 from ./components/components.h:36,
+                 from main.c:9:
+./components/spc58ecxx_board_initialization_component_rla/lib/include/pal.h:439:9: error: expected ')' before '.' token
+   (SIUL2.GPDO[((port) * 16U) + (pad)].R = ~SIUL2.GPDO[((port) * 16U) + (pad)].R)
+         ^
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/siul_lld.h:84:50: note: in expansion of macro 'pal_togglepad'
+ #define siul_lld_togglepad(port, pin)            pal_togglepad(port, pin)
+                                                  ^
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/siul_lld.h:139:50: note: in expansion of macro 'siul_lld_togglepad'
+ #define pal_lld_togglepad(port, pin)             siul_lld_togglepad(port, pin)
+                                                  ^
+main.c:13:1: note: in expansion of macro 'pal_lld_togglepad'
+ pal_lld_togglepad(PORT_F, PF_LED2);
+ ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:21:16 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+build/obj/can_lld_cfg.o:(.data.can_config_mcanconf1+0x14): undefined reference to `mcanconf1_rxreceive'
+collect2.exe: error: ld returned 1 exit status
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:164: build/out.elf] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:22:12 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+build/obj/can_lld_cfg.o:(.data.can_config_mcanconf1+0x14): undefined reference to `mcanconf1_rxreceive'
+collect2.exe: error: ld returned 1 exit status
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:164: build/out.elf] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:25:12 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:114:18: error: 'CAND1' undeclared (first use in this function)
+   can_lld_start(&CAND1, &can_config_mcanconf); /*MCAN SUB  0 CAN 1*/
+                  ^
+main.c:114:18: note: each undeclared identifier is reported only once for each function it appears in
+main.c:104:19: warning: unused variable 'txf1' [-Wunused-variable]
+   CANTxFrame txf, txf1;
+                   ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:27:36 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling core0.c
+Compiling spc5_lld.c
+Compiling spc5_edma.c
+Compiling can_lld.c
+Compiling can_lld_cfg.c
+Compiling main.c
+Compiling components.c
+main.c: In function 'main':
+main.c:104:19: warning: unused variable 'txf1' [-Wunused-variable]
+   CANTxFrame txf, txf1;
+                   ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  32990	    360	   4468	  37818	   93ba	build/out.elf
+
+Done
+19:27:48 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+19:28:31 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:140:63: error: 'txf' undeclared (first use in this function)
+     returnvalue = can_lld_transmit(&CAND1, CAN_ANY_TXBUFFER, &txf);
+                                                               ^
+main.c:140:63: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:32:32 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:140:63: error: 'txf' undeclared (first use in this function)
+     returnvalue = can_lld_transmit(&CAND1, CAN_ANY_TXBUFFER, &txf);
+                                                               ^
+main.c:140:63: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:33:05 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  32990	    360	   4468	  37818	   93ba	build/out.elf
+
+Done

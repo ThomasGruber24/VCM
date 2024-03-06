@@ -27,7 +27,7 @@ Discarded input sections
  .debug_aranges
                 0x00000000       0x18 build/obj/core0.o
  .debug_line    0x00000000       0x1d build/obj/core0.o
- .debug_str     0x00000000      0x260 build/obj/core0.o
+ .debug_str     0x00000000      0x248 build/obj/core0.o
  .comment       0x00000000       0x8f build/obj/core0.o
  .text          0x00000000        0x0 build/obj/cache.o
  .data          0x00000000        0x0 build/obj/cache.o
@@ -74,7 +74,7 @@ Discarded input sections
  .data          0x00000000        0x0 build/obj/can_lld.o
  .bss           0x00000000        0x0 build/obj/can_lld.o
  .text.can_lld_stop
-                0x00000000       0xec build/obj/can_lld.o
+                0x00000000      0x11e build/obj/can_lld.o
  .text          0x00000000        0x0 build/obj/pal.o
  .data          0x00000000        0x0 build/obj/pal.o
  .bss           0x00000000        0x0 build/obj/pal.o
@@ -143,6 +143,8 @@ Discarded input sections
  .text          0x00000000        0x0 build/obj/can_lld_cfg.o
  .data          0x00000000        0x0 build/obj/can_lld_cfg.o
  .bss           0x00000000        0x0 build/obj/can_lld_cfg.o
+ .data.can_config_mcanconf1
+                0x00000000       0xac build/obj/can_lld_cfg.o
  .text          0x00000000        0x0 build/obj/board.o
  .data          0x00000000        0x0 build/obj/board.o
  .bss           0x00000000        0x0 build/obj/board.o
@@ -292,126 +294,126 @@ LOAD c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.wi
  *(.vectors)
  .vectors       0x400a9000     0x1002 build/obj/vectors.o
                 0x400a9000                _vectors
-                0x400aa000                vector276
                 0x400aa000                vector827
                 0x400aa000                vector403
                 0x400aa000                vector444
                 0x400aa000                vector837
+                0x400aa000                vector937
+                0x400aa000                vector276
                 0x400aa000                vector646
-                0x400aa000                vector120
-                0x400aa000                vector710
                 0x400aa000                vector548
                 0x400aa000                vector464
                 0x400aa000                vector198
                 0x400aa000                vector971
-                0x400aa000                vector937
+                0x400aa000                vector120
+                0x400aa000                vector50
                 0x400aa000                vector723
-                0x400aa000                vector15
-                0x400aa000                vector769
+                0x400aa000                vector848
                 0x400aa000                vector569
                 0x400aa000                vector664
                 0x400aa000                vector294
                 0x400aa000                vector529
+                0x400aa000                vector179
+                0x400aa000                vector769
                 0x400aa000                vector722
-                0x400aa000                vector725
-                0x400aa000                vector848
                 0x400aa000                vector1017
                 0x400aa000                vector501
                 0x400aa000                vector151
                 0x400aa000                vector487
-                0x400aa000                vector50
+                0x400aa000                vector725
+                0x400aa000                vector15
+                0x400aa000                vector710
                 0x400aa000                vector25
-                0x400aa000                vector234
-                0x400aa000                vector387
                 0x400aa000                vector933
                 0x400aa000                vector602
                 0x400aa000                vector232
                 0x400aa000                vector635
+                0x400aa000                vector265
+                0x400aa000                vector387
                 0x400aa000                vector878
-                0x400aa000                vector407
-                0x400aa000                vector757
                 0x400aa000                vector772
                 0x400aa000                vector729
                 0x400aa000                vector342
                 0x400aa000                vector149
-                0x400aa000                vector265
+                0x400aa000                vector407
                 0x400aa000                vector880
                 0x400aa000                vector401
-                0x400aa000                vector1003
+                0x400aa000                vector351
                 0x400aa000                vector759
                 0x400aa000                vector982
                 0x400aa000                vector774
                 0x400aa000                vector604
+                0x400aa000                vector234
+                0x400aa000                vector1003
                 0x400aa000                vector163
-                0x400aa000                vector513
-                0x400aa000                vector351
                 0x400aa000                vector481
                 0x400aa000                vector220
                 0x400aa000                vector835
                 0x400aa000                vector421
-                0x400aa000                vector179
+                0x400aa000                vector513
                 0x400aa000                vector764
                 0x400aa000                vector990
-                0x400aa000                vector308
+                0x400aa000                vector786
                 0x400aa000                vector537
                 0x400aa000                vector187
                 0x400aa000                vector1015
                 0x400aa000                vector804
+                0x400aa000                vector370
+                0x400aa000                vector308
                 0x400aa000                vector909
-                0x400aa000                vector886
-                0x400aa000                vector424
                 0x400aa000                vector843
                 0x400aa000                vector467
                 0x400aa000                vector680
                 0x400aa000                vector225
-                0x400aa000                vector370
+                0x400aa000                vector886
                 0x400aa000                vector337
                 0x400aa000                vector739
-                0x400aa000                vector1009
+                0x400aa000                vector302
                 0x400aa000                vector814
                 0x400aa000                vector542
                 0x400aa000                vector192
                 0x400aa000                vector516
+                0x400aa000                vector166
+                0x400aa000                vector1009
                 0x400aa000                vector551
-                0x400aa000                vector127
-                0x400aa000                vector302
                 0x400aa000                vector30
                 0x400aa000                vector841
                 0x400aa000                vector382
                 0x400aa000                vector883
+                0x400aa000                vector127
+                0x400aa000                vector424
                 0x400aa000                vector599
                 0x400aa000                vector494
-                0x400aa000                vector556
-                0x400aa000                vector743
                 0x400aa000                vector437
                 0x400aa000                vector1023
                 0x400aa000                vector134
                 0x400aa000                vector223
+                0x400aa000                vector881
+                0x400aa000                vector743
                 0x400aa000                vector988
-                0x400aa000                vector46
-                0x400aa000                vector786
                 0x400aa000                vector794
                 0x400aa000                vector638
                 0x400aa000                vector268
                 0x400aa000                vector34
-                0x400aa000                vector881
+                0x400aa000                vector46
                 0x400aa000                vector945
                 0x400aa000                vector892
-                0x400aa000                vector662
+                0x400aa000                vector410
                 0x400aa000                vector292
                 0x400aa000                vector325
                 0x400aa000                vector367
                 0x400aa000                vector386
+                0x400aa000                vector556
+                0x400aa000                vector662
                 0x400aa000                vector994
-                0x400aa000                vector218
-                0x400aa000                vector410
                 0x400aa000                vector322
                 0x400aa000                vector888
                 0x400aa000                vector713
                 0x400aa000                vector341
+                0x400aa000                vector218
+                0x400aa000                vector757
                 0x400aa000                vector393
                 0x400aa000                vector8
-                0x400aa000                vector582
                 0x400aa000                vector634
                 0x400aa000                vector264
                 0x400aa000                vector916
@@ -486,18 +488,18 @@ LOAD c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.wi
                 0x400aa000                vector267
                 0x400aa000                vector117
                 0x400aa000                vector566
-                0x400aa000                vector485
                 0x400aa000                vector675
                 0x400aa000                vector704
                 0x400aa000                vector222
                 0x400aa000                vector978
+                0x400aa000                vector582
+                0x400aa000                vector485
                 0x400aa000                vector426
-                0x400aa000                vector379
                 0x400aa000                vector956
                 0x400aa000                vector442
                 0x400aa000                vector911
                 0x400aa000                vector336
-                0x400aa000                vector686
+                0x400aa000                vector379
                 0x400aa000                vector943
                 0x400aa000                vector818
                 0x400aa000                vector572
@@ -528,7 +530,6 @@ LOAD c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.wi
                 0x400aa000                vector873
                 0x400aa000                vector656
                 0x400aa000                vector303
-                0x400aa000                vector166
                 0x400aa000                vector434
                 0x400aa000                vector594
                 0x400aa000                vector489
@@ -828,36 +829,36 @@ LOAD c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.wi
                 0x400aa000                vector378
                 0x400aa000                vector436
                 0x400aa000                vector650
-                0x400aa000                vector924
                 0x400aa000                vector993
                 0x400aa000                vector613
                 0x400aa000                vector492
                 0x400aa000                vector495
+                0x400aa000                vector128
+                0x400aa000                vector924
                 0x400aa000                vector174
-                0x400aa000                vector524
-                0x400aa000                vector362
                 0x400aa000                vector211
                 0x400aa000                vector418
                 0x400aa000                vector889
                 0x400aa000                vector450
-                0x400aa000                vector128
+                0x400aa000                vector524
                 0x400aa000                vector753
                 0x400aa000                vector844
-                0x400aa000                vector16
+                0x400aa000                vector552
                 0x400aa000                vector960
                 0x400aa000                vector714
                 0x400aa000                vector595
                 0x400aa000                vector946
+                0x400aa000                vector839
+                0x400aa000                vector16
                 0x400aa000                vector51
-                0x400aa000                vector460
-                0x400aa000                vector552
                 0x400aa000                vector765
                 0x400aa000                vector1008
                 0x400aa000                vector677
                 0x400aa000                vector13
+                0x400aa000                vector460
+                0x400aa000                vector362
                 0x400aa000                vector798
                 0x400aa000                vector300
-                0x400aa000                vector1001
                 0x400aa000                vector652
                 0x400aa000                vector282
                 0x400aa000                vector608
@@ -873,13 +874,13 @@ LOAD c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.wi
                 0x400aa000                vector697
                 0x400aa000                vector311
                 0x400aa000                vector133
-                0x400aa000                vector349
                 0x400aa000                vector354
                 0x400aa000                vector624
                 0x400aa000                vector254
                 0x400aa000                vector763
+                0x400aa000                vector1001
+                0x400aa000                vector349
                 0x400aa000                vector929
-                0x400aa000                vector687
                 0x400aa000                vector144
                 0x400aa000                vector644
                 0x400aa000                vector274
@@ -1004,7 +1005,6 @@ LOAD c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.wi
                 0x400aa000                vector476
                 0x400aa000                vector736
                 0x400aa000                vector928
-                0x400aa000                vector839
                 0x400aa000                vector989
                 0x400aa000                vector610
                 0x400aa000                vector384
@@ -1261,7 +1261,7 @@ destructors     0x400aa004        0x0
  *(.text_vle.*)
  *(.gnu.linkonce.t_vle.*)
 
-.text           0x400aa010     0x6176
+.text           0x400aa010     0x60c6
  *(.text)
  *(.text.*)
  .text.spc5LLDInit
@@ -1538,224 +1538,228 @@ destructors     0x400aa004        0x0
  .text.can_lld_l1_handler
                 0x400acd30      0x78c build/obj/can_lld.o
  *fill*         0x400ad4bc        0x4 
- .text.vector688
+ .text.vector686
                 0x400ad4c0       0x1c build/obj/can_lld.o
-                0x400ad4c0                vector688
+                0x400ad4c0                vector686
  *fill*         0x400ad4dc        0x4 
- .text.vector689
+ .text.vector687
                 0x400ad4e0       0x1c build/obj/can_lld.o
-                0x400ad4e0                vector689
+                0x400ad4e0                vector687
  *fill*         0x400ad4fc        0x4 
- .text.vector694
+ .text.vector688
                 0x400ad500       0x1c build/obj/can_lld.o
-                0x400ad500                vector694
+                0x400ad500                vector688
  *fill*         0x400ad51c        0x4 
- .text.vector695
+ .text.vector689
                 0x400ad520       0x1c build/obj/can_lld.o
-                0x400ad520                vector695
+                0x400ad520                vector689
  *fill*         0x400ad53c        0x4 
+ .text.vector694
+                0x400ad540       0x1c build/obj/can_lld.o
+                0x400ad540                vector694
+ *fill*         0x400ad55c        0x4 
+ .text.vector695
+                0x400ad560       0x1c build/obj/can_lld.o
+                0x400ad560                vector695
+ *fill*         0x400ad57c        0x4 
  .text.can_lld_init
-                0x400ad540      0x10a build/obj/can_lld.o
-                0x400ad540                can_lld_init
- *fill*         0x400ad64a        0x6 
+                0x400ad580      0x144 build/obj/can_lld.o
+                0x400ad580                can_lld_init
+ *fill*         0x400ad6c4        0xc 
  .text.can_lld_start
-                0x400ad650      0xd86 build/obj/can_lld.o
-                0x400ad650                can_lld_start
- *fill*         0x400ae3d6        0xa 
+                0x400ad6d0      0xdba build/obj/can_lld.o
+                0x400ad6d0                can_lld_start
+ *fill*         0x400ae48a        0x6 
  .text.can_lld_transmit
-                0x400ae3e0      0x2f6 build/obj/can_lld.o
-                0x400ae3e0                can_lld_transmit
- *fill*         0x400ae6d6        0xa 
+                0x400ae490      0x2f6 build/obj/can_lld.o
+                0x400ae490                can_lld_transmit
+ *fill*         0x400ae786        0xa 
  .text.can_lld_receive
-                0x400ae6e0      0x348 build/obj/can_lld.o
-                0x400ae6e0                can_lld_receive
- *fill*         0x400aea28        0x8 
+                0x400ae790      0x348 build/obj/can_lld.o
+                0x400ae790                can_lld_receive
+ *fill*         0x400aead8        0x8 
  .text.pal_init
-                0x400aea30      0x14c build/obj/pal.o
-                0x400aea30                pal_init
- *fill*         0x400aeb7c        0x4 
+                0x400aeae0      0x14c build/obj/pal.o
+                0x400aeae0                pal_init
+ *fill*         0x400aec2c        0x4 
  .text.spc_clear_fccu_rgm
-                0x400aeb80      0x128 build/obj/clock.o
- *fill*         0x400aeca8        0x8 
+                0x400aec30      0x128 build/obj/clock.o
+ *fill*         0x400aed58        0x8 
  .text.SPCSetPFlashController
-                0x400aecb0      0x18c build/obj/clock.o
- *fill*         0x400aee3c        0x4 
+                0x400aed60      0x18c build/obj/clock.o
+ *fill*         0x400aeeec        0x4 
  .text.SPCSetPRamController
-                0x400aee40       0xc2 build/obj/clock.o
- *fill*         0x400aef02        0xe 
+                0x400aeef0       0xc2 build/obj/clock.o
+ *fill*         0x400aefb2        0xe 
  .text.clockInit
-                0x400aef10       0x32 build/obj/clock.o
-                0x400aef10                clockInit
- *fill*         0x400aef42        0xe 
+                0x400aefc0       0x32 build/obj/clock.o
+                0x400aefc0                clockInit
+ *fill*         0x400aeff2        0xe 
  .text.spc_clock_init
-                0x400aef50      0x432 build/obj/clock.o
-                0x400aef50                spc_clock_init
- *fill*         0x400af382        0xe 
+                0x400af000      0x432 build/obj/clock.o
+                0x400af000                spc_clock_init
+ *fill*         0x400af432        0xe 
  .text.__early_init
-                0x400af390       0x14 build/obj/clock.o
-                0x400af390                __early_init
- *fill*         0x400af3a4        0xc 
+                0x400af440       0x14 build/obj/clock.o
+                0x400af440                __early_init
+ *fill*         0x400af454        0xc 
  .text.SPCSetRunMode
-                0x400af3b0       0x86 build/obj/clock.o
-                0x400af3b0                SPCSetRunMode
- *fill*         0x400af436        0xa 
+                0x400af460       0x86 build/obj/clock.o
+                0x400af460                SPCSetRunMode
+ *fill*         0x400af4e6        0xa 
  .text.SPCSetPeripheralClockMode
-                0x400af440       0x62 build/obj/clock.o
-                0x400af440                SPCSetPeripheralClockMode
- *fill*         0x400af4a2        0xe 
- .text.irqInit  0x400af4b0       0x3c build/obj/irq.o
-                0x400af4b0                irqInit
- *fill*         0x400af4ec        0x4 
+                0x400af4f0       0x62 build/obj/clock.o
+                0x400af4f0                SPCSetPeripheralClockMode
+ *fill*         0x400af552        0xe 
+ .text.irqInit  0x400af560       0x3c build/obj/irq.o
+                0x400af560                irqInit
+ *fill*         0x400af59c        0x4 
  .text.irqSysHalt
-                0x400af4f0        0x8 build/obj/irq.o
-                0x400af4f0                irqSysHalt
- *fill*         0x400af4f8        0x8 
+                0x400af5a0        0x8 build/obj/irq.o
+                0x400af5a0                irqSysHalt
+ *fill*         0x400af5a8        0x8 
  .text.manage_eirq_interrupt
-                0x400af500       0xc8 build/obj/eirq.o
-                0x400af500                manage_eirq_interrupt
- *fill*         0x400af5c8        0x8 
+                0x400af5b0       0xc8 build/obj/eirq.o
+                0x400af5b0                manage_eirq_interrupt
+ *fill*         0x400af678        0x8 
  .text.vector243
-                0x400af5d0       0x7a build/obj/eirq.o
-                0x400af5d0                vector243
- *fill*         0x400af64a        0x6 
+                0x400af680       0x7a build/obj/eirq.o
+                0x400af680                vector243
+ *fill*         0x400af6fa        0x6 
  .text.vector244
-                0x400af650       0x7a build/obj/eirq.o
-                0x400af650                vector244
- *fill*         0x400af6ca        0x6 
+                0x400af700       0x7a build/obj/eirq.o
+                0x400af700                vector244
+ *fill*         0x400af77a        0x6 
  .text.vector245
-                0x400af6d0       0x7a build/obj/eirq.o
-                0x400af6d0                vector245
- *fill*         0x400af74a        0x6 
+                0x400af780       0x7a build/obj/eirq.o
+                0x400af780                vector245
+ *fill*         0x400af7fa        0x6 
  .text.vector246
-                0x400af750       0x7a build/obj/eirq.o
-                0x400af750                vector246
- *fill*         0x400af7ca        0x6 
+                0x400af800       0x7a build/obj/eirq.o
+                0x400af800                vector246
+ *fill*         0x400af87a        0x6 
  .text.eirqInit
-                0x400af7d0      0x17a build/obj/eirq.o
-                0x400af7d0                eirqInit
- *fill*         0x400af94a        0x6 
+                0x400af880      0x17a build/obj/eirq.o
+                0x400af880                eirqInit
+ *fill*         0x400af9fa        0x6 
  .text.swirqInit
-                0x400af950       0x14 build/obj/swirq.o
-                0x400af950                swirqInit
- *fill*         0x400af964        0xc 
+                0x400afa00       0x14 build/obj/swirq.o
+                0x400afa00                swirqInit
+ *fill*         0x400afa14        0xc 
  .text.irqGetMsr
-                0x400af970       0x16 build/obj/osal.o
- *fill*         0x400af986        0xa 
+                0x400afa20       0x16 build/obj/osal.o
+ *fill*         0x400afa36        0xa 
  .text.irqGetExtIntEnable
-                0x400af990       0x1e build/obj/osal.o
- *fill*         0x400af9ae        0x2 
+                0x400afa40       0x1e build/obj/osal.o
+ *fill*         0x400afa5e        0x2 
  .text.osal_getpir
-                0x400af9b0       0x38 build/obj/osal.o
- *fill*         0x400af9e8        0x8 
+                0x400afa60       0x38 build/obj/osal.o
+ *fill*         0x400afa98        0x8 
  .text.osalSysTimeSetup
-                0x400af9f0       0x2c build/obj/osal.o
-                0x400af9f0                osalSysTimeSetup
- *fill*         0x400afa1c        0x4 
+                0x400afaa0       0x2c build/obj/osal.o
+                0x400afaa0                osalSysTimeSetup
+ *fill*         0x400afacc        0x4 
  .text.osalSysTimeReset
-                0x400afa20       0x14 build/obj/osal.o
-                0x400afa20                osalSysTimeReset
- *fill*         0x400afa34        0xc 
+                0x400afad0       0x14 build/obj/osal.o
+                0x400afad0                osalSysTimeReset
+ *fill*         0x400afae4        0xc 
  .text.osalSysTime_MS2ST
-                0x400afa40       0x4a build/obj/osal.o
- *fill*         0x400afa8a        0x6 
+                0x400afaf0       0x4a build/obj/osal.o
+ *fill*         0x400afb3a        0x6 
  .text.osalSysTimeInit
-                0x400afa90       0x22 build/obj/osal.o
- *fill*         0x400afab2        0xe 
+                0x400afb40       0x22 build/obj/osal.o
+ *fill*         0x400afb62        0xe 
  .text.osalSysTimeDelayTicks
-                0x400afac0       0x38 build/obj/osal.o
- *fill*         0x400afaf8        0x8 
+                0x400afb70       0x38 build/obj/osal.o
+ *fill*         0x400afba8        0x8 
  .text.osalSysTimeGetTicks
-                0x400afb00        0xc build/obj/osal.o
- *fill*         0x400afb0c        0x4 
+                0x400afbb0        0xc build/obj/osal.o
+ *fill*         0x400afbbc        0x4 
  .text.osalIsrDisable
-                0x400afb10       0x72 build/obj/osal.o
- *fill*         0x400afb82        0xe 
+                0x400afbc0       0x72 build/obj/osal.o
+ *fill*         0x400afc32        0xe 
  .text.osalIsrEnable
-                0x400afb90       0x56 build/obj/osal.o
- *fill*         0x400afbe6        0xa 
+                0x400afc40       0x56 build/obj/osal.o
+ *fill*         0x400afc96        0xa 
  .text.vector226
-                0x400afbf0       0x30 build/obj/osal.o
-                0x400afbf0                vector226
+                0x400afca0       0x30 build/obj/osal.o
+                0x400afca0                vector226
  .text.osalThreadDelayMilliseconds
-                0x400afc20       0x3e build/obj/osal.o
-                0x400afc20                osalThreadDelayMilliseconds
- *fill*         0x400afc5e        0x2 
+                0x400afcd0       0x3e build/obj/osal.o
+                0x400afcd0                osalThreadDelayMilliseconds
+ *fill*         0x400afd0e        0x2 
  .text.osalEnterCriticalFromISR
-                0x400afc60        0x2 build/obj/osal.o
-                0x400afc60                osalEnterCriticalFromISR
- *fill*         0x400afc62        0xe 
+                0x400afd10        0x2 build/obj/osal.o
+                0x400afd10                osalEnterCriticalFromISR
+ *fill*         0x400afd12        0xe 
  .text.osalExitCriticalFromISR
-                0x400afc70        0x2 build/obj/osal.o
-                0x400afc70                osalExitCriticalFromISR
- *fill*         0x400afc72        0xe 
+                0x400afd20        0x2 build/obj/osal.o
+                0x400afd20                osalExitCriticalFromISR
+ *fill*         0x400afd22        0xe 
  .text.osalInit
-                0x400afc80       0x6c build/obj/osal.o
-                0x400afc80                osalInit
- *fill*         0x400afcec        0x4 
+                0x400afd30       0x6c build/obj/osal.o
+                0x400afd30                osalInit
+ *fill*         0x400afd9c        0x4 
  .text.sysTimeSetup
-                0x400afcf0       0x76 build/obj/systimer.o
-                0x400afcf0                sysTimeSetup
- *fill*         0x400afd66        0xa 
+                0x400afda0       0x76 build/obj/systimer.o
+                0x400afda0                sysTimeSetup
+ *fill*         0x400afe16        0xa 
  .text.sysTimeReset
-                0x400afd70       0x2e build/obj/systimer.o
-                0x400afd70                sysTimeReset
- *fill*         0x400afd9e        0x2 
+                0x400afe20       0x2e build/obj/systimer.o
+                0x400afe20                sysTimeReset
+ *fill*         0x400afe4e        0x2 
  .text.boardInit
-                0x400afda0       0x1c build/obj/board.o
-                0x400afda0                boardInit
- *fill*         0x400afdbc        0x4 
+                0x400afe50       0x1c build/obj/board.o
+                0x400afe50                boardInit
+ *fill*         0x400afe6c        0x4 
  .text.irq_cfg_init
-                0x400afdc0        0x2 build/obj/irq_cfg.o
-                0x400afdc0                irq_cfg_init
- *fill*         0x400afdc2        0xe 
+                0x400afe70        0x2 build/obj/irq_cfg.o
+                0x400afe70                irq_cfg_init
+ *fill*         0x400afe72        0xe 
  .text.swirq_init_prio
-                0x400afdd0        0x2 build/obj/swirq_cfg.o
-                0x400afdd0                swirq_init_prio
- *fill*         0x400afdd2        0xe 
+                0x400afe80        0x2 build/obj/swirq_cfg.o
+                0x400afe80                swirq_init_prio
+ *fill*         0x400afe82        0xe 
  .text.mcanconf_errorcb
-                0x400afde0        0xc build/obj/main.o
-                0x400afde0                mcanconf_errorcb
- *fill*         0x400afdec        0x4 
+                0x400afe90        0xc build/obj/main.o
+                0x400afe90                mcanconf_errorcb
+ *fill*         0x400afe9c        0x4 
  .text.mcanconf_rxreceive
-                0x400afdf0       0x78 build/obj/main.o
-                0x400afdf0                mcanconf_rxreceive
- *fill*         0x400afe68        0x8 
- .text.mcanconf1_rxreceive
-                0x400afe70       0x62 build/obj/main.o
-                0x400afe70                mcanconf1_rxreceive
- *fill*         0x400afed2        0xe 
- .text.main     0x400afee0      0x23c build/obj/main.o
-                0x400afee0                main
- *fill*         0x400b011c        0x4 
+                0x400afea0       0xee build/obj/main.o
+                0x400afea0                mcanconf_rxreceive
+ *fill*         0x400aff8e        0x2 
+ .text.main     0x400aff90       0xde build/obj/main.o
+                0x400aff90                main
+ *fill*         0x400b006e        0x2 
  .text.componentsInit
-                0x400b0120       0x2c build/obj/components.o
-                0x400b0120                componentsInit
- *fill*         0x400b014c        0x4 
- .text.memcpy   0x400b0150       0x1a c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/../../../../powerpc-eabivle/lib/e200z4\libc.a(lib_a-memcpy.o)
-                0x400b0150                memcpy
-                0x400b0150                largememcpy
- *fill*         0x400b016a        0x6 
- .text.memset   0x400b0170       0x16 c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/../../../../powerpc-eabivle/lib/e200z4\libc.a(lib_a-memset.o)
-                0x400b0170                memset
+                0x400b0070       0x2c build/obj/components.o
+                0x400b0070                componentsInit
+ *fill*         0x400b009c        0x4 
+ .text.memcpy   0x400b00a0       0x1a c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/../../../../powerpc-eabivle/lib/e200z4\libc.a(lib_a-memcpy.o)
+                0x400b00a0                memcpy
+                0x400b00a0                largememcpy
+ *fill*         0x400b00ba        0x6 
+ .text.memset   0x400b00c0       0x16 c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/../../../../powerpc-eabivle/lib/e200z4\libc.a(lib_a-memset.o)
+                0x400b00c0                memset
  *(.gnu.linkonce.t.*)
 
-.glink          0x400b0186        0x0
- .glink         0x400b0186        0x0 build/obj/boot.o
+.glink          0x400b00d6        0x0
+ .glink         0x400b00d6        0x0 build/obj/boot.o
 
-.rodata         0x400b0190       0x1c
+.rodata         0x400b00e0       0x1c
  *(.glue_7t)
  *(.glue_7)
  *(.gcc*)
  *(.rodata)
  *(.rodata.*)
  .rodata.can_lld_getframesize
-                0x400b0190       0x1c build/obj/can_lld.o
+                0x400b00e0       0x1c build/obj/can_lld.o
  *(.rodata1)
 
-.sdata2         0x400b01b0        0x0
-                0x400b81b0                __sdata2_start__ = (. + 0x8000)
+.sdata2         0x400b0100        0x0
+                0x400b8100                __sdata2_start__ = (. + 0x8000)
  *(.sdata2)
- .sdata2        0x400b01b0        0x0 build/obj/boot.o
+ .sdata2        0x400b0100        0x0 build/obj/boot.o
  *(.sdata2.*)
  *(.gnu.linkonce.s2.*)
  *(.sbss2)
@@ -1765,24 +1769,24 @@ destructors     0x400aa004        0x0
 .eh_frame_hdr
  *(.eh_frame_hdr)
 
-.eh_frame       0x400b01b0        0x0
+.eh_frame       0x400b0100        0x0
  *(.eh_frame)
- .eh_frame      0x400b01b0        0x0 build/obj/boot.o
+ .eh_frame      0x400b0100        0x0 build/obj/boot.o
 
-.rela.dyn       0x400b01b0        0x0
- .rela.iplt     0x400b01b0        0x0 build/obj/boot.o
- .rela.vectors  0x400b01b0        0x0 build/obj/boot.o
+.rela.dyn       0x400b0100        0x0
+ .rela.iplt     0x400b0100        0x0 build/obj/boot.o
+ .rela.vectors  0x400b0100        0x0 build/obj/boot.o
  .rela.text.manage_eirq_interrupt
-                0x400b01b0        0x0 build/obj/boot.o
+                0x400b0100        0x0 build/obj/boot.o
  .rela.text.eirqInit
-                0x400b01b0        0x0 build/obj/boot.o
+                0x400b0100        0x0 build/obj/boot.o
  .rela.data.can_config_mcanconf
-                0x400b01b0        0x0 build/obj/boot.o
+                0x400b0100        0x0 build/obj/boot.o
  .rela.data.can_config_mcanconf1
-                0x400b01b0        0x0 build/obj/boot.o
+                0x400b0100        0x0 build/obj/boot.o
 
-.romdata        0x400b01b0        0x0
-                0x400b01b0                __romdata_start__ = .
+.romdata        0x400b0100        0x0
+                0x400b0100                __romdata_start__ = .
 
 .core0_stacks   0x50800000      0x800
                 0x50800000                . = ALIGN (0x8)
@@ -1812,80 +1816,79 @@ destructors     0x400aa004        0x0
                 0x52800800                __process_stack_end__ = .
                 0x52800800                __main_thread_stack_end__ = .
 
-.data           0x400b01b0      0x214
-                0x400b01b0                . = ALIGN (0x4)
-                0x400b01b0                __data_start__ = .
+.data           0x400b0100      0x168
+                0x400b0100                . = ALIGN (0x4)
+                0x400b0100                __data_start__ = .
  *(.data)
  *(.data.*)
- .data.dma1_g0  0x400b01b0       0x10 build/obj/spc5_edma.o
- .data.dma1_g1  0x400b01c0       0x10 build/obj/spc5_edma.o
- .data.dma1_g2  0x400b01d0       0x10 build/obj/spc5_edma.o
- .data.dma1_g3  0x400b01e0       0x10 build/obj/spc5_edma.o
+ .data.dma1_g0  0x400b0100       0x10 build/obj/spc5_edma.o
+ .data.dma1_g1  0x400b0110       0x10 build/obj/spc5_edma.o
+ .data.dma1_g2  0x400b0120       0x10 build/obj/spc5_edma.o
+ .data.dma1_g3  0x400b0130       0x10 build/obj/spc5_edma.o
  .data.can_config_mcanconf
-                0x400b01f0       0xac build/obj/can_lld_cfg.o
-                0x400b01f0                can_config_mcanconf
- .data.can_config_mcanconf1
-                0x400b029c       0xac build/obj/can_lld_cfg.o
-                0x400b029c                can_config_mcanconf1
+                0x400b0140       0xac build/obj/can_lld_cfg.o
+                0x400b0140                can_config_mcanconf
  .data.spc_mscr_io_init
-                0x400b0348       0x54 build/obj/board.o
+                0x400b01ec       0x54 build/obj/board.o
  .data.spc_mscr_mux_init
-                0x400b039c       0x18 build/obj/board.o
+                0x400b0240       0x18 build/obj/board.o
  .data.pal_default_config
-                0x400b03b4        0x8 build/obj/board.o
+                0x400b0258        0x8 build/obj/board.o
  .data.eirqconf
-                0x400b03bc        0x8 build/obj/eirq_cfg.o
-                0x400b03bc                eirqconf
+                0x400b0260        0x8 build/obj/eirq_cfg.o
+                0x400b0260                eirqconf
  *(.gnu.linkonce.d.*)
 
-.sdata          0x400b03c4        0x0
-                0x400b03c4                . = ALIGN (0x4)
-                0x400b83c4                __sdata_start__ = (. + 0x8000)
+.sdata          0x400b0268        0x0
+                0x400b0268                . = ALIGN (0x4)
+                0x400b8268                __sdata_start__ = (. + 0x8000)
  *(.sdata)
- .sdata         0x400b03c4        0x0 build/obj/boot.o
-                0x400b83c4                _SDA_BASE_
+ .sdata         0x400b0268        0x0 build/obj/boot.o
+                0x400b8268                _SDA_BASE_
  *(.sdata.*)
  *(.gnu.linkonce.s.*)
-                0x400b03c4                __data_end__ = .
+                0x400b0268                __data_end__ = .
 
-.sbss           0x400b03c4        0x0
-                0x400b03c4                __bss_start__ = .
+.sbss           0x400b0268        0x0
+                0x400b0268                __bss_start__ = .
  *(.sbss)
  *(.sbss.*)
  *(.gnu.linkonce.sb.*)
  *(.scommon)
 
-.bss            0x400b03c4      0x164
+.bss            0x400b0268      0x174
  *(.bss)
  *(.bss.*)
- .bss.channels  0x400b03c4      0x100 build/obj/spc5_edma.o
- .bss.CAND2     0x400b04c4       0x10 build/obj/can_lld.o
-                0x400b04c4                CAND2
- .bss.CAND7     0x400b04d4       0x10 build/obj/can_lld.o
-                0x400b04d4                CAND7
+ .bss.channels  0x400b0268      0x100 build/obj/spc5_edma.o
+ .bss.CAND1     0x400b0368       0x10 build/obj/can_lld.o
+                0x400b0368                CAND1
+ .bss.CAND2     0x400b0378       0x10 build/obj/can_lld.o
+                0x400b0378                CAND2
+ .bss.CAND7     0x400b0388       0x10 build/obj/can_lld.o
+                0x400b0388                CAND7
  .bss.osalTimeOps
-                0x400b04e4       0x30 build/obj/osal.o
+                0x400b0398       0x30 build/obj/osal.o
  .bss.osal_ticks_per_sec
-                0x400b0514        0x4 build/obj/osal.o
+                0x400b03c8        0x4 build/obj/osal.o
  .bss.osalsystime
-                0x400b0518        0x4 build/obj/osal.o
+                0x400b03cc        0x4 build/obj/osal.o
  .bss.osalIsrCnt
-                0x400b051c        0x4 build/obj/osal.o
+                0x400b03d0        0x4 build/obj/osal.o
  .bss.osalIsExtIntEnable
-                0x400b0520        0x4 build/obj/osal.o
- .bss.counter   0x400b0524        0x4 build/obj/main.o
+                0x400b03d4        0x4 build/obj/osal.o
+ .bss.counter   0x400b03d8        0x4 build/obj/main.o
  *(.gnu.linkonce.b.*)
  *(COMMON)
-                0x400b0528                __bss_end__ = .
-                0x400b0528                __heap_base__ = __bss_end__
+                0x400b03dc                __bss_end__ = .
+                0x400b03dc                __heap_base__ = __bss_end__
                 0x40108000                __heap_end__ = __ram_end__
 LOAD c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/e200z4\libgcc.a
 LOAD c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/../../../../powerpc-eabivle/lib/e200z4\libc.a
 LOAD c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/e200z4\libgcc.a
 OUTPUT(build/out.elf elf32-powerpc)
 
-.iplt           0x400b0530        0x0
- .iplt          0x400b0530        0x0 build/obj/boot.o
+.iplt           0x400b03e0        0x0
+ .iplt          0x400b03e0        0x0 build/obj/boot.o
 
 .PPC.EMB.apuinfo
                 0x00000000       0x18
@@ -1955,27 +1958,27 @@ OUTPUT(build/out.elf elf32-powerpc)
  .comment       0x0000008e       0x8f build/obj/main.o
  .comment       0x0000008e       0x8f build/obj/components.o
 
-.debug_info     0x00000000    0x1cdf2
+.debug_info     0x00000000    0x1cea3
  .debug_info    0x00000000      0x495 build/obj/cache.o
  .debug_info    0x00000495       0x8d build/obj/spc5_lld.o
  .debug_info    0x00000522     0x2a2e build/obj/spc5_edma.o
- .debug_info    0x00002f50     0x40cc build/obj/can_lld.o
- .debug_info    0x0000701c     0x1ac9 build/obj/pal.o
- .debug_info    0x00008ae5     0x8cfd build/obj/clock.o
- .debug_info    0x000117e2       0xec build/obj/irq.o
- .debug_info    0x000118ce     0x1a4b build/obj/eirq.o
- .debug_info    0x00013319      0x18b build/obj/swirq.o
- .debug_info    0x000134a4      0x588 build/obj/osal.o
- .debug_info    0x00013a2c      0x583 build/obj/systimer.o
- .debug_info    0x00013faf     0x37da build/obj/can_lld_cfg.o
- .debug_info    0x00017789      0x1d7 build/obj/board.o
- .debug_info    0x00017960       0x8c build/obj/irq_cfg.o
- .debug_info    0x000179ec      0x126 build/obj/eirq_cfg.o
- .debug_info    0x00017b12       0x8c build/obj/swirq_cfg.o
- .debug_info    0x00017b9e     0x51c7 build/obj/main.o
- .debug_info    0x0001cd65       0x8d build/obj/components.o
+ .debug_info    0x00002f50     0x410c build/obj/can_lld.o
+ .debug_info    0x0000705c     0x1ac9 build/obj/pal.o
+ .debug_info    0x00008b25     0x8cfd build/obj/clock.o
+ .debug_info    0x00011822       0xec build/obj/irq.o
+ .debug_info    0x0001190e     0x1a4b build/obj/eirq.o
+ .debug_info    0x00013359      0x18b build/obj/swirq.o
+ .debug_info    0x000134e4      0x588 build/obj/osal.o
+ .debug_info    0x00013a6c      0x583 build/obj/systimer.o
+ .debug_info    0x00013fef     0x37da build/obj/can_lld_cfg.o
+ .debug_info    0x000177c9      0x1d7 build/obj/board.o
+ .debug_info    0x000179a0       0x8c build/obj/irq_cfg.o
+ .debug_info    0x00017a2c      0x126 build/obj/eirq_cfg.o
+ .debug_info    0x00017b52       0x8c build/obj/swirq_cfg.o
+ .debug_info    0x00017bde     0x5238 build/obj/main.o
+ .debug_info    0x0001ce16       0x8d build/obj/components.o
 
-.debug_abbrev   0x00000000     0x15db
+.debug_abbrev   0x00000000     0x15e6
  .debug_abbrev  0x00000000      0x172 build/obj/cache.o
  .debug_abbrev  0x00000172       0x44 build/obj/spc5_lld.o
  .debug_abbrev  0x000001b6      0x25d build/obj/spc5_edma.o
@@ -1992,26 +1995,26 @@ OUTPUT(build/out.elf elf32-powerpc)
  .debug_abbrev  0x00001247       0x44 build/obj/irq_cfg.o
  .debug_abbrev  0x0000128b       0x82 build/obj/eirq_cfg.o
  .debug_abbrev  0x0000130d       0x44 build/obj/swirq_cfg.o
- .debug_abbrev  0x00001351      0x246 build/obj/main.o
- .debug_abbrev  0x00001597       0x44 build/obj/components.o
+ .debug_abbrev  0x00001351      0x251 build/obj/main.o
+ .debug_abbrev  0x000015a2       0x44 build/obj/components.o
 
-.debug_loc      0x00000000     0x1a6f
+.debug_loc      0x00000000     0x1a9b
  .debug_loc     0x00000000      0x210 build/obj/cache.o
  .debug_loc     0x00000210       0x2c build/obj/spc5_lld.o
  .debug_loc     0x0000023c      0xc08 build/obj/spc5_edma.o
- .debug_loc     0x00000e44      0x296 build/obj/can_lld.o
- .debug_loc     0x000010da       0xb0 build/obj/pal.o
- .debug_loc     0x0000118a      0x18c build/obj/clock.o
- .debug_loc     0x00001316       0x2c build/obj/irq.o
- .debug_loc     0x00001342      0x108 build/obj/eirq.o
- .debug_loc     0x0000144a       0xdc build/obj/swirq.o
- .debug_loc     0x00001526      0x420 build/obj/osal.o
- .debug_loc     0x00001946       0x2c build/obj/systimer.o
- .debug_loc     0x00001972       0x2c build/obj/board.o
- .debug_loc     0x0000199e       0xa5 build/obj/main.o
- .debug_loc     0x00001a43       0x2c build/obj/components.o
+ .debug_loc     0x00000e44      0x2ee build/obj/can_lld.o
+ .debug_loc     0x00001132       0xb0 build/obj/pal.o
+ .debug_loc     0x000011e2      0x18c build/obj/clock.o
+ .debug_loc     0x0000136e       0x2c build/obj/irq.o
+ .debug_loc     0x0000139a      0x108 build/obj/eirq.o
+ .debug_loc     0x000014a2       0xdc build/obj/swirq.o
+ .debug_loc     0x0000157e      0x420 build/obj/osal.o
+ .debug_loc     0x0000199e       0x2c build/obj/systimer.o
+ .debug_loc     0x000019ca       0x2c build/obj/board.o
+ .debug_loc     0x000019f6       0x79 build/obj/main.o
+ .debug_loc     0x00001a6f       0x2c build/obj/components.o
 
-.debug_aranges  0x00000000      0x6c8
+.debug_aranges  0x00000000      0x6d0
  .debug_aranges
                 0x00000000       0x78 build/obj/cache.o
  .debug_aranges
@@ -2019,140 +2022,140 @@ OUTPUT(build/out.elf elf32-powerpc)
  .debug_aranges
                 0x00000098      0x248 build/obj/spc5_edma.o
  .debug_aranges
-                0x000002e0       0x90 build/obj/can_lld.o
+                0x000002e0       0xa0 build/obj/can_lld.o
  .debug_aranges
-                0x00000370       0x38 build/obj/pal.o
+                0x00000380       0x38 build/obj/pal.o
  .debug_aranges
-                0x000003a8       0x68 build/obj/clock.o
+                0x000003b8       0x68 build/obj/clock.o
  .debug_aranges
-                0x00000410       0x28 build/obj/irq.o
+                0x00000420       0x28 build/obj/irq.o
  .debug_aranges
-                0x00000438       0x48 build/obj/eirq.o
+                0x00000448       0x48 build/obj/eirq.o
  .debug_aranges
-                0x00000480       0x40 build/obj/swirq.o
+                0x00000490       0x40 build/obj/swirq.o
  .debug_aranges
-                0x000004c0       0xf8 build/obj/osal.o
+                0x000004d0       0xf8 build/obj/osal.o
  .debug_aranges
-                0x000005b8       0x28 build/obj/systimer.o
+                0x000005c8       0x28 build/obj/systimer.o
  .debug_aranges
-                0x000005e0       0x18 build/obj/can_lld_cfg.o
+                0x000005f0       0x18 build/obj/can_lld_cfg.o
  .debug_aranges
-                0x000005f8       0x20 build/obj/board.o
+                0x00000608       0x20 build/obj/board.o
  .debug_aranges
-                0x00000618       0x20 build/obj/irq_cfg.o
+                0x00000628       0x20 build/obj/irq_cfg.o
  .debug_aranges
-                0x00000638       0x18 build/obj/eirq_cfg.o
+                0x00000648       0x18 build/obj/eirq_cfg.o
  .debug_aranges
-                0x00000650       0x20 build/obj/swirq_cfg.o
+                0x00000660       0x20 build/obj/swirq_cfg.o
  .debug_aranges
-                0x00000670       0x38 build/obj/main.o
+                0x00000680       0x30 build/obj/main.o
  .debug_aranges
-                0x000006a8       0x20 build/obj/components.o
+                0x000006b0       0x20 build/obj/components.o
 
-.debug_ranges   0x00000000      0x598
+.debug_ranges   0x00000000      0x5a0
  .debug_ranges  0x00000000       0x68 build/obj/cache.o
  .debug_ranges  0x00000068       0x10 build/obj/spc5_lld.o
  .debug_ranges  0x00000078      0x238 build/obj/spc5_edma.o
- .debug_ranges  0x000002b0       0x80 build/obj/can_lld.o
- .debug_ranges  0x00000330       0x28 build/obj/pal.o
- .debug_ranges  0x00000358       0x58 build/obj/clock.o
- .debug_ranges  0x000003b0       0x18 build/obj/irq.o
- .debug_ranges  0x000003c8       0x38 build/obj/eirq.o
- .debug_ranges  0x00000400       0x30 build/obj/swirq.o
- .debug_ranges  0x00000430       0xe8 build/obj/osal.o
- .debug_ranges  0x00000518       0x18 build/obj/systimer.o
- .debug_ranges  0x00000530       0x10 build/obj/board.o
- .debug_ranges  0x00000540       0x10 build/obj/irq_cfg.o
- .debug_ranges  0x00000550       0x10 build/obj/swirq_cfg.o
- .debug_ranges  0x00000560       0x28 build/obj/main.o
- .debug_ranges  0x00000588       0x10 build/obj/components.o
+ .debug_ranges  0x000002b0       0x90 build/obj/can_lld.o
+ .debug_ranges  0x00000340       0x28 build/obj/pal.o
+ .debug_ranges  0x00000368       0x58 build/obj/clock.o
+ .debug_ranges  0x000003c0       0x18 build/obj/irq.o
+ .debug_ranges  0x000003d8       0x38 build/obj/eirq.o
+ .debug_ranges  0x00000410       0x30 build/obj/swirq.o
+ .debug_ranges  0x00000440       0xe8 build/obj/osal.o
+ .debug_ranges  0x00000528       0x18 build/obj/systimer.o
+ .debug_ranges  0x00000540       0x10 build/obj/board.o
+ .debug_ranges  0x00000550       0x10 build/obj/irq_cfg.o
+ .debug_ranges  0x00000560       0x10 build/obj/swirq_cfg.o
+ .debug_ranges  0x00000570       0x20 build/obj/main.o
+ .debug_ranges  0x00000590       0x10 build/obj/components.o
 
-.debug_line     0x00000000     0x32c8
+.debug_line     0x00000000     0x32d2
  .debug_line    0x00000000      0x3dd build/obj/cache.o
  .debug_line    0x000003dd       0x80 build/obj/spc5_lld.o
  .debug_line    0x0000045d      0x8f3 build/obj/spc5_edma.o
- .debug_line    0x00000d50      0x76f build/obj/can_lld.o
- .debug_line    0x000014bf      0x29f build/obj/pal.o
- .debug_line    0x0000175e      0x3a5 build/obj/clock.o
- .debug_line    0x00001b03      0x1fb build/obj/irq.o
- .debug_line    0x00001cfe      0x301 build/obj/eirq.o
- .debug_line    0x00001fff      0x1eb build/obj/swirq.o
- .debug_line    0x000021ea      0x4dc build/obj/osal.o
- .debug_line    0x000026c6      0x213 build/obj/systimer.o
- .debug_line    0x000028d9      0x244 build/obj/can_lld_cfg.o
- .debug_line    0x00002b1d      0x1fa build/obj/board.o
- .debug_line    0x00002d17       0x67 build/obj/irq_cfg.o
- .debug_line    0x00002d7e      0x1cb build/obj/eirq_cfg.o
- .debug_line    0x00002f49       0x69 build/obj/swirq_cfg.o
- .debug_line    0x00002fb2      0x2c5 build/obj/main.o
- .debug_line    0x00003277       0x51 build/obj/components.o
+ .debug_line    0x00000d50      0x79b build/obj/can_lld.o
+ .debug_line    0x000014eb      0x29f build/obj/pal.o
+ .debug_line    0x0000178a      0x3a5 build/obj/clock.o
+ .debug_line    0x00001b2f      0x1fb build/obj/irq.o
+ .debug_line    0x00001d2a      0x301 build/obj/eirq.o
+ .debug_line    0x0000202b      0x1eb build/obj/swirq.o
+ .debug_line    0x00002216      0x4dc build/obj/osal.o
+ .debug_line    0x000026f2      0x213 build/obj/systimer.o
+ .debug_line    0x00002905      0x244 build/obj/can_lld_cfg.o
+ .debug_line    0x00002b49      0x1fa build/obj/board.o
+ .debug_line    0x00002d43       0x67 build/obj/irq_cfg.o
+ .debug_line    0x00002daa      0x1cb build/obj/eirq_cfg.o
+ .debug_line    0x00002f75       0x69 build/obj/swirq_cfg.o
+ .debug_line    0x00002fde      0x2a3 build/obj/main.o
+ .debug_line    0x00003281       0x51 build/obj/components.o
 
-.debug_str      0x00000000     0x5272
- .debug_str     0x00000000      0x3bc build/obj/cache.o
-                                0x414 (size before relaxing)
- .debug_str     0x000003bc       0x5f build/obj/spc5_lld.o
-                                0x278 (size before relaxing)
- .debug_str     0x0000041b      0xc7d build/obj/spc5_edma.o
-                                0xefb (size before relaxing)
- .debug_str     0x00001098      0xf59 build/obj/can_lld.o
-                               0x1211 (size before relaxing)
- .debug_str     0x00001ff1      0x82b build/obj/pal.o
-                                0xb53 (size before relaxing)
- .debug_str     0x0000281c     0x22a2 build/obj/clock.o
-                               0x2655 (size before relaxing)
- .debug_str     0x00004abe       0x4b build/obj/irq.o
-                                0x29b (size before relaxing)
- .debug_str     0x00004b09       0xe3 build/obj/eirq.o
-                                0xb05 (size before relaxing)
- .debug_str     0x00004bec       0x79 build/obj/swirq.o
-                                0x2da (size before relaxing)
- .debug_str     0x00004c65      0x32f build/obj/osal.o
-                                0x58a (size before relaxing)
- .debug_str     0x00004f94       0xa3 build/obj/systimer.o
-                                0x35b (size before relaxing)
- .debug_str     0x00005037       0x72 build/obj/can_lld_cfg.o
-                               0x103e (size before relaxing)
- .debug_str     0x000050a9       0x86 build/obj/board.o
-                                0x33c (size before relaxing)
- .debug_str     0x0000512f       0x44 build/obj/irq_cfg.o
-                                0x266 (size before relaxing)
- .debug_str     0x00005173       0x38 build/obj/eirq_cfg.o
-                                0x2d8 (size before relaxing)
- .debug_str     0x000051ab       0x49 build/obj/swirq_cfg.o
-                                0x26b (size before relaxing)
- .debug_str     0x000051f4       0x55 build/obj/main.o
-                               0x17a5 (size before relaxing)
- .debug_str     0x00005249       0x29 build/obj/components.o
-                                0x24b (size before relaxing)
+.debug_str      0x00000000     0x52c1
+ .debug_str     0x00000000      0x3a4 build/obj/cache.o
+                                0x3fc (size before relaxing)
+ .debug_str     0x000003a4       0x5f build/obj/spc5_lld.o
+                                0x260 (size before relaxing)
+ .debug_str     0x00000403      0xc7d build/obj/spc5_edma.o
+                                0xee3 (size before relaxing)
+ .debug_str     0x00001080      0xf73 build/obj/can_lld.o
+                               0x1213 (size before relaxing)
+ .debug_str     0x00001ff3      0x82b build/obj/pal.o
+                                0xb3b (size before relaxing)
+ .debug_str     0x0000281e     0x22a2 build/obj/clock.o
+                               0x263d (size before relaxing)
+ .debug_str     0x00004ac0       0x4b build/obj/irq.o
+                                0x283 (size before relaxing)
+ .debug_str     0x00004b0b       0xe3 build/obj/eirq.o
+                                0xaed (size before relaxing)
+ .debug_str     0x00004bee       0x79 build/obj/swirq.o
+                                0x2c2 (size before relaxing)
+ .debug_str     0x00004c67      0x32f build/obj/osal.o
+                                0x572 (size before relaxing)
+ .debug_str     0x00004f96       0xa3 build/obj/systimer.o
+                                0x343 (size before relaxing)
+ .debug_str     0x00005039       0x72 build/obj/can_lld_cfg.o
+                               0x1026 (size before relaxing)
+ .debug_str     0x000050ab       0x86 build/obj/board.o
+                                0x324 (size before relaxing)
+ .debug_str     0x00005131       0x44 build/obj/irq_cfg.o
+                                0x24e (size before relaxing)
+ .debug_str     0x00005175       0x38 build/obj/eirq_cfg.o
+                                0x2c0 (size before relaxing)
+ .debug_str     0x000051ad       0x49 build/obj/swirq_cfg.o
+                                0x253 (size before relaxing)
+ .debug_str     0x000051f6       0xa2 build/obj/main.o
+                               0x17d1 (size before relaxing)
+ .debug_str     0x00005298       0x29 build/obj/components.o
+                                0x233 (size before relaxing)
 
-.debug_frame    0x00000000     0x123c
+.debug_frame    0x00000000     0x1258
  .debug_frame   0x00000000      0x148 build/obj/cache.o
  .debug_frame   0x00000148       0x2c build/obj/spc5_lld.o
  .debug_frame   0x00000174      0x7b0 build/obj/spc5_edma.o
- .debug_frame   0x00000924      0x1bc build/obj/can_lld.o
- .debug_frame   0x00000ae0       0x74 build/obj/pal.o
- .debug_frame   0x00000b54      0x108 build/obj/clock.o
- .debug_frame   0x00000c5c       0x3c build/obj/irq.o
- .debug_frame   0x00000c98       0xb4 build/obj/eirq.o
- .debug_frame   0x00000d4c       0x8c build/obj/swirq.o
- .debug_frame   0x00000dd8      0x2d8 build/obj/osal.o
- .debug_frame   0x000010b0       0x3c build/obj/systimer.o
- .debug_frame   0x000010ec       0x2c build/obj/board.o
- .debug_frame   0x00001118       0x20 build/obj/irq_cfg.o
- .debug_frame   0x00001138       0x20 build/obj/swirq_cfg.o
- .debug_frame   0x00001158       0x78 build/obj/main.o
- .debug_frame   0x000011d0       0x2c build/obj/components.o
- .debug_frame   0x000011fc       0x20 c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/../../../../powerpc-eabivle/lib/e200z4\libc.a(lib_a-memcpy.o)
- .debug_frame   0x0000121c       0x20 c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/../../../../powerpc-eabivle/lib/e200z4\libc.a(lib_a-memset.o)
+ .debug_frame   0x00000924      0x1f4 build/obj/can_lld.o
+ .debug_frame   0x00000b18       0x74 build/obj/pal.o
+ .debug_frame   0x00000b8c      0x108 build/obj/clock.o
+ .debug_frame   0x00000c94       0x3c build/obj/irq.o
+ .debug_frame   0x00000cd0       0xb4 build/obj/eirq.o
+ .debug_frame   0x00000d84       0x8c build/obj/swirq.o
+ .debug_frame   0x00000e10      0x2d8 build/obj/osal.o
+ .debug_frame   0x000010e8       0x3c build/obj/systimer.o
+ .debug_frame   0x00001124       0x2c build/obj/board.o
+ .debug_frame   0x00001150       0x20 build/obj/irq_cfg.o
+ .debug_frame   0x00001170       0x20 build/obj/swirq_cfg.o
+ .debug_frame   0x00001190       0x5c build/obj/main.o
+ .debug_frame   0x000011ec       0x2c build/obj/components.o
+ .debug_frame   0x00001218       0x20 c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/../../../../powerpc-eabivle/lib/e200z4\libc.a(lib_a-memcpy.o)
+ .debug_frame   0x00001238       0x20 c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/../../../../powerpc-eabivle/lib/e200z4\libc.a(lib_a-memset.o)
 
 Cross Reference Table
 
 Symbol                                            File
 C0_IVORS                                          build/obj/boot.o
+CAND1                                             build/obj/can_lld.o
+                                                  build/obj/main.o
 CAND2                                             build/obj/can_lld.o
-                                                  build/obj/main.o
 CAND7                                             build/obj/can_lld.o
-                                                  build/obj/main.o
 IVORS                                             build/obj/boot.o
 SPCGetPeripheralClock                             build/obj/clock.o
 SPCGetSystemClock                                 build/obj/clock.o
@@ -2242,7 +2245,6 @@ cache_set_control                                 build/obj/cache.o
 can_config_mcanconf                               build/obj/can_lld_cfg.o
                                                   build/obj/main.o
 can_config_mcanconf1                              build/obj/can_lld_cfg.o
-                                                  build/obj/main.o
 can_lld_getDLC                                    build/obj/can_lld.o
 can_lld_getframesize                              build/obj/can_lld.o
 can_lld_init                                      build/obj/can_lld.o
@@ -2279,13 +2281,13 @@ largememcpy                                       c:/spc5studio-6.0/eclipse/plug
 main                                              build/obj/main.o
                                                   build/obj/crt0.o
 manage_eirq_interrupt                             build/obj/eirq.o
-mcanconf1_rxreceive                               build/obj/main.o
-                                                  build/obj/can_lld_cfg.o
+mcanconf1_rxreceive                               build/obj/can_lld_cfg.o
 mcanconf_errorcb                                  build/obj/main.o
                                                   build/obj/can_lld_cfg.o
 mcanconf_rxreceive                                build/obj/main.o
                                                   build/obj/can_lld_cfg.o
 memcpy                                            c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/../../../../powerpc-eabivle/lib/e200z4\libc.a(lib_a-memcpy.o)
+                                                  build/obj/main.o
                                                   build/obj/can_lld.o
 memset                                            c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/../../../../powerpc-eabivle/lib/e200z4\libc.a(lib_a-memset.o)
                                                   build/obj/osal.o
@@ -3036,8 +3038,10 @@ vector682                                         build/obj/vectors.o
 vector683                                         build/obj/vectors.o
 vector684                                         build/obj/vectors.o
 vector685                                         build/obj/vectors.o
-vector686                                         build/obj/vectors.o
-vector687                                         build/obj/vectors.o
+vector686                                         build/obj/can_lld.o
+                                                  build/obj/vectors.o
+vector687                                         build/obj/can_lld.o
+                                                  build/obj/vectors.o
 vector688                                         build/obj/can_lld.o
                                                   build/obj/vectors.o
 vector689                                         build/obj/can_lld.o

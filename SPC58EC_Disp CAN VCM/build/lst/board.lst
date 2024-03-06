@@ -1,4 +1,4 @@
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 1
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s 			page 1
 
 
    1              		.file	"board.c"
@@ -58,7 +58,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 1
   55 000c 00000005 		.long	5
   56 0010 FFFF     		.short	-1
   57 0012 0000     		.zero	2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 2
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s 			page 2
 
 
   58 0014 00000000 		.long	0
@@ -118,7 +118,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 1
  112 0019 00000000 		.4byte	.Ldebug_ranges0+0
  113 001d 00000000 		.4byte	0
  114 0021 00000000 		.4byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 3
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s 			page 3
 
 
  115 0025 00000000 		.4byte	.Ldebug_line0
@@ -178,7 +178,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 1
  169 008b 07       		.byte	0x7
  170 008c 00000000 		.4byte	.LASF11
  171 0090 03       		.uleb128 0x3
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 4
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s 			page 4
 
 
  172 0091 00000000 		.4byte	.LASF12
@@ -238,7 +238,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 1
  226 00f7 00000000 		.4byte	.LASF20
  227 00fb 04       		.byte	0x4
  228 00fc 99       		.byte	0x99
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 5
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s 			page 5
 
 
  229 00fd 000000C3 		.4byte	0xc3
@@ -298,7 +298,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 1
  283 015d 04       		.byte	0x4
  284 015e 00000126 		.4byte	0x126
  285 0162 03       		.uleb128 0x3
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 6
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s 			page 6
 
 
  286 0163 00000000 		.4byte	.LASF24
@@ -358,7 +358,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 1
  340              	.Ldebug_abbrev0:
  341 0000 01       		.uleb128 0x1
  342 0001 11       		.uleb128 0x11
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 7
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s 			page 7
 
 
  343 0002 01       		.byte	0x1
@@ -418,7 +418,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 1
  397 0038 05       		.uleb128 0x5
  398 0039 13       		.uleb128 0x13
  399 003a 01       		.byte	0x1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 8
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s 			page 8
 
 
  400 003b 0B       		.uleb128 0xb
@@ -478,7 +478,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 1
  454 0072 0C       		.uleb128 0xc
  455 0073 00       		.byte	0
  456 0074 00       		.byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 9
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s 			page 9
 
 
  457 0075 09       		.uleb128 0x9
@@ -538,7 +538,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 1
  511              		.section	.debug_aranges,"",@progbits
  512 0000 0000001C 		.4byte	0x1c
  513 0004 0002     		.2byte	0x2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 10
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s 			page 10
 
 
  514 0006 00000000 		.4byte	.Ldebug_info0
@@ -563,179 +563,179 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 1
  531      01DF0201 
  531      FB0E0D00 
  531      01010101 
- 532              	.LASF2:
- 533 0000 5F5F7569 		.string	"__uint8_t"
- 533      6E74385F 
- 533      7400
- 534              	.LASF3:
- 535 000a 5F5F696E 		.string	"__int16_t"
- 535      7431365F 
+ 532              	.LASF30:
+ 533 0000 433A5C55 		.string	"C:\\Users\\amsb9\\Documents\\GitHub\\vcu\\SPC58EC_Disp CAN VCM"
+ 533      73657273 
+ 533      5C616D73 
+ 533      62395C44 
+ 533      6F63756D 
+ 534              	.LASF2:
+ 535 0039 5F5F7569 		.string	"__uint8_t"
+ 535      6E74385F 
  535      7400
- 536              	.LASF18:
- 537 0014 76616C75 		.string	"value"
- 537      6500
- 538              	.LASF16:
- 539 001a 696F6D6F 		.string	"iomode_t"
- 539      64655F74 
- 539      00
- 540              	.LASF0:
- 541 0023 7369676E 		.string	"signed char"
- 541      65642063 
- 541      68617200 
- 542              	.LASF1:
- 543 002f 756E7369 		.string	"unsigned char"
- 543      676E6564 
- 543      20636861 
- 543      7200
- 544              	.LASF8:
- 545 003d 6C6F6E67 		.string	"long unsigned int"
- 545      20756E73 
- 545      69676E65 
- 545      6420696E 
- 545      7400
- 546              	.LASF5:
- 547 004f 73686F72 		.string	"short unsigned int"
- 547      7420756E 
- 547      7369676E 
- 547      65642069 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 11
+ 536              	.LASF3:
+ 537 0043 5F5F696E 		.string	"__int16_t"
+ 537      7431365F 
+ 537      7400
+ 538              	.LASF18:
+ 539 004d 76616C75 		.string	"value"
+ 539      6500
+ 540              	.LASF16:
+ 541 0053 696F6D6F 		.string	"iomode_t"
+ 541      64655F74 
+ 541      00
+ 542              	.LASF0:
+ 543 005c 7369676E 		.string	"signed char"
+ 543      65642063 
+ 543      68617200 
+ 544              	.LASF1:
+ 545 0068 756E7369 		.string	"unsigned char"
+ 545      676E6564 
+ 545      20636861 
+ 545      7200
+ 546              	.LASF8:
+ 547 0076 6C6F6E67 		.string	"long unsigned int"
+ 547      20756E73 
+ 547      69676E65 
+ 547      6420696E 
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s 			page 11
 
 
- 547      6E7400
- 548              	.LASF29:
- 549 0062 2E2F636F 		.string	"./components/spc58ecxx_board_initialization_component_rla/cfg/board.c"
- 549      6D706F6E 
- 549      656E7473 
- 549      2F737063 
- 549      35386563 
- 550              	.LASF20:
- 551 00a8 7370635F 		.string	"spc_mscr_io_init_t"
- 551      6D736372 
- 551      5F696F5F 
- 551      696E6974 
- 551      5F7400
- 552              	.LASF25:
- 553 00bb 7370635F 		.string	"spc_mscr_io_init"
+ 547      7400
+ 548              	.LASF5:
+ 549 0088 73686F72 		.string	"short unsigned int"
+ 549      7420756E 
+ 549      7369676E 
+ 549      65642069 
+ 549      6E7400
+ 550              	.LASF29:
+ 551 009b 2E2F636F 		.string	"./components/spc58ecxx_board_initialization_component_rla/cfg/board.c"
+ 551      6D706F6E 
+ 551      656E7473 
+ 551      2F737063 
+ 551      35386563 
+ 552              	.LASF20:
+ 553 00e1 7370635F 		.string	"spc_mscr_io_init_t"
  553      6D736372 
  553      5F696F5F 
  553      696E6974 
- 553      00
- 554              	.LASF24:
- 555 00cc 50414C43 		.string	"PALConfig"
- 555      6F6E6669 
- 555      6700
- 556              	.LASF27:
- 557 00d6 70616C5F 		.string	"pal_default_config"
- 557      64656661 
- 557      756C745F 
- 557      636F6E66 
- 557      696700
- 558              	.LASF7:
- 559 00e9 5F5F7569 		.string	"__uint32_t"
- 559      6E743332 
- 559      5F7400
- 560              	.LASF11:
- 561 00f4 756E7369 		.string	"unsigned int"
- 561      676E6564 
- 561      20696E74 
- 561      00
- 562              	.LASF10:
- 563 0101 6C6F6E67 		.string	"long long unsigned int"
- 563      206C6F6E 
- 563      6720756E 
- 563      7369676E 
- 563      65642069 
- 564              	.LASF12:
- 565 0118 75696E74 		.string	"uint8_t"
- 565      385F7400 
- 566              	.LASF31:
- 567 0120 626F6172 		.string	"boardInit"
- 567      64496E69 
- 567      7400
- 568              	.LASF13:
- 569 012a 696E7431 		.string	"int16_t"
- 569      365F7400 
- 570              	.LASF22:
- 571 0132 6D736372 		.string	"mscr_io"
- 571      5F696F00 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 12
+ 553      5F7400
+ 554              	.LASF25:
+ 555 00f4 7370635F 		.string	"spc_mscr_io_init"
+ 555      6D736372 
+ 555      5F696F5F 
+ 555      696E6974 
+ 555      00
+ 556              	.LASF24:
+ 557 0105 50414C43 		.string	"PALConfig"
+ 557      6F6E6669 
+ 557      6700
+ 558              	.LASF27:
+ 559 010f 70616C5F 		.string	"pal_default_config"
+ 559      64656661 
+ 559      756C745F 
+ 559      636F6E66 
+ 559      696700
+ 560              	.LASF7:
+ 561 0122 5F5F7569 		.string	"__uint32_t"
+ 561      6E743332 
+ 561      5F7400
+ 562              	.LASF11:
+ 563 012d 756E7369 		.string	"unsigned int"
+ 563      676E6564 
+ 563      20696E74 
+ 563      00
+ 564              	.LASF10:
+ 565 013a 6C6F6E67 		.string	"long long unsigned int"
+ 565      206C6F6E 
+ 565      6720756E 
+ 565      7369676E 
+ 565      65642069 
+ 566              	.LASF12:
+ 567 0151 75696E74 		.string	"uint8_t"
+ 567      385F7400 
+ 568              	.LASF31:
+ 569 0159 626F6172 		.string	"boardInit"
+ 569      64496E69 
+ 569      7400
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s 			page 12
 
 
- 572              	.LASF15:
- 573 013a 73697A65 		.string	"sizetype"
- 573      74797065 
- 573      00
- 574              	.LASF21:
- 575 0143 7370635F 		.string	"spc_mscr_mux_init_t"
- 575      6D736372 
- 575      5F6D7578 
- 575      5F696E69 
- 575      745F7400 
- 576              	.LASF9:
- 577 0157 6C6F6E67 		.string	"long long int"
- 577      206C6F6E 
- 577      6720696E 
- 577      7400
- 578              	.LASF23:
- 579 0165 6D736372 		.string	"mscr_mux"
- 579      5F6D7578 
- 579      00
- 580              	.LASF17:
- 581 016e 696E6465 		.string	"index"
- 581      7800
- 582              	.LASF26:
- 583 0174 7370635F 		.string	"spc_mscr_mux_init"
- 583      6D736372 
- 583      5F6D7578 
- 583      5F696E69 
- 583      7400
- 584              	.LASF19:
- 585 0186 6770646F 		.string	"gpdo"
- 585      00
- 586              	.LASF4:
- 587 018b 73686F72 		.string	"short int"
- 587      7420696E 
- 587      7400
- 588              	.LASF14:
- 589 0195 75696E74 		.string	"uint32_t"
- 589      33325F74 
- 589      00
- 590              	.LASF6:
- 591 019e 6C6F6E67 		.string	"long int"
- 591      20696E74 
+ 570              	.LASF13:
+ 571 0163 696E7431 		.string	"int16_t"
+ 571      365F7400 
+ 572              	.LASF22:
+ 573 016b 6D736372 		.string	"mscr_io"
+ 573      5F696F00 
+ 574              	.LASF15:
+ 575 0173 73697A65 		.string	"sizetype"
+ 575      74797065 
+ 575      00
+ 576              	.LASF21:
+ 577 017c 7370635F 		.string	"spc_mscr_mux_init_t"
+ 577      6D736372 
+ 577      5F6D7578 
+ 577      5F696E69 
+ 577      745F7400 
+ 578              	.LASF9:
+ 579 0190 6C6F6E67 		.string	"long long int"
+ 579      206C6F6E 
+ 579      6720696E 
+ 579      7400
+ 580              	.LASF23:
+ 581 019e 6D736372 		.string	"mscr_mux"
+ 581      5F6D7578 
+ 581      00
+ 582              	.LASF17:
+ 583 01a7 696E6465 		.string	"index"
+ 583      7800
+ 584              	.LASF26:
+ 585 01ad 7370635F 		.string	"spc_mscr_mux_init"
+ 585      6D736372 
+ 585      5F6D7578 
+ 585      5F696E69 
+ 585      7400
+ 586              	.LASF19:
+ 587 01bf 6770646F 		.string	"gpdo"
+ 587      00
+ 588              	.LASF4:
+ 589 01c4 73686F72 		.string	"short int"
+ 589      7420696E 
+ 589      7400
+ 590              	.LASF14:
+ 591 01ce 75696E74 		.string	"uint32_t"
+ 591      33325F74 
  591      00
- 592              	.LASF28:
- 593 01a7 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
- 593      4320342E 
- 593      392E3420 
- 593      32303136 
- 593      30373236 
- 594 01e3 75696C64 		.ascii	"uild.sh"
- 594      2E7368
- 595 01ea 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
- 595      3D676438 
- 595      62366332 
- 595      3020733D 
- 595      46343934 
- 596              	.LASF30:
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 13
+ 592              	.LASF6:
+ 593 01d7 6C6F6E67 		.string	"long int"
+ 593      20696E74 
+ 593      00
+ 594              	.LASF28:
+ 595 01e0 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
+ 595      4320342E 
+ 595      392E3420 
+ 595      32303136 
+ 595      30373236 
+ 596 021c 75696C64 		.ascii	"uild.sh"
+ 596      2E7368
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s 			page 13
 
 
- 597 02eb 433A5C53 		.string	"C:\\SPC5Studio-6.0\\workspace\\SPC58ECxx_RLA CAN Test Application for DiscoveryPlus"
- 597      50433553 
- 597      74756469 
- 597      6F2D362E 
- 597      305C776F 
+ 597 0223 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
+ 597      3D676438 
+ 597      62366332 
+ 597      3020733D 
+ 597      46343934 
  598              		.ident	"GCC: (GNU) 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         build.sh rev=gd8b6c20 s=F4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s 			page 14
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s 			page 14
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 board.c
-C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s:9      .data.spc_mscr_io_init:00000000 spc_mscr_io_init
-C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s:49     .data.spc_mscr_mux_init:00000000 spc_mscr_mux_init
-C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s:63     .data.pal_default_config:00000000 pal_default_config
-C:\Users\amsb9\AppData\Local\Temp\ccSkSZ7i.s:71     .text.boardInit:00000000 boardInit
+C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s:9      .data.spc_mscr_io_init:00000000 spc_mscr_io_init
+C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s:49     .data.spc_mscr_mux_init:00000000 spc_mscr_mux_init
+C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s:63     .data.pal_default_config:00000000 pal_default_config
+C:\Users\amsb9\AppData\Local\Temp\cc0rBIeK.s:71     .text.boardInit:00000000 boardInit
 
 UNDEFINED SYMBOLS
 pal_init

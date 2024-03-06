@@ -1,4 +1,4 @@
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 1
 
 
    1              		.file	"systimer.c"
@@ -58,7 +58,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
   55 005a 6517     		se_bseti %r7,17
   56 005c 4816     		se_li %r6,1
   57 005e 54C7010C 		e_stw %r6,268(%r7)
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 2
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 2
 
 
   58              		.loc 1 65 0
@@ -118,7 +118,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  112 0004 0002     		.2byte	0x2
  113 0006 00000000 		.4byte	.Ldebug_abbrev0
  114 000a 04       		.byte	0x4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 3
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 3
 
 
  115 000b 01       		.uleb128 0x1
@@ -178,7 +178,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  169 007d 07       		.byte	0x7
  170 007e 00000000 		.4byte	.LASF10
  171 0082 04       		.uleb128 0x4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 4
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 4
 
 
  172 0083 04       		.byte	0x4
@@ -238,7 +238,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  226 00f6 05       		.byte	0x5
  227 00f7 2C78     		.2byte	0x2c78
  228 00f9 000000C1 		.4byte	0xc1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 5
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 5
 
 
  229 00fd 04       		.byte	0x4
@@ -298,7 +298,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  283 0153 000000E8 		.4byte	0xe8
  284 0157 00       		.byte	0
  285 0158 08       		.uleb128 0x8
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 6
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 6
 
 
  286 0159 04       		.byte	0x4
@@ -358,7 +358,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  340 01b7 0C       		.uleb128 0xc
  341 01b8 5200     		.string	"R"
  342 01ba 05       		.byte	0x5
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 7
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 7
 
 
  343 01bb 2C89     		.2byte	0x2c89
@@ -418,7 +418,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  397 021e 02       		.byte	0x2
  398 021f 23       		.byte	0x23
  399 0220 00       		.uleb128 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 8
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 8
 
 
  400 0221 00       		.byte	0
@@ -478,7 +478,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  454 027e 00       		.uleb128 0
  455 027f 00       		.byte	0
  456 0280 0B       		.uleb128 0xb
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 9
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 9
 
 
  457 0281 04       		.byte	0x4
@@ -538,7 +538,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  511 02e0 4200     		.string	"B"
  512 02e2 05       		.byte	0x5
  513 02e3 2CAD     		.2byte	0x2cad
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 10
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 10
 
 
  514 02e5 0000029E 		.4byte	0x29e
@@ -598,7 +598,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  568 0342 05       		.byte	0x5
  569 0343 2CB8     		.2byte	0x2cb8
  570 0345 0000035E 		.4byte	0x35e
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 11
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 11
 
 
  571 0349 0C       		.uleb128 0xc
@@ -658,7 +658,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  625 03a9 04       		.byte	0x4
  626 03aa 01       		.byte	0x1
  627 03ab 1F       		.byte	0x1f
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 12
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 12
 
 
  628 03ac 02       		.byte	0x2
@@ -718,7 +718,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  682 0406 5200     		.string	"R"
  683 0408 05       		.byte	0x5
  684 0409 2CCA     		.2byte	0x2cca
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 13
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 13
 
 
  685 040b 000000C1 		.4byte	0xc1
@@ -778,7 +778,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  739 0474 2C7D     		.2byte	0x2c7d
  740 0476 0000013A 		.4byte	0x13a
  741 047a 02       		.byte	0x2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 14
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 14
 
 
  742 047b 23       		.byte	0x23
@@ -838,7 +838,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  796 04e4 00000280 		.4byte	0x280
  797 04e8 03       		.byte	0x3
  798 04e9 23       		.byte	0x23
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 15
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 15
 
 
  799 04ea F801     		.uleb128 0xf8
@@ -898,7 +898,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  853 055d 78       		.sleb128 -8
  854 055e 12       		.uleb128 0x12
  855 055f 72656700 		.string	"reg"
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 16
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 16
 
 
  856 0563 01       		.byte	0x1
@@ -958,7 +958,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  910 0020 03       		.uleb128 0x3
  911 0021 16       		.uleb128 0x16
  912 0022 00       		.byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 17
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 17
 
 
  913 0023 03       		.uleb128 0x3
@@ -1018,7 +1018,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  967 0059 05       		.uleb128 0x5
  968 005a 01       		.uleb128 0x1
  969 005b 13       		.uleb128 0x13
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 18
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 18
 
 
  970 005c 00       		.byte	0
@@ -1078,7 +1078,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  1024 0092 13       		.uleb128 0x13
  1025 0093 00       		.byte	0
  1026 0094 00       		.byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 19
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 19
 
 
  1027 0095 0C       		.uleb128 0xc
@@ -1138,7 +1138,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  1081 00cb 38       		.uleb128 0x38
  1082 00cc 0A       		.uleb128 0xa
  1083 00cd 00       		.byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 20
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 20
 
 
  1084 00ce 00       		.byte	0
@@ -1198,7 +1198,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  1138 0105 00       		.byte	0
  1139 0106 00       		.byte	0
  1140 0107 13       		.uleb128 0x13
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 21
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 21
 
 
  1141 0108 2E       		.uleb128 0x2e
@@ -1258,7 +1258,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  1195 001c 0000002E 		.4byte	.LFE3-.LFB3
  1196 0020 00000000 		.4byte	0
  1197 0024 00000000 		.4byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 22
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 22
 
 
  1198              		.section	.debug_ranges,"",@progbits
@@ -1281,196 +1281,196 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 1
  1210      206C6F6E 
  1210      6720696E 
  1210      7400
- 1211              	.LASF3:
- 1212 000e 5F5F7569 		.string	"__uint8_t"
- 1212      6E74385F 
- 1212      7400
- 1213              	.LASF30:
- 1214 0018 5254495F 		.string	"RTI_CVAL"
- 1214      4356414C 
- 1214      00
- 1215              	.LASF24:
- 1216 0021 54464C47 		.string	"TFLG"
+ 1211              	.LASF35:
+ 1212 000e 433A5C55 		.string	"C:\\Users\\amsb9\\Documents\\GitHub\\vcu\\SPC58EC_Disp CAN VCM"
+ 1212      73657273 
+ 1212      5C616D73 
+ 1212      62395C44 
+ 1212      6F63756D 
+ 1213              	.LASF3:
+ 1214 0047 5F5F7569 		.string	"__uint8_t"
+ 1214      6E74385F 
+ 1214      7400
+ 1215              	.LASF30:
+ 1216 0051 5254495F 		.string	"RTI_CVAL"
+ 1216      4356414C 
  1216      00
- 1217              	.LASF1:
- 1218 0026 756E7369 		.string	"unsigned char"
- 1218      676E6564 
- 1218      20636861 
- 1218      7200
- 1219              	.LASF31:
- 1220 0034 5254495F 		.string	"RTI_TCTRL"
- 1220      54435452 
- 1220      4C00
- 1221              	.LASF8:
- 1222 003e 6C6F6E67 		.string	"long unsigned int"
- 1222      20756E73 
- 1222      69676E65 
- 1222      6420696E 
- 1222      7400
- 1223              	.LASF5:
- 1224 0050 73686F72 		.string	"short unsigned int"
- 1224      7420756E 
- 1224      7369676E 
- 1224      65642069 
- 1224      6E7400
- 1225              	.LASF22:
- 1226 0063 4356414C 		.string	"CVAL"
- 1226      00
- 1227              	.LASF25:
- 1228 0068 4144525F 		.string	"ADR_reserved0"
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 23
+ 1217              	.LASF24:
+ 1218 005a 54464C47 		.string	"TFLG"
+ 1218      00
+ 1219              	.LASF1:
+ 1220 005f 756E7369 		.string	"unsigned char"
+ 1220      676E6564 
+ 1220      20636861 
+ 1220      7200
+ 1221              	.LASF31:
+ 1222 006d 5254495F 		.string	"RTI_TCTRL"
+ 1222      54435452 
+ 1222      4C00
+ 1223              	.LASF8:
+ 1224 0077 6C6F6E67 		.string	"long unsigned int"
+ 1224      20756E73 
+ 1224      69676E65 
+ 1224      6420696E 
+ 1224      7400
+ 1225              	.LASF5:
+ 1226 0089 73686F72 		.string	"short unsigned int"
+ 1226      7420756E 
+ 1226      7369676E 
+ 1226      65642069 
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 23
 
 
- 1228      72657365 
- 1228      72766564 
- 1228      3000
- 1229              	.LASF28:
- 1230 0076 4144525F 		.string	"ADR_reserved1"
+ 1226      6E7400
+ 1227              	.LASF22:
+ 1228 009c 4356414C 		.string	"CVAL"
+ 1228      00
+ 1229              	.LASF25:
+ 1230 00a1 4144525F 		.string	"ADR_reserved0"
  1230      72657365 
  1230      72766564 
- 1230      3100
- 1231              	.LASF39:
- 1232 0084 73797354 		.string	"sysTimeReset"
- 1232      696D6552 
- 1232      65736574 
- 1232      00
- 1233              	.LASF26:
- 1234 0091 4C544D52 		.string	"LTMR64H"
- 1234      36344800 
- 1235              	.LASF27:
- 1236 0099 4C544D52 		.string	"LTMR64L"
- 1236      36344C00 
- 1237              	.LASF7:
- 1238 00a1 5F5F7569 		.string	"__uint32_t"
- 1238      6E743332 
- 1238      5F7400
- 1239              	.LASF20:
- 1240 00ac 4D444953 		.string	"MDIS"
- 1240      00
- 1241              	.LASF21:
- 1242 00b1 4C445641 		.string	"LDVAL"
- 1242      4C00
- 1243              	.LASF11:
- 1244 00b7 756E7369 		.string	"unsigned int"
- 1244      676E6564 
- 1244      20696E74 
- 1244      00
- 1245              	.LASF23:
- 1246 00c4 54435452 		.string	"TCTRL"
- 1246      4C00
- 1247              	.LASF10:
- 1248 00ca 6C6F6E67 		.string	"long long unsigned int"
- 1248      206C6F6E 
- 1248      6720756E 
- 1248      7369676E 
- 1248      65642069 
- 1249              	.LASF12:
- 1250 00e1 75696E74 		.string	"uint8_t"
- 1250      385F7400 
- 1251              	.LASF15:
- 1252 00e9 7675696E 		.string	"vuint8_t"
- 1252      74385F74 
- 1252      00
- 1253              	.LASF0:
- 1254 00f2 7369676E 		.string	"signed char"
- 1254      65642063 
- 1254      68617200 
- 1255              	.LASF36:
- 1256 00fe 5049545F 		.string	"PIT_tag"
- 1256      74616700 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 24
+ 1230      3000
+ 1231              	.LASF28:
+ 1232 00af 4144525F 		.string	"ADR_reserved1"
+ 1232      72657365 
+ 1232      72766564 
+ 1232      3100
+ 1233              	.LASF39:
+ 1234 00bd 73797354 		.string	"sysTimeReset"
+ 1234      696D6552 
+ 1234      65736574 
+ 1234      00
+ 1235              	.LASF26:
+ 1236 00ca 4C544D52 		.string	"LTMR64H"
+ 1236      36344800 
+ 1237              	.LASF27:
+ 1238 00d2 4C544D52 		.string	"LTMR64L"
+ 1238      36344C00 
+ 1239              	.LASF7:
+ 1240 00da 5F5F7569 		.string	"__uint32_t"
+ 1240      6E743332 
+ 1240      5F7400
+ 1241              	.LASF20:
+ 1242 00e5 4D444953 		.string	"MDIS"
+ 1242      00
+ 1243              	.LASF21:
+ 1244 00ea 4C445641 		.string	"LDVAL"
+ 1244      4C00
+ 1245              	.LASF11:
+ 1246 00f0 756E7369 		.string	"unsigned int"
+ 1246      676E6564 
+ 1246      20696E74 
+ 1246      00
+ 1247              	.LASF23:
+ 1248 00fd 54435452 		.string	"TCTRL"
+ 1248      4C00
+ 1249              	.LASF10:
+ 1250 0103 6C6F6E67 		.string	"long long unsigned int"
+ 1250      206C6F6E 
+ 1250      6720756E 
+ 1250      7369676E 
+ 1250      65642069 
+ 1251              	.LASF12:
+ 1252 011a 75696E74 		.string	"uint8_t"
+ 1252      385F7400 
+ 1253              	.LASF15:
+ 1254 0122 7675696E 		.string	"vuint8_t"
+ 1254      74385F74 
+ 1254      00
+ 1255              	.LASF0:
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 24
 
 
- 1257              	.LASF38:
- 1258 0106 7469636B 		.string	"ticks_per_sec"
- 1258      735F7065 
- 1258      725F7365 
- 1258      6300
- 1259              	.LASF17:
- 1260 0114 73697A65 		.string	"sizetype"
- 1260      74797065 
- 1260      00
- 1261              	.LASF19:
- 1262 011d 4D444953 		.string	"MDIS_RTI"
- 1262      5F525449 
+ 1256 012b 7369676E 		.string	"signed char"
+ 1256      65642063 
+ 1256      68617200 
+ 1257              	.LASF36:
+ 1258 0137 5049545F 		.string	"PIT_tag"
+ 1258      74616700 
+ 1259              	.LASF38:
+ 1260 013f 7469636B 		.string	"ticks_per_sec"
+ 1260      735F7065 
+ 1260      725F7365 
+ 1260      6300
+ 1261              	.LASF17:
+ 1262 014d 73697A65 		.string	"sizetype"
+ 1262      74797065 
  1262      00
- 1263              	.LASF37:
- 1264 0126 73797354 		.string	"sysTimeSetup"
- 1264      696D6553 
- 1264      65747570 
+ 1263              	.LASF19:
+ 1264 0156 4D444953 		.string	"MDIS_RTI"
+ 1264      5F525449 
  1264      00
- 1265              	.LASF18:
- 1266 0133 756E7573 		.string	"unused_0"
- 1266      65645F30 
+ 1265              	.LASF37:
+ 1266 015f 73797354 		.string	"sysTimeSetup"
+ 1266      696D6553 
+ 1266      65747570 
  1266      00
- 1267              	.LASF16:
- 1268 013c 7675696E 		.string	"vuint32_t"
- 1268      7433325F 
- 1268      7400
- 1269              	.LASF2:
- 1270 0146 73686F72 		.string	"short int"
- 1270      7420696E 
+ 1267              	.LASF18:
+ 1268 016c 756E7573 		.string	"unused_0"
+ 1268      65645F30 
+ 1268      00
+ 1269              	.LASF16:
+ 1270 0175 7675696E 		.string	"vuint32_t"
+ 1270      7433325F 
  1270      7400
- 1271              	.LASF4:
- 1272 0150 5F5F7569 		.string	"__uint16_t"
- 1272      6E743136 
- 1272      5F7400
- 1273              	.LASF13:
- 1274 015b 75696E74 		.string	"uint16_t"
- 1274      31365F74 
- 1274      00
- 1275              	.LASF29:
- 1276 0164 5254495F 		.string	"RTI_LDVAL"
- 1276      4C445641 
- 1276      4C00
- 1277              	.LASF14:
- 1278 016e 75696E74 		.string	"uint32_t"
- 1278      33325F74 
- 1278      00
- 1279              	.LASF6:
- 1280 0177 6C6F6E67 		.string	"long int"
- 1280      20696E74 
+ 1271              	.LASF2:
+ 1272 017f 73686F72 		.string	"short int"
+ 1272      7420696E 
+ 1272      7400
+ 1273              	.LASF4:
+ 1274 0189 5F5F7569 		.string	"__uint16_t"
+ 1274      6E743136 
+ 1274      5F7400
+ 1275              	.LASF13:
+ 1276 0194 75696E74 		.string	"uint16_t"
+ 1276      31365F74 
+ 1276      00
+ 1277              	.LASF29:
+ 1278 019d 5254495F 		.string	"RTI_LDVAL"
+ 1278      4C445641 
+ 1278      4C00
+ 1279              	.LASF14:
+ 1280 01a7 75696E74 		.string	"uint32_t"
+ 1280      33325F74 
  1280      00
- 1281              	.LASF33:
- 1282 0180 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
- 1282      4320342E 
- 1282      392E3420 
- 1282      32303136 
- 1282      30373236 
- 1283 01bc 75696C64 		.ascii	"uild.sh"
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 25
+ 1281              	.LASF6:
+ 1282 01b0 6C6F6E67 		.string	"long int"
+ 1282      20696E74 
+ 1282      00
+ 1283              	.LASF33:
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 25
 
 
- 1283      2E7368
- 1284 01c3 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
- 1284      3D676438 
- 1284      62366332 
- 1284      3020733D 
- 1284      46343934 
- 1285              	.LASF32:
- 1286 02c4 5254495F 		.string	"RTI_TFLG"
- 1286      54464C47 
- 1286      00
- 1287              	.LASF35:
- 1288 02cd 433A5C53 		.string	"C:\\SPC5Studio-6.0\\workspace\\SPC58ECxx_RLA CAN Test Application for DiscoveryPlus"
- 1288      50433553 
- 1288      74756469 
- 1288      6F2D362E 
- 1288      305C776F 
+ 1284 01b9 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
+ 1284      4320342E 
+ 1284      392E3420 
+ 1284      32303136 
+ 1284      30373236 
+ 1285 01f5 75696C64 		.ascii	"uild.sh"
+ 1285      2E7368
+ 1286 01fc 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
+ 1286      3D676438 
+ 1286      62366332 
+ 1286      3020733D 
+ 1286      46343934 
+ 1287              	.LASF32:
+ 1288 02fd 5254495F 		.string	"RTI_TFLG"
+ 1288      54464C47 
+ 1288      00
  1289              	.LASF34:
- 1290 031e 2E2F636F 		.string	"./components/spc58ecxx_osal_component_rla/lib/src/systimer.c"
+ 1290 0306 2E2F636F 		.string	"./components/spc58ecxx_osal_component_rla/lib/src/systimer.c"
  1290      6D706F6E 
  1290      656E7473 
  1290      2F737063 
  1290      35386563 
  1291              		.ident	"GCC: (GNU) 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         build.sh rev=gd8b6c20 s=F4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s 			page 26
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s 			page 26
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 systimer.c
-C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s:10     .text.sysTimeSetup:00000000 sysTimeSetup
-C:\Users\amsb9\AppData\Local\Temp\ccLnPAcH.s:78     .text.sysTimeReset:00000000 sysTimeReset
+C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s:10     .text.sysTimeSetup:00000000 sysTimeSetup
+C:\Users\amsb9\AppData\Local\Temp\cc9ypNec.s:78     .text.sysTimeReset:00000000 sysTimeReset
 
 UNDEFINED SYMBOLS
 SPCSetPeripheralClockMode

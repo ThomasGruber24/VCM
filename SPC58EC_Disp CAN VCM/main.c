@@ -1,12 +1,5 @@
 /****************************************************************************
 *
-* Copyright © 2015-2019 STMicroelectronics - All Rights Reserved
-*
-* This software is licensed under SLA0098 terms that can be found in the
-* DM00779817_1_0.pdf file in the licenses directory of this software product.
-* 
-* THIS SOFTWARE IS DISTRIBUTED "AS IS," AND ALL WARRANTIES ARE DISCLAIMED, 
-* INCLUDING MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
 *
 *****************************************************************************/
 
@@ -15,8 +8,22 @@
  automatically.*/
 #include "components.h"
 #include "can_lld_cfg.h"
+//#include <stdint.h>
 
 static uint32_t counter;
+
+// Receive Data from the inverter
+typedef struct {
+    uint32_t erpm;             // Electrical RPM
+    int16_t dutyCycle;         // Controller duty cycle
+    int16_t inputVoltage;      // Input voltage
+} GeneralData1Message;
+
+typedef struct {
+    int16_t acCurrent;         // AC current
+    int16_t dcCurrent;         // DC current
+    uint32_t reserved;         // Reserved field
+} GeneralData2Message;
 
 /* mcanconf is configured to use also CANFD operation
  * uncommenting following define will allow test application
@@ -59,44 +66,42 @@ static uint32_t counter;
  *  if you want to change errors trapped.
  */
 void mcanconf_errorcb(CANDriver *canp, uint32_t psr){
-  /* write error management code here */
   (void)canp;
   (void)psr;
 }
 
-#if defined  USE_READ_CALLBACK
 void mcanconf_rxreceive(uint32_t msgbuf, CANRxFrame crfp) {
-#ifdef USE_CANFD
-  if (crfp.OPERATION == CAN_OP_CANFD) {
-#endif
-    if (crfp.ID == 0x7f0U) {
-      if (crfp.data32[1] == counter) {
-        pal_lld_togglepad(PORT_F, PF_LED1);
-//        printf("Recieved 0");
-      }
+    if (crfp.ID == 0x20U) {
+        GeneralData1Message* data = (GeneralData1Message*)crfp.data8;
+        // Process General Data 1 message
+        // Example: Use data->erpm, data->dutyCycle, data->inputVoltage
+        if (data->erpm > 1000) {
+        	pal_lld_togglepad(PORT_F, PF_LED2);
+        } else {
+        	pal_lld_togglepad(PORT_F, PF_LED2);
+        }
+    } else if (crfp.ID == 0x21U) {
+        GeneralData2Message* data = (GeneralData2Message*)crfp.data8;
+        // Process General Data 2 message
+        // Example: Use data->acCurrent, data->dcCurrent, data->reserved
+        if (data->acCurrent > 500) {
+        	pal_lld_togglepad(PORT_F, PF_LED1);
+        } else {
+        	pal_lld_togglepad(PORT_F, PF_LED1);
+        }
     }
-#ifdef USE_CANFD
-  }
-#endif
-  (void)msgbuf;
+
+    // Add more cases for other message IDs if needed
+
+    (void)msgbuf;
 }
 
-void mcanconf1_rxreceive(uint32_t msgbuf, CANRxFrame crfp) {
-  if (crfp.ID == 0x8901234UL) {
-    if (crfp.data32[1] == counter) {
-      pal_lld_togglepad(PORT_F, PF_LED2);
-//      printf("Recieved 1");
-    }
-  }
-  (void)msgbuf;
-}
-#endif
 /*
  * Application entry point.
  */
 int main(void) {
 
-  CANTxFrame txf, txf1;
+  CANTxFrame txf;
   uint32_t returnvalue;
 
   /* Initialization of all the imported components in the order specified in
@@ -106,72 +111,61 @@ int main(void) {
   /* Enable Interrupts */
   irqIsrEnable();
 
-  can_lld_start(&CAND2, &can_config_mcanconf); /*MCAN SUB  0 CAN 1*/
-  can_lld_start(&CAND7, &can_config_mcanconf1); /*MCAN SUB  1 CAN 1*/
+  can_lld_start(&CAND1, &can_config_mcanconf); /*MCAN SUB  0 CAN 1*/
+//  can_lld_start(&CAND7, &can_config_mcanconf1); /*MCAN SUB  1 CAN 1*/
 
   /* prepare frame to be transmitted on MCAN SUB 0 CAN 1*/
-  txf.TYPE = CAN_ID_STD;
-  txf.ID = 0x7f0U;
-  txf.DLC = 8U;
-  txf.data32[0] = 0xDDEEFFAAUL;
-#ifdef  USE_CANFD
-  txf.OPERATION = CAN_OP_CANFD;
-#endif
-
-  /* prepare frame to be transmitted on MCAN SUB 1 CAN 1*/
-  txf1.TYPE = CAN_ID_XTD;
-  txf1.ID = 0x8901234;
-  txf1.DLC = 8U;
-  txf1.data32[0] = 0xAABBCCDDUL;
+//  txf.TYPE = CAN_ID_STD;
+//  txf.ID = 0x7f0U;
+//  txf.DLC = 8U;
+//  txf.data32[0] = 0xDDEEFFAAUL;
+//#ifdef  USE_CANFD
+//  txf.OPERATION = CAN_OP_CANFD;
+//#endif
+//
+//  /* prepare frame to be transmitted on MCAN SUB 1 CAN 1*/
+//  txf1.TYPE = CAN_ID_XTD;
+//  txf1.ID = 0x8901234;
+//  txf1.DLC = 8U;
+//  txf1.data32[0] = 0xAABBCCDDUL;
 
   counter = 0UL;
 
   /* Application main loop.*/
   for (;;) {
 
-    txf.data32[1] = counter;
-    txf1.data32[1] = counter;
+//    txf.data32[1] = counter;
+//    txf1.data32[1] = counter;
 
-    returnvalue = can_lld_transmit(&CAND2, CAN_ANY_TXBUFFER, &txf);
+    returnvalue = can_lld_transmit(&CAND1, CAN_ANY_TXBUFFER, &txf);
     osalThreadDelayMilliseconds(1);
     if (returnvalue != CAN_MSG_OK) {
       for (;;) {
 
       }
     }
-    returnvalue = can_lld_transmit(&CAND7, CAN_ANY_TXBUFFER, &txf1);
-    osalThreadDelayMilliseconds(1);
-    if (returnvalue != CAN_MSG_OK) {
-      for (;;) {
+//    returnvalue = can_lld_transmit(&CAND7, CAN_ANY_TXBUFFER, &txf1);
+//    osalThreadDelayMilliseconds(1);
+//    if (returnvalue != CAN_MSG_OK) {
+//      for (;;) {
+//
+//      }
+//    }
 
-      }
-    }
+#if defined USE_READ_FUNCTION
+        {
+            CANRxFrame rxf;
 
-#if defined   USE_READ_FUNCTION
-    {
-      CANRxFrame rxf;
-
-      returnvalue = can_lld_receive(&CAND2, CAN_ANY_RXBUFFER, &rxf);
-#ifdef USE_CANFD
-      if (rxf.OPERATION == CAN_OP_CANFD) {
-#endif
-        if (returnvalue == CAN_MSG_OK) {
-          if (rxf.ID == 0x7f0U) {
-            if (rxf.data32[1] == counter) {
-              pal_lld_togglepad(PORT_F, PF_LED2);
+            returnvalue = can_lld_receive(&CAND1, CAN_ANY_RXBUFFER, &rxf);
+            if (returnvalue == CAN_MSG_OK) {
+                mcanconf_rxreceive(0, rxf);
             }
-          }
+
+//            returnvalue = can_lld_receive(&CAND7, CAN_ANY_RXBUFFER, &rxf);
+//            if (returnvalue == CAN_MSG_OK) {
+//                mcanconf_rxreceive(1, rxf);
+//            }
         }
-#ifdef USE_CANFD
-      }
-#endif
-      returnvalue = can_lld_receive(&CAND7, CAN_ANY_RXBUFFER, &rxf);
-      if (rxf.ID == 0x8901234UL) {
-        if (rxf.data32[1] == counter) {
-          pal_lld_togglepad(PORT_F, PF_LED1);
-        }
-      }
-    }
 #endif
 
     osalThreadDelayMilliseconds(250);

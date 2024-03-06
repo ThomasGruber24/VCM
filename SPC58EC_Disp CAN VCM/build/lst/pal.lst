@@ -1,4 +1,4 @@
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 1
 
 
    1              		.file	"pal.c"
@@ -58,7 +58,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
   55 0052 7CE51A14 		add %r7,%r5,%r3
   56 0056 34C71300 		e_stb %r6,4864(%r7)
   57              		.loc 1 43 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 2
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 2
 
 
   58 005a 70BEE7FC 		e_lis %r5,0xf7fc
@@ -118,7 +118,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  112              	.L5:
  113              		.loc 1 50 0
  114 00dc 70BEE7FC 		e_lis %r5,0xf7fc
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 3
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 3
 
 
  115 00e0 C671     		se_lwz %r7,24(%r1)
@@ -178,7 +178,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  169              		.p2align 4,,15
  170              		.globl _pal_readgroup
  171              		.type	_pal_readgroup, @function
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 4
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 4
 
 
  172              	_pal_readgroup:
@@ -238,7 +238,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  226              		.loc 1 107 0
  227              		.cfi_startproc
  228 0000 182106D8 		e_stwu %r1,-40(%r1)
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 5
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 5
 
 
  229              	.LCFI6:
@@ -298,7 +298,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  283 0072 7A02FFAA 		e_bne %cr0,.L12
  284              		.loc 1 117 0
  285 0076 18218028 		e_addi %r1,%r1,40
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 6
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 6
 
 
  286              	.LCFI7:
@@ -358,7 +358,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  340 005b 0000005F 		.4byte	0x5f
  341 005f 02       		.uleb128 0x2
  342 0060 02       		.byte	0x2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 7
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 7
 
 
  343 0061 07       		.byte	0x7
@@ -418,7 +418,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  397 00cd 4B       		.byte	0x4b
  398 00ce 00000094 		.4byte	0x94
  399 00d2 03       		.uleb128 0x3
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 8
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 8
 
 
  400 00d3 00000000 		.4byte	.LASF18
@@ -478,7 +478,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  454 0142 10       		.byte	0x10
  455 0143 02       		.byte	0x2
  456 0144 23       		.byte	0x23
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 9
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 9
 
 
  457 0145 00       		.uleb128 0
@@ -538,7 +538,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  511 019e 23       		.byte	0x23
  512 019f 00       		.uleb128 0
  513 01a0 00       		.byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 10
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 10
 
 
  514 01a1 0B       		.uleb128 0xb
@@ -598,7 +598,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  568 01fd 09       		.uleb128 0x9
  569 01fe 00000000 		.4byte	.LASF23
  570 0202 05       		.byte	0x5
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 11
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 11
 
 
  571 0203 3A1B     		.2byte	0x3a1b
@@ -658,7 +658,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  625 0260 05       		.byte	0x5
  626 0261 3A26     		.2byte	0x3a26
  627 0263 000000F2 		.4byte	0xf2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 12
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 12
 
 
  628 0267 04       		.byte	0x4
@@ -718,7 +718,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  682 02bd 000000F2 		.4byte	0xf2
  683 02c1 04       		.byte	0x4
  684 02c2 01       		.byte	0x1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 13
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 13
 
 
  685 02c3 05       		.byte	0x5
@@ -778,7 +778,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  739 031c 01       		.byte	0x1
  740 031d 0A       		.byte	0xa
  741 031e 02       		.byte	0x2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 14
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 14
 
 
  742 031f 23       		.byte	0x23
@@ -838,7 +838,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  796 0378 02       		.byte	0x2
  797 0379 23       		.byte	0x23
  798 037a 00       		.uleb128 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 15
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 15
 
 
  799 037b 09       		.uleb128 0x9
@@ -898,7 +898,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  853 03d4 00       		.uleb128 0
  854 03d5 09       		.uleb128 0x9
  855 03d6 00000000 		.4byte	.LASF52
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 16
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 16
 
 
  856 03da 05       		.byte	0x5
@@ -958,7 +958,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  910 0430 00000000 		.4byte	.LASF57
  911 0434 05       		.byte	0x5
  912 0435 3A40     		.2byte	0x3a40
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 17
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 17
 
 
  913 0437 000000F2 		.4byte	0xf2
@@ -1018,7 +1018,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  967 048f 3A45     		.2byte	0x3a45
  968 0491 000000F2 		.4byte	0xf2
  969 0495 04       		.byte	0x4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 18
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 18
 
 
  970 0496 01       		.byte	0x1
@@ -1078,7 +1078,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1024 04f3 04       		.byte	0x4
  1025 04f4 01       		.byte	0x1
  1026 04f5 02       		.byte	0x2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 19
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 19
 
 
  1027 04f6 02       		.byte	0x2
@@ -1138,7 +1138,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1081 054f 07       		.byte	0x7
  1082 0550 02       		.byte	0x2
  1083 0551 23       		.byte	0x23
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 20
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 20
 
 
  1084 0552 00       		.uleb128 0
@@ -1198,7 +1198,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1138 05ab 23       		.byte	0x23
  1139 05ac 00       		.uleb128 0
  1140 05ad 09       		.uleb128 0x9
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 21
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 21
 
 
  1141 05ae 00000000 		.4byte	.LASF76
@@ -1258,7 +1258,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1195 0607 09       		.uleb128 0x9
  1196 0608 00000000 		.4byte	.LASF81
  1197 060c 05       		.byte	0x5
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 22
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 22
 
 
  1198 060d 3A60     		.2byte	0x3a60
@@ -1318,7 +1318,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1252 0666 05       		.byte	0x5
  1253 0667 3A65     		.2byte	0x3a65
  1254 0669 000000F2 		.4byte	0xf2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 23
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 23
 
 
  1255 066d 04       		.byte	0x4
@@ -1378,7 +1378,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1309 06c3 000000F2 		.4byte	0xf2
  1310 06c7 04       		.byte	0x4
  1311 06c8 01       		.byte	0x1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 24
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 24
 
 
  1312 06c9 1C       		.byte	0x1c
@@ -1438,7 +1438,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1366 0722 08       		.uleb128 0x8
  1367 0723 04       		.byte	0x4
  1368 0724 05       		.byte	0x5
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 25
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 25
 
 
  1369 0725 3A75     		.2byte	0x3a75
@@ -1498,7 +1498,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1423 0782 02       		.byte	0x2
  1424 0783 23       		.byte	0x23
  1425 0784 00       		.uleb128 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 26
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 26
 
 
  1426 0785 09       		.uleb128 0x9
@@ -1558,7 +1558,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1480 07de 00       		.uleb128 0
  1481 07df 09       		.uleb128 0x9
  1482 07e0 00000000 		.4byte	.LASF105
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 27
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 27
 
 
  1483 07e4 05       		.byte	0x5
@@ -1618,7 +1618,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1537 083a 00000000 		.4byte	.LASF110
  1538 083e 05       		.byte	0x5
  1539 083f 3A85     		.2byte	0x3a85
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 28
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 28
 
 
  1540 0841 000000F2 		.4byte	0xf2
@@ -1678,7 +1678,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1594 0899 3A8A     		.2byte	0x3a8a
  1595 089b 000000F2 		.4byte	0xf2
  1596 089f 04       		.byte	0x4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 29
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 29
 
 
  1597 08a0 01       		.byte	0x1
@@ -1738,7 +1738,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1651 08f9 04       		.byte	0x4
  1652 08fa 01       		.byte	0x1
  1653 08fb 19       		.byte	0x19
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 30
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 30
 
 
  1654 08fc 02       		.byte	0x2
@@ -1798,7 +1798,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1708 0955 1E       		.byte	0x1e
  1709 0956 02       		.byte	0x2
  1710 0957 23       		.byte	0x23
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 31
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 31
 
 
  1711 0958 00       		.uleb128 0
@@ -1858,7 +1858,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1765 09b5 23       		.byte	0x23
  1766 09b6 00       		.uleb128 0
  1767 09b7 09       		.uleb128 0x9
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 32
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 32
 
 
  1768 09b8 00000000 		.4byte	.LASF129
@@ -1918,7 +1918,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1822 0a11 09       		.uleb128 0x9
  1823 0a12 00000000 		.4byte	.LASF134
  1824 0a16 05       		.byte	0x5
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 33
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 33
 
 
  1825 0a17 3AA5     		.2byte	0x3aa5
@@ -1978,7 +1978,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1879 0a70 05       		.byte	0x5
  1880 0a71 3AAA     		.2byte	0x3aaa
  1881 0a73 000000F2 		.4byte	0xf2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 34
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 34
 
 
  1882 0a77 04       		.byte	0x4
@@ -2038,7 +2038,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1936 0acd 000000F2 		.4byte	0xf2
  1937 0ad1 04       		.byte	0x4
  1938 0ad2 01       		.byte	0x1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 35
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 35
 
 
  1939 0ad3 11       		.byte	0x11
@@ -2098,7 +2098,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  1993 0b2c 01       		.byte	0x1
  1994 0b2d 16       		.byte	0x16
  1995 0b2e 02       		.byte	0x2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 36
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 36
 
 
  1996 0b2f 23       		.byte	0x23
@@ -2158,7 +2158,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2050 0b88 02       		.byte	0x2
  2051 0b89 23       		.byte	0x23
  2052 0b8a 00       		.uleb128 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 37
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 37
 
 
  2053 0b8b 09       		.uleb128 0x9
@@ -2218,7 +2218,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2107 0be3 000000F2 		.4byte	0xf2
  2108 0be7 0C       		.uleb128 0xc
  2109 0be8 4200     		.string	"B"
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 38
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 38
 
 
  2110 0bea 05       		.byte	0x5
@@ -2278,7 +2278,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2164 0c44 00000000 		.4byte	.LASF163
  2165 0c48 05       		.byte	0x5
  2166 0c49 3ACA     		.2byte	0x3aca
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 39
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 39
 
 
  2167 0c4b 000000F2 		.4byte	0xf2
@@ -2338,7 +2338,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2221 0ca3 3ACF     		.2byte	0x3acf
  2222 0ca5 000000F2 		.4byte	0xf2
  2223 0ca9 04       		.byte	0x4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 40
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 40
 
 
  2224 0caa 01       		.byte	0x1
@@ -2398,7 +2398,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2278 0d03 04       		.byte	0x4
  2279 0d04 01       		.byte	0x1
  2280 0d05 0E       		.byte	0xe
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 41
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 41
 
 
  2281 0d06 02       		.byte	0x2
@@ -2458,7 +2458,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2335 0d5f 13       		.byte	0x13
  2336 0d60 02       		.byte	0x2
  2337 0d61 23       		.byte	0x23
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 42
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 42
 
 
  2338 0d62 00       		.uleb128 0
@@ -2518,7 +2518,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2392 0dbb 23       		.byte	0x23
  2393 0dbc 00       		.uleb128 0
  2394 0dbd 09       		.uleb128 0x9
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 43
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 43
 
 
  2395 0dbe 00000000 		.4byte	.LASF184
@@ -2578,7 +2578,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2449 0e17 09       		.uleb128 0x9
  2450 0e18 00000000 		.4byte	.LASF189
  2451 0e1c 05       		.byte	0x5
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 44
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 44
 
 
  2452 0e1d 3AE4     		.2byte	0x3ae4
@@ -2638,7 +2638,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2506 0e7a 05       		.byte	0x5
  2507 0e7b 3AEF     		.2byte	0x3aef
  2508 0e7d 000000F2 		.4byte	0xf2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 45
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 45
 
 
  2509 0e81 04       		.byte	0x4
@@ -2698,7 +2698,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2563 0ed7 000000F2 		.4byte	0xf2
  2564 0edb 04       		.byte	0x4
  2565 0edc 01       		.byte	0x1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 46
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 46
 
 
  2566 0edd 06       		.byte	0x6
@@ -2758,7 +2758,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2620 0f36 01       		.byte	0x1
  2621 0f37 0B       		.byte	0xb
  2622 0f38 02       		.byte	0x2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 47
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 47
 
 
  2623 0f39 23       		.byte	0x23
@@ -2818,7 +2818,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2677 0f92 02       		.byte	0x2
  2678 0f93 23       		.byte	0x23
  2679 0f94 00       		.uleb128 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 48
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 48
 
 
  2680 0f95 09       		.uleb128 0x9
@@ -2878,7 +2878,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2734 0fee 00       		.uleb128 0
  2735 0fef 09       		.uleb128 0x9
  2736 0ff0 00000000 		.4byte	.LASF213
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 49
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 49
 
 
  2737 0ff4 05       		.byte	0x5
@@ -2938,7 +2938,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2791 104a 00000000 		.4byte	.LASF218
  2792 104e 05       		.byte	0x5
  2793 104f 3B09     		.2byte	0x3b09
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 50
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 50
 
 
  2794 1051 000000F2 		.4byte	0xf2
@@ -2998,7 +2998,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2848 10a6 05       		.byte	0x5
  2849 10a7 3AEB     		.2byte	0x3aeb
  2850 10a9 000010C2 		.4byte	0x10c2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 51
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 51
 
 
  2851 10ad 0C       		.uleb128 0xc
@@ -3058,7 +3058,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2905 110d 00       		.byte	0
  2906 110e 08       		.uleb128 0x8
  2907 110f 04       		.byte	0x4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 52
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 52
 
 
  2908 1110 05       		.byte	0x5
@@ -3118,7 +3118,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  2962 1171 00       		.byte	0
  2963 1172 02       		.byte	0x2
  2964 1173 23       		.byte	0x23
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 53
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 53
 
 
  2965 1174 00       		.uleb128 0
@@ -3178,7 +3178,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3019 11cd 23       		.byte	0x23
  3020 11ce 00       		.uleb128 0
  3021 11cf 09       		.uleb128 0x9
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 54
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 54
 
 
  3022 11d0 00000000 		.4byte	.LASF230
@@ -3238,7 +3238,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3076 1229 09       		.uleb128 0x9
  3077 122a 00000000 		.4byte	.LASF235
  3078 122e 05       		.byte	0x5
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 55
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 55
 
 
  3079 122f 3B33     		.2byte	0x3b33
@@ -3298,7 +3298,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3133 1288 05       		.byte	0x5
  3134 1289 3B38     		.2byte	0x3b38
  3135 128b 000000F2 		.4byte	0xf2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 56
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 56
 
 
  3136 128f 04       		.byte	0x4
@@ -3358,7 +3358,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3190 12e5 0000115A 		.4byte	0x115a
  3191 12e9 00       		.byte	0
  3192 12ea 08       		.uleb128 0x8
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 57
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 57
 
 
  3193 12eb 04       		.byte	0x4
@@ -3418,7 +3418,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3247 1348 01       		.byte	0x1
  3248 1349 08       		.byte	0x8
  3249 134a 02       		.byte	0x2
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 58
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 58
 
 
  3250 134b 23       		.byte	0x23
@@ -3478,7 +3478,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3304 13a4 02       		.byte	0x2
  3305 13a5 23       		.byte	0x23
  3306 13a6 00       		.uleb128 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 59
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 59
 
 
  3307 13a7 09       		.uleb128 0x9
@@ -3538,7 +3538,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3361 13ff 000000F2 		.4byte	0xf2
  3362 1403 0C       		.uleb128 0xc
  3363 1404 4200     		.string	"B"
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 60
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 60
 
 
  3364 1406 05       		.byte	0x5
@@ -3598,7 +3598,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3418 1460 0B       		.uleb128 0xb
  3419 1461 04       		.byte	0x4
  3420 1462 05       		.byte	0x5
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 61
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 61
 
 
  3421 1463 3B55     		.2byte	0x3b55
@@ -3658,7 +3658,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3475 14c3 3B66     		.2byte	0x3b66
  3476 14c5 0000147E 		.4byte	0x147e
  3477 14c9 00       		.byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 62
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 62
 
 
  3478 14ca 08       		.uleb128 0x8
@@ -3718,7 +3718,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3532 152b 02       		.byte	0x2
  3533 152c 10       		.byte	0x10
  3534 152d 00       		.byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 63
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 63
 
 
  3535 152e 02       		.byte	0x2
@@ -3778,7 +3778,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3589 158b 04       		.byte	0x4
  3590 158c 05       		.byte	0x5
  3591 158d 3B85     		.2byte	0x3b85
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 64
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 64
 
 
  3592 158f 000015B8 		.4byte	0x15b8
@@ -3838,7 +3838,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3646 15f3 0E       		.uleb128 0xe
  3647 15f4 00000000 		.4byte	.LASF253
  3648 15f8 05       		.byte	0x5
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 65
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 65
 
 
  3649 15f9 3A13     		.2byte	0x3a13
@@ -3898,7 +3898,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3703 165d 00000000 		.4byte	.LASF260
  3704 1661 05       		.byte	0x5
  3705 1662 3A97     		.2byte	0x3a97
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 66
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 66
 
 
  3706 1664 0000096C 		.4byte	0x96c
@@ -3958,7 +3958,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3760 16ca 05       		.byte	0x5
  3761 16cb 3B11     		.2byte	0x3b11
  3762 16cd 000017E7 		.4byte	0x17e7
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 67
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 67
 
 
  3763 16d1 02       		.byte	0x2
@@ -4018,7 +4018,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3817 1739 3B5D     		.2byte	0x3b5d
  3818 173b 00001838 		.4byte	0x1838
  3819 173f 03       		.byte	0x3
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 68
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 68
 
 
  3820 1740 23       		.byte	0x23
@@ -4078,7 +4078,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3874 17ab 000018B5 		.4byte	0x18b5
  3875 17af 03       		.byte	0x3
  3876 17b0 23       		.byte	0x23
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 69
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 69
 
 
  3877 17b1 DA2E     		.uleb128 0x175a
@@ -4138,7 +4138,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3931 1830 0F       		.uleb128 0xf
  3932 1831 00000102 		.4byte	0x102
  3933 1835 01FF     		.2byte	0x1ff
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 70
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 70
 
 
  3934 1837 00       		.byte	0
@@ -4198,7 +4198,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  3988 18b5 05       		.uleb128 0x5
  3989 18b6 00001890 		.4byte	0x1890
  3990 18ba 06       		.uleb128 0x6
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 71
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 71
 
 
  3991 18bb 000015B8 		.4byte	0x15b8
@@ -4258,7 +4258,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4045 1924 99       		.byte	0x99
  4046 1925 000018EB 		.4byte	0x18eb
  4047 1929 10       		.uleb128 0x10
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 72
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 72
 
 
  4048 192a 08       		.byte	0x8
@@ -4318,7 +4318,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4102 198a 03       		.uleb128 0x3
  4103 198b 00000000 		.4byte	.LASF293
  4104 198f 06       		.byte	0x6
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 73
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 73
 
 
  4105 1990 AF       		.byte	0xaf
@@ -4378,7 +4378,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4159 19fd 00000000 		.4byte	.LASF296
  4160 1a01 01       		.byte	0x1
  4161 1a02 41       		.byte	0x41
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 74
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 74
 
 
  4162 1a03 000018CA 		.4byte	0x18ca
@@ -4438,7 +4438,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4216 1a69 91       		.byte	0x91
  4217 1a6a 76       		.sleb128 -10
  4218 1a6b 00       		.byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 75
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 75
 
 
  4219 1a6c 18       		.uleb128 0x18
@@ -4498,7 +4498,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4273 0000 01       		.uleb128 0x1
  4274 0001 11       		.uleb128 0x11
  4275 0002 01       		.byte	0x1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 76
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 76
 
 
  4276 0003 25       		.uleb128 0x25
@@ -4558,7 +4558,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4330 0039 35       		.uleb128 0x35
  4331 003a 00       		.byte	0
  4332 003b 49       		.uleb128 0x49
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 77
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 77
 
 
  4333 003c 13       		.uleb128 0x13
@@ -4618,7 +4618,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4387 0072 00       		.byte	0
  4388 0073 0A       		.uleb128 0xa
  4389 0074 0D       		.uleb128 0xd
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 78
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 78
 
 
  4390 0075 00       		.byte	0
@@ -4678,7 +4678,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4444 00ab 3B       		.uleb128 0x3b
  4445 00ac 05       		.uleb128 0x5
  4446 00ad 01       		.uleb128 0x1
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 79
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 79
 
 
  4447 00ae 13       		.uleb128 0x13
@@ -4738,7 +4738,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4501 00e4 00       		.byte	0
  4502 00e5 12       		.uleb128 0x12
  4503 00e6 0F       		.uleb128 0xf
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 80
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 80
 
 
  4504 00e7 00       		.byte	0
@@ -4798,7 +4798,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4558 011e 3B       		.uleb128 0x3b
  4559 011f 0B       		.uleb128 0xb
  4560 0120 49       		.uleb128 0x49
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 81
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 81
 
 
  4561 0121 13       		.uleb128 0x13
@@ -4858,7 +4858,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4615 0159 13       		.uleb128 0x13
  4616 015a 00       		.byte	0
  4617 015b 00       		.byte	0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 82
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 82
 
 
  4618 015c 18       		.uleb128 0x18
@@ -4918,7 +4918,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4672 0020 0002     		.2byte	0x2
  4673 0022 71       		.byte	0x71
  4674 0023 00       		.sleb128 0
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 83
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 83
 
 
  4675 0024 00000000 		.4byte	0
@@ -4978,7 +4978,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4729 00a8 00000000 		.4byte	0
  4730 00ac 00000000 		.4byte	0
  4731              		.section	.debug_aranges,"",@progbits
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 84
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 84
 
 
  4732 0000 00000034 		.4byte	0x34
@@ -5038,7 +5038,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4775 0026 49464533 		.string	"IFE3"
  4775      00
  4776              	.LASF218:
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 85
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 85
 
 
  4777 002b 49464534 		.string	"IFE4"
@@ -5098,7 +5098,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4809      6500
  4810              	.LASF27:
  4811 009f 4D494E4F 		.string	"MINOR_MASK"
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 86
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 86
 
 
  4811      525F4D41 
@@ -5158,7 +5158,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4846              	.LASF90:
  4847 0117 45495245 		.string	"EIRE4"
  4847      3400
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 87
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 87
 
 
  4848              	.LASF89:
@@ -5218,7 +5218,7 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4881 018f 4144525F 		.string	"ADR_reserved10"
  4881      72657365 
  4881      72766564 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 88
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 88
 
 
  4881      313000
@@ -5274,884 +5274,884 @@ GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 1
  4905      395F4D55 
  4905      585F5345 
  4905      4C00
- 4906              	.LASF231:
- 4907 0261 50414439 		.string	"PAD90_OPC_MASK"
- 4907      305F4F50 
- 4907      435F4D41 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 89
+ 4906              	.LASF305:
+ 4907 0261 433A5C55 		.string	"C:\\Users\\amsb9\\Documents\\GitHub\\vcu\\SPC58EC_Disp CAN VCM"
+ 4907      73657273 
+ 4907      5C616D73 
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 89
 
 
- 4907      534B00
- 4908              	.LASF5:
- 4909 0270 5F5F7569 		.string	"__uint16_t"
- 4909      6E743136 
- 4909      5F7400
- 4910              	.LASF303:
- 4911 027b 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
- 4911      4320342E 
- 4911      392E3420 
- 4911      32303136 
- 4911      30373236 
- 4912 02b7 75696C64 		.ascii	"uild.sh"
- 4912      2E7368
- 4913 02be 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
- 4913      3D676438 
- 4913      62366332 
- 4913      3020733D 
- 4913      46343934 
- 4914              	.LASF250:
- 4915 03bf 4D41534B 		.string	"MASK"
- 4915      00
- 4916              	.LASF287:
- 4917 03c4 76616C75 		.string	"value"
- 4917      6500
- 4918              	.LASF280:
- 4919 03ca 50475044 		.string	"PGPDI"
- 4919      4900
- 4920              	.LASF278:
- 4921 03d0 50475044 		.string	"PGPDO"
- 4921      4F00
- 4922              	.LASF30:
- 4923 03d6 46414D49 		.string	"FAMILYNUM"
- 4923      4C594E55 
- 4923      4D00
- 4924              	.LASF299:
- 4925 03e0 5F70616C 		.string	"_pal_writegroup"
- 4925      5F777269 
- 4925      74656772 
- 4925      6F757000 
- 4926              	.LASF297:
- 4927 03f0 6F666673 		.string	"offset"
- 4927      657400
- 4928              	.LASF289:
- 4929 03f7 7370635F 		.string	"spc_mscr_io_init_t"
- 4929      6D736372 
- 4929      5F696F5F 
- 4929      696E6974 
- 4929      5F7400
- 4930              	.LASF236:
- 4931 040a 50414435 		.string	"PAD53_MUX_SEL"
- 4931      335F4D55 
- 4931      585F5345 
- 4931      4C00
- 4932              	.LASF241:
- 4933 0418 50414432 		.string	"PAD24_MUX_SEL"
- 4933      345F4D55 
+ 4907      62395C44 
+ 4907      6F63756D 
+ 4908              	.LASF231:
+ 4909 029a 50414439 		.string	"PAD90_OPC_MASK"
+ 4909      305F4F50 
+ 4909      435F4D41 
+ 4909      534B00
+ 4910              	.LASF5:
+ 4911 02a9 5F5F7569 		.string	"__uint16_t"
+ 4911      6E743136 
+ 4911      5F7400
+ 4912              	.LASF303:
+ 4913 02b4 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
+ 4913      4320342E 
+ 4913      392E3420 
+ 4913      32303136 
+ 4913      30373236 
+ 4914 02f0 75696C64 		.ascii	"uild.sh"
+ 4914      2E7368
+ 4915 02f7 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
+ 4915      3D676438 
+ 4915      62366332 
+ 4915      3020733D 
+ 4915      46343934 
+ 4916              	.LASF250:
+ 4917 03f8 4D41534B 		.string	"MASK"
+ 4917      00
+ 4918              	.LASF287:
+ 4919 03fd 76616C75 		.string	"value"
+ 4919      6500
+ 4920              	.LASF280:
+ 4921 0403 50475044 		.string	"PGPDI"
+ 4921      4900
+ 4922              	.LASF278:
+ 4923 0409 50475044 		.string	"PGPDO"
+ 4923      4F00
+ 4924              	.LASF30:
+ 4925 040f 46414D49 		.string	"FAMILYNUM"
+ 4925      4C594E55 
+ 4925      4D00
+ 4926              	.LASF299:
+ 4927 0419 5F70616C 		.string	"_pal_writegroup"
+ 4927      5F777269 
+ 4927      74656772 
+ 4927      6F757000 
+ 4928              	.LASF297:
+ 4929 0429 6F666673 		.string	"offset"
+ 4929      657400
+ 4930              	.LASF289:
+ 4931 0430 7370635F 		.string	"spc_mscr_io_init_t"
+ 4931      6D736372 
+ 4931      5F696F5F 
+ 4931      696E6974 
+ 4931      5F7400
+ 4932              	.LASF236:
+ 4933 0443 50414435 		.string	"PAD53_MUX_SEL"
+ 4933      335F4D55 
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 90
+
+
  4933      585F5345 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 90
-
-
  4933      4C00
- 4934              	.LASF258:
- 4935 0426 44495245 		.string	"DIRER0"
- 4935      523000
- 4936              	.LASF26:
- 4937 042d 4D414A4F 		.string	"MAJOR_MASK"
- 4937      525F4D41 
- 4937      534B00
- 4938              	.LASF290:
- 4939 0438 7370635F 		.string	"spc_mscr_mux_init_t"
- 4939      6D736372 
- 4939      5F6D7578 
- 4939      5F696E69 
- 4939      745F7400 
- 4940              	.LASF126:
- 4941 044c 44495253 		.string	"DIRS0"
- 4941      3000
- 4942              	.LASF125:
- 4943 0452 44495253 		.string	"DIRS1"
- 4943      3100
- 4944              	.LASF124:
- 4945 0458 44495253 		.string	"DIRS2"
- 4945      3200
- 4946              	.LASF123:
- 4947 045e 44495253 		.string	"DIRS3"
- 4947      3300
- 4948              	.LASF122:
- 4949 0464 44495253 		.string	"DIRS4"
- 4949      3400
- 4950              	.LASF121:
- 4951 046a 44495253 		.string	"DIRS5"
- 4951      3500
- 4952              	.LASF120:
- 4953 0470 44495253 		.string	"DIRS6"
- 4953      3600
- 4954              	.LASF119:
- 4955 0476 44495253 		.string	"DIRS7"
- 4955      3700
- 4956              	.LASF118:
- 4957 047c 44495253 		.string	"DIRS8"
- 4957      3800
- 4958              	.LASF117:
- 4959 0482 44495253 		.string	"DIRS9"
- 4959      3900
- 4960              	.LASF28:
- 4961 0488 464C4153 		.string	"FLASH_SIZE_1"
- 4961      485F5349 
- 4961      5A455F31 
- 4961      00
- 4962              	.LASF29:
- 4963 0495 464C4153 		.string	"FLASH_SIZE_2"
+ 4934              	.LASF241:
+ 4935 0451 50414432 		.string	"PAD24_MUX_SEL"
+ 4935      345F4D55 
+ 4935      585F5345 
+ 4935      4C00
+ 4936              	.LASF258:
+ 4937 045f 44495245 		.string	"DIRER0"
+ 4937      523000
+ 4938              	.LASF26:
+ 4939 0466 4D414A4F 		.string	"MAJOR_MASK"
+ 4939      525F4D41 
+ 4939      534B00
+ 4940              	.LASF290:
+ 4941 0471 7370635F 		.string	"spc_mscr_mux_init_t"
+ 4941      6D736372 
+ 4941      5F6D7578 
+ 4941      5F696E69 
+ 4941      745F7400 
+ 4942              	.LASF126:
+ 4943 0485 44495253 		.string	"DIRS0"
+ 4943      3000
+ 4944              	.LASF125:
+ 4945 048b 44495253 		.string	"DIRS1"
+ 4945      3100
+ 4946              	.LASF124:
+ 4947 0491 44495253 		.string	"DIRS2"
+ 4947      3200
+ 4948              	.LASF123:
+ 4949 0497 44495253 		.string	"DIRS3"
+ 4949      3300
+ 4950              	.LASF122:
+ 4951 049d 44495253 		.string	"DIRS4"
+ 4951      3400
+ 4952              	.LASF121:
+ 4953 04a3 44495253 		.string	"DIRS5"
+ 4953      3500
+ 4954              	.LASF120:
+ 4955 04a9 44495253 		.string	"DIRS6"
+ 4955      3600
+ 4956              	.LASF119:
+ 4957 04af 44495253 		.string	"DIRS7"
+ 4957      3700
+ 4958              	.LASF118:
+ 4959 04b5 44495253 		.string	"DIRS8"
+ 4959      3800
+ 4960              	.LASF117:
+ 4961 04bb 44495253 		.string	"DIRS9"
+ 4961      3900
+ 4962              	.LASF28:
+ 4963 04c1 464C4153 		.string	"FLASH_SIZE_1"
  4963      485F5349 
- 4963      5A455F32 
+ 4963      5A455F31 
  4963      00
- 4964              	.LASF13:
- 4965 04a2 75696E74 		.string	"uint8_t"
- 4965      385F7400 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 91
+ 4964              	.LASF29:
+ 4965 04ce 464C4153 		.string	"FLASH_SIZE_2"
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 91
 
 
- 4966              	.LASF271:
- 4967 04aa 53435230 		.string	"SCR0"
- 4967      00
- 4968              	.LASF144:
- 4969 04af 49524545 		.string	"IREE14"
- 4969      313400
- 4970              	.LASF237:
- 4971 04b6 50414439 		.string	"PAD92_MUX_SEL"
- 4971      325F4D55 
- 4971      585F5345 
- 4971      4C00
- 4972              	.LASF233:
- 4973 04c4 50414432 		.string	"PAD24_OPC_MASK"
- 4973      345F4F50 
- 4973      435F4D41 
- 4973      534B00
- 4974              	.LASF252:
- 4975 04d3 4144525F 		.string	"ADR_reserved0"
- 4975      72657365 
- 4975      72766564 
- 4975      3000
- 4976              	.LASF255:
- 4977 04e1 4144525F 		.string	"ADR_reserved1"
+ 4965      485F5349 
+ 4965      5A455F32 
+ 4965      00
+ 4966              	.LASF13:
+ 4967 04db 75696E74 		.string	"uint8_t"
+ 4967      385F7400 
+ 4968              	.LASF271:
+ 4969 04e3 53435230 		.string	"SCR0"
+ 4969      00
+ 4970              	.LASF144:
+ 4971 04e8 49524545 		.string	"IREE14"
+ 4971      313400
+ 4972              	.LASF237:
+ 4973 04ef 50414439 		.string	"PAD92_MUX_SEL"
+ 4973      325F4D55 
+ 4973      585F5345 
+ 4973      4C00
+ 4974              	.LASF233:
+ 4975 04fd 50414432 		.string	"PAD24_OPC_MASK"
+ 4975      345F4F50 
+ 4975      435F4D41 
+ 4975      534B00
+ 4976              	.LASF252:
+ 4977 050c 4144525F 		.string	"ADR_reserved0"
  4977      72657365 
  4977      72766564 
- 4977      3100
- 4978              	.LASF257:
- 4979 04ef 4144525F 		.string	"ADR_reserved2"
+ 4977      3000
+ 4978              	.LASF255:
+ 4979 051a 4144525F 		.string	"ADR_reserved1"
  4979      72657365 
  4979      72766564 
- 4979      3200
- 4980              	.LASF259:
- 4981 04fd 4144525F 		.string	"ADR_reserved3"
+ 4979      3100
+ 4980              	.LASF257:
+ 4981 0528 4144525F 		.string	"ADR_reserved2"
  4981      72657365 
  4981      72766564 
- 4981      3300
- 4982              	.LASF261:
- 4983 050b 4144525F 		.string	"ADR_reserved4"
+ 4981      3200
+ 4982              	.LASF259:
+ 4983 0536 4144525F 		.string	"ADR_reserved3"
  4983      72657365 
  4983      72766564 
- 4983      3400
- 4984              	.LASF263:
- 4985 0519 4144525F 		.string	"ADR_reserved5"
+ 4983      3300
+ 4984              	.LASF261:
+ 4985 0544 4144525F 		.string	"ADR_reserved4"
  4985      72657365 
  4985      72766564 
- 4985      3500
- 4986              	.LASF265:
- 4987 0527 4144525F 		.string	"ADR_reserved6"
+ 4985      3400
+ 4986              	.LASF263:
+ 4987 0552 4144525F 		.string	"ADR_reserved5"
  4987      72657365 
  4987      72766564 
- 4987      3600
- 4988              	.LASF267:
- 4989 0535 4144525F 		.string	"ADR_reserved7"
+ 4987      3500
+ 4988              	.LASF265:
+ 4989 0560 4144525F 		.string	"ADR_reserved6"
  4989      72657365 
  4989      72766564 
- 4989      3700
- 4990              	.LASF270:
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 92
+ 4989      3600
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 92
 
 
- 4991 0543 4144525F 		.string	"ADR_reserved8"
+ 4990              	.LASF267:
+ 4991 056e 4144525F 		.string	"ADR_reserved7"
  4991      72657365 
  4991      72766564 
- 4991      3800
- 4992              	.LASF272:
- 4993 0551 4144525F 		.string	"ADR_reserved9"
+ 4991      3700
+ 4992              	.LASF270:
+ 4993 057c 4144525F 		.string	"ADR_reserved8"
  4993      72657365 
  4993      72766564 
- 4993      3900
- 4994              	.LASF230:
- 4995 055f 50414439 		.string	"PAD91_OPC_MASK"
- 4995      315F4F50 
- 4995      435F4D41 
- 4995      534B00
- 4996              	.LASF10:
- 4997 056e 6C6F6E67 		.string	"long long int"
- 4997      206C6F6E 
- 4997      6720696E 
- 4997      7400
- 4998              	.LASF17:
- 4999 057c 75696E74 		.string	"uint_fast8_t"
- 4999      5F666173 
- 4999      74385F74 
- 4999      00
- 5000              	.LASF302:
- 5001 0589 7063725F 		.string	"pcr_index"
- 5001      696E6465 
- 5001      7800
- 5002              	.LASF283:
- 5003 0593 696F706F 		.string	"ioportmask_t"
- 5003      72746D61 
- 5003      736B5F74 
- 5003      00
- 5004              	.LASF3:
- 5005 05a0 5F5F696E 		.string	"__int16_t"
- 5005      7431365F 
- 5005      7400
- 5006              	.LASF212:
- 5007 05aa 49464531 		.string	"IFE10"
- 5007      3000
- 5008              	.LASF211:
- 5009 05b0 49464531 		.string	"IFE11"
- 5009      3100
- 5010              	.LASF210:
- 5011 05b6 49464531 		.string	"IFE12"
- 5011      3200
- 5012              	.LASF209:
- 5013 05bc 49464531 		.string	"IFE13"
- 5013      3300
- 5014              	.LASF208:
- 5015 05c2 49464531 		.string	"IFE14"
- 5015      3400
- 5016              	.LASF207:
- 5017 05c8 49464531 		.string	"IFE15"
- 5017      3500
- 5018              	.LASF206:
- 5019 05ce 49464531 		.string	"IFE16"
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 93
+ 4993      3800
+ 4994              	.LASF272:
+ 4995 058a 4144525F 		.string	"ADR_reserved9"
+ 4995      72657365 
+ 4995      72766564 
+ 4995      3900
+ 4996              	.LASF230:
+ 4997 0598 50414439 		.string	"PAD91_OPC_MASK"
+ 4997      315F4F50 
+ 4997      435F4D41 
+ 4997      534B00
+ 4998              	.LASF10:
+ 4999 05a7 6C6F6E67 		.string	"long long int"
+ 4999      206C6F6E 
+ 4999      6720696E 
+ 4999      7400
+ 5000              	.LASF17:
+ 5001 05b5 75696E74 		.string	"uint_fast8_t"
+ 5001      5F666173 
+ 5001      74385F74 
+ 5001      00
+ 5002              	.LASF302:
+ 5003 05c2 7063725F 		.string	"pcr_index"
+ 5003      696E6465 
+ 5003      7800
+ 5004              	.LASF283:
+ 5005 05cc 696F706F 		.string	"ioportmask_t"
+ 5005      72746D61 
+ 5005      736B5F74 
+ 5005      00
+ 5006              	.LASF3:
+ 5007 05d9 5F5F696E 		.string	"__int16_t"
+ 5007      7431365F 
+ 5007      7400
+ 5008              	.LASF212:
+ 5009 05e3 49464531 		.string	"IFE10"
+ 5009      3000
+ 5010              	.LASF211:
+ 5011 05e9 49464531 		.string	"IFE11"
+ 5011      3100
+ 5012              	.LASF210:
+ 5013 05ef 49464531 		.string	"IFE12"
+ 5013      3200
+ 5014              	.LASF209:
+ 5015 05f5 49464531 		.string	"IFE13"
+ 5015      3300
+ 5016              	.LASF208:
+ 5017 05fb 49464531 		.string	"IFE14"
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 93
 
 
- 5019      3600
- 5020              	.LASF205:
- 5021 05d4 49464531 		.string	"IFE17"
- 5021      3700
- 5022              	.LASF204:
- 5023 05da 49464531 		.string	"IFE18"
- 5023      3800
- 5024              	.LASF203:
- 5025 05e0 49464531 		.string	"IFE19"
- 5025      3900
- 5026              	.LASF148:
- 5027 05e6 49524545 		.string	"IREE10"
- 5027      313000
- 5028              	.LASF147:
- 5029 05ed 49524545 		.string	"IREE11"
- 5029      313100
- 5030              	.LASF146:
- 5031 05f4 49524545 		.string	"IREE12"
- 5031      313200
- 5032              	.LASF145:
- 5033 05fb 49524545 		.string	"IREE13"
- 5033      313300
- 5034              	.LASF251:
- 5035 0602 4D505044 		.string	"MPPDO"
- 5035      4F00
- 5036              	.LASF143:
- 5037 0608 49524545 		.string	"IREE15"
- 5037      313500
- 5038              	.LASF142:
- 5039 060f 49524545 		.string	"IREE16"
- 5039      313600
- 5040              	.LASF141:
- 5041 0616 49524545 		.string	"IREE17"
- 5041      313700
- 5042              	.LASF140:
- 5043 061d 49524545 		.string	"IREE18"
- 5043      313800
- 5044              	.LASF139:
- 5045 0624 49524545 		.string	"IREE19"
- 5045      313900
- 5046              	.LASF47:
- 5047 062b 45494631 		.string	"EIF15"
- 5047      3500
- 5048              	.LASF232:
- 5049 0631 50414438 		.string	"PAD89_OPC_MASK"
- 5049      395F4F50 
- 5049      435F4D41 
- 5049      534B00
- 5050              	.LASF44:
- 5051 0640 45494631 		.string	"EIF18"
- 5051      3800
- 5052              	.LASF305:
- 5053 0646 433A5C53 		.string	"C:\\SPC5Studio-6.0\\workspace\\SPC58ECxx_RLA CAN Test Application for DiscoveryPlus"
- 5053      50433553 
- 5053      74756469 
- 5053      6F2D362E 
- 5053      305C776F 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 94
+ 5017      3400
+ 5018              	.LASF207:
+ 5019 0601 49464531 		.string	"IFE15"
+ 5019      3500
+ 5020              	.LASF206:
+ 5021 0607 49464531 		.string	"IFE16"
+ 5021      3600
+ 5022              	.LASF205:
+ 5023 060d 49464531 		.string	"IFE17"
+ 5023      3700
+ 5024              	.LASF204:
+ 5025 0613 49464531 		.string	"IFE18"
+ 5025      3800
+ 5026              	.LASF203:
+ 5027 0619 49464531 		.string	"IFE19"
+ 5027      3900
+ 5028              	.LASF148:
+ 5029 061f 49524545 		.string	"IREE10"
+ 5029      313000
+ 5030              	.LASF147:
+ 5031 0626 49524545 		.string	"IREE11"
+ 5031      313100
+ 5032              	.LASF146:
+ 5033 062d 49524545 		.string	"IREE12"
+ 5033      313200
+ 5034              	.LASF145:
+ 5035 0634 49524545 		.string	"IREE13"
+ 5035      313300
+ 5036              	.LASF251:
+ 5037 063b 4D505044 		.string	"MPPDO"
+ 5037      4F00
+ 5038              	.LASF143:
+ 5039 0641 49524545 		.string	"IREE15"
+ 5039      313500
+ 5040              	.LASF142:
+ 5041 0648 49524545 		.string	"IREE16"
+ 5041      313600
+ 5042              	.LASF141:
+ 5043 064f 49524545 		.string	"IREE17"
+ 5043      313700
+ 5044              	.LASF140:
+ 5045 0656 49524545 		.string	"IREE18"
+ 5045      313800
+ 5046              	.LASF139:
+ 5047 065d 49524545 		.string	"IREE19"
+ 5047      313900
+ 5048              	.LASF47:
+ 5049 0664 45494631 		.string	"EIF15"
+ 5049      3500
+ 5050              	.LASF232:
+ 5051 066a 50414438 		.string	"PAD89_OPC_MASK"
+ 5051      395F4F50 
+ 5051      435F4D41 
+ 5051      534B00
+ 5052              	.LASF44:
+ 5053 0679 45494631 		.string	"EIF18"
+ 5053      3800
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 94
 
 
  5054              	.LASF296:
- 5055 0697 6D61736B 		.string	"mask"
+ 5055 067f 6D61736B 		.string	"mask"
  5055      00
  5056              	.LASF307:
- 5057 069c 5F70616C 		.string	"_pal_readgroup"
+ 5057 0684 5F70616C 		.string	"_pal_readgroup"
  5057      5F726561 
  5057      6467726F 
  5057      757000
  5058              	.LASF202:
- 5059 06ab 49464532 		.string	"IFE20"
+ 5059 0693 49464532 		.string	"IFE20"
  5059      3000
  5060              	.LASF201:
- 5061 06b1 49464532 		.string	"IFE21"
+ 5061 0699 49464532 		.string	"IFE21"
  5061      3100
  5062              	.LASF200:
- 5063 06b7 49464532 		.string	"IFE22"
+ 5063 069f 49464532 		.string	"IFE22"
  5063      3200
  5064              	.LASF199:
- 5065 06bd 49464532 		.string	"IFE23"
+ 5065 06a5 49464532 		.string	"IFE23"
  5065      3300
  5066              	.LASF198:
- 5067 06c3 49464532 		.string	"IFE24"
+ 5067 06ab 49464532 		.string	"IFE24"
  5067      3400
  5068              	.LASF197:
- 5069 06c9 49464532 		.string	"IFE25"
+ 5069 06b1 49464532 		.string	"IFE25"
  5069      3500
  5070              	.LASF196:
- 5071 06cf 49464532 		.string	"IFE26"
+ 5071 06b7 49464532 		.string	"IFE26"
  5071      3600
  5072              	.LASF195:
- 5073 06d5 49464532 		.string	"IFE27"
+ 5073 06bd 49464532 		.string	"IFE27"
  5073      3700
  5074              	.LASF194:
- 5075 06db 49464532 		.string	"IFE28"
+ 5075 06c3 49464532 		.string	"IFE28"
  5075      3800
  5076              	.LASF193:
- 5077 06e1 49464532 		.string	"IFE29"
+ 5077 06c9 49464532 		.string	"IFE29"
  5077      3900
  5078              	.LASF138:
- 5079 06e7 49524545 		.string	"IREE20"
+ 5079 06cf 49524545 		.string	"IREE20"
  5079      323000
  5080              	.LASF137:
- 5081 06ee 49524545 		.string	"IREE21"
+ 5081 06d6 49524545 		.string	"IREE21"
  5081      323100
  5082              	.LASF136:
- 5083 06f5 49524545 		.string	"IREE22"
+ 5083 06dd 49524545 		.string	"IREE22"
  5083      323200
  5084              	.LASF135:
- 5085 06fc 49524545 		.string	"IREE23"
+ 5085 06e4 49524545 		.string	"IREE23"
  5085      323300
  5086              	.LASF134:
- 5087 0703 49524545 		.string	"IREE24"
+ 5087 06eb 49524545 		.string	"IREE24"
  5087      323400
  5088              	.LASF133:
- 5089 070a 49524545 		.string	"IREE25"
+ 5089 06f2 49524545 		.string	"IREE25"
  5089      323500
  5090              	.LASF132:
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 95
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 95
 
 
- 5091 0711 49524545 		.string	"IREE26"
+ 5091 06f9 49524545 		.string	"IREE26"
  5091      323600
  5092              	.LASF131:
- 5093 0718 49524545 		.string	"IREE27"
+ 5093 0700 49524545 		.string	"IREE27"
  5093      323700
  5094              	.LASF130:
- 5095 071f 49524545 		.string	"IREE28"
+ 5095 0707 49524545 		.string	"IREE28"
  5095      323800
  5096              	.LASF129:
- 5097 0726 49524545 		.string	"IREE29"
+ 5097 070e 49524545 		.string	"IREE29"
  5097      323900
  5098              	.LASF15:
- 5099 072d 75696E74 		.string	"uint16_t"
+ 5099 0715 75696E74 		.string	"uint16_t"
  5099      31365F74 
  5099      00
  5100              	.LASF20:
- 5101 0736 7675696E 		.string	"vuint32_t"
+ 5101 071e 7675696E 		.string	"vuint32_t"
  5101      7433325F 
  5101      7400
  5102              	.LASF253:
- 5103 0740 4D494452 		.string	"MIDR1"
+ 5103 0728 4D494452 		.string	"MIDR1"
  5103      3100
  5104              	.LASF254:
- 5105 0746 4D494452 		.string	"MIDR2"
+ 5105 072e 4D494452 		.string	"MIDR2"
  5105      3200
  5106              	.LASF294:
- 5107 074c 636F6E66 		.string	"config"
+ 5107 0734 636F6E66 		.string	"config"
  5107      696700
  5108              	.LASF192:
- 5109 0753 49464533 		.string	"IFE30"
+ 5109 073b 49464533 		.string	"IFE30"
  5109      3000
  5110              	.LASF191:
- 5111 0759 49464533 		.string	"IFE31"
+ 5111 0741 49464533 		.string	"IFE31"
  5111      3100
  5112              	.LASF128:
- 5113 075f 49524545 		.string	"IREE30"
+ 5113 0747 49524545 		.string	"IREE30"
  5113      333000
  5114              	.LASF127:
- 5115 0766 49524545 		.string	"IREE31"
+ 5115 074e 49524545 		.string	"IREE31"
  5115      333100
  5116              	.LASF38:
- 5117 076d 45494632 		.string	"EIF24"
+ 5117 0755 45494632 		.string	"EIF24"
  5117      3400
  5118              	.LASF7:
- 5119 0773 6C6F6E67 		.string	"long int"
+ 5119 075b 6C6F6E67 		.string	"long int"
  5119      20696E74 
  5119      00
  5120              	.LASF306:
- 5121 077c 5349554C 		.string	"SIUL2_tag"
+ 5121 0764 5349554C 		.string	"SIUL2_tag"
  5121      325F7461 
  5121      6700
  5122              	.LASF35:
- 5123 0786 45494632 		.string	"EIF27"
+ 5123 076e 45494632 		.string	"EIF27"
  5123      3700
  5124              	.LASF34:
- 5125 078c 45494632 		.string	"EIF28"
+ 5125 0774 45494632 		.string	"EIF28"
  5125      3800
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 96
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 96
 
 
  5126              	.LASF33:
- 5127 0792 45494632 		.string	"EIF29"
+ 5127 077a 45494632 		.string	"EIF29"
  5127      3900
  5128              	.LASF266:
- 5129 0798 49464552 		.string	"IFER0"
+ 5129 0780 49464552 		.string	"IFER0"
  5129      3000
  5130              	.LASF274:
- 5131 079e 4D534352 		.string	"MSCR_MUX"
+ 5131 0786 4D534352 		.string	"MSCR_MUX"
  5131      5F4D5558 
  5131      00
  5132              	.LASF234:
- 5133 07a7 50414432 		.string	"PAD25_OPC_MASK"
+ 5133 078f 50414432 		.string	"PAD25_OPC_MASK"
  5133      355F4F50 
  5133      435F4D41 
  5133      534B00
  5134              	.LASF262:
- 5135 07b6 49524545 		.string	"IREER0"
+ 5135 079e 49524545 		.string	"IREER0"
  5135      523000
  5136              	.LASF229:
- 5137 07bd 50414439 		.string	"PAD92_OPC_MASK"
+ 5137 07a5 50414439 		.string	"PAD92_OPC_MASK"
  5137      325F4F50 
  5137      435F4D41 
  5137      534B00
  5138              	.LASF228:
- 5139 07cc 50414435 		.string	"PAD53_OPC_MASK"
+ 5139 07b4 50414435 		.string	"PAD53_OPC_MASK"
  5139      335F4F50 
  5139      435F4D41 
  5139      534B00
  5140              	.LASF256:
- 5141 07db 44495352 		.string	"DISR0"
+ 5141 07c3 44495352 		.string	"DISR0"
  5141      3000
  5142              	.LASF180:
- 5143 07e1 49464545 		.string	"IFEE10"
+ 5143 07c9 49464545 		.string	"IFEE10"
  5143      313000
  5144              	.LASF179:
- 5145 07e8 49464545 		.string	"IFEE11"
+ 5145 07d0 49464545 		.string	"IFEE11"
  5145      313100
  5146              	.LASF178:
- 5147 07ef 49464545 		.string	"IFEE12"
+ 5147 07d7 49464545 		.string	"IFEE12"
  5147      313200
  5148              	.LASF177:
- 5149 07f6 49464545 		.string	"IFEE13"
+ 5149 07de 49464545 		.string	"IFEE13"
  5149      313300
  5150              	.LASF176:
- 5151 07fd 49464545 		.string	"IFEE14"
+ 5151 07e5 49464545 		.string	"IFEE14"
  5151      313400
  5152              	.LASF175:
- 5153 0804 49464545 		.string	"IFEE15"
+ 5153 07ec 49464545 		.string	"IFEE15"
  5153      313500
  5154              	.LASF174:
- 5155 080b 49464545 		.string	"IFEE16"
+ 5155 07f3 49464545 		.string	"IFEE16"
  5155      313600
  5156              	.LASF173:
- 5157 0812 49464545 		.string	"IFEE17"
+ 5157 07fa 49464545 		.string	"IFEE17"
  5157      313700
  5158              	.LASF172:
- 5159 0819 49464545 		.string	"IFEE18"
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 97
+ 5159 0801 49464545 		.string	"IFEE18"
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 97
 
 
  5159      313800
  5160              	.LASF171:
- 5161 0820 49464545 		.string	"IFEE19"
+ 5161 0808 49464545 		.string	"IFEE19"
  5161      313900
  5162              	.LASF0:
- 5163 0827 7369676E 		.string	"signed char"
+ 5163 080f 7369676E 		.string	"signed char"
  5163      65642063 
  5163      68617200 
  5164              	.LASF285:
- 5165 0833 696F706F 		.string	"ioportid_t"
+ 5165 081b 696F706F 		.string	"ioportid_t"
  5165      72746964 
  5165      5F7400
  5166              	.LASF227:
- 5167 083e 45535230 		.string	"ESR0_ASSERT"
+ 5167 0826 45535230 		.string	"ESR0_ASSERT"
  5167      5F415353 
  5167      45525400 
  5168              	.LASF116:
- 5169 084a 44495253 		.string	"DIRS10"
+ 5169 0832 44495253 		.string	"DIRS10"
  5169      313000
  5170              	.LASF115:
- 5171 0851 44495253 		.string	"DIRS11"
+ 5171 0839 44495253 		.string	"DIRS11"
  5171      313100
  5172              	.LASF114:
- 5173 0858 44495253 		.string	"DIRS12"
+ 5173 0840 44495253 		.string	"DIRS12"
  5173      313200
  5174              	.LASF113:
- 5175 085f 44495253 		.string	"DIRS13"
+ 5175 0847 44495253 		.string	"DIRS13"
  5175      313300
  5176              	.LASF112:
- 5177 0866 44495253 		.string	"DIRS14"
+ 5177 084e 44495253 		.string	"DIRS14"
  5177      313400
  5178              	.LASF111:
- 5179 086d 44495253 		.string	"DIRS15"
+ 5179 0855 44495253 		.string	"DIRS15"
  5179      313500
  5180              	.LASF110:
- 5181 0874 44495253 		.string	"DIRS16"
+ 5181 085c 44495253 		.string	"DIRS16"
  5181      313600
  5182              	.LASF109:
- 5183 087b 44495253 		.string	"DIRS17"
+ 5183 0863 44495253 		.string	"DIRS17"
  5183      313700
  5184              	.LASF108:
- 5185 0882 44495253 		.string	"DIRS18"
+ 5185 086a 44495253 		.string	"DIRS18"
  5185      313800
  5186              	.LASF107:
- 5187 0889 44495253 		.string	"DIRS19"
+ 5187 0871 44495253 		.string	"DIRS19"
  5187      313900
  5188              	.LASF12:
- 5189 0890 756E7369 		.string	"unsigned int"
+ 5189 0878 756E7369 		.string	"unsigned int"
  5189      676E6564 
  5189      20696E74 
  5189      00
  5190              	.LASF158:
- 5191 089d 49524545 		.string	"IREE0"
+ 5191 0885 49524545 		.string	"IREE0"
  5191      3000
  5192              	.LASF157:
- 5193 08a3 49524545 		.string	"IREE1"
+ 5193 088b 49524545 		.string	"IREE1"
  5193      3100
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 98
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 98
 
 
  5194              	.LASF156:
- 5195 08a9 49524545 		.string	"IREE2"
+ 5195 0891 49524545 		.string	"IREE2"
  5195      3200
  5196              	.LASF155:
- 5197 08af 49524545 		.string	"IREE3"
+ 5197 0897 49524545 		.string	"IREE3"
  5197      3300
  5198              	.LASF154:
- 5199 08b5 49524545 		.string	"IREE4"
+ 5199 089d 49524545 		.string	"IREE4"
  5199      3400
  5200              	.LASF153:
- 5201 08bb 49524545 		.string	"IREE5"
+ 5201 08a3 49524545 		.string	"IREE5"
  5201      3500
  5202              	.LASF152:
- 5203 08c1 49524545 		.string	"IREE6"
+ 5203 08a9 49524545 		.string	"IREE6"
  5203      3600
  5204              	.LASF151:
- 5205 08c7 49524545 		.string	"IREE7"
+ 5205 08af 49524545 		.string	"IREE7"
  5205      3700
  5206              	.LASF150:
- 5207 08cd 49524545 		.string	"IREE8"
+ 5207 08b5 49524545 		.string	"IREE8"
  5207      3800
  5208              	.LASF149:
- 5209 08d3 49524545 		.string	"IREE9"
+ 5209 08bb 49524545 		.string	"IREE9"
  5209      3900
  5210              	.LASF293:
- 5211 08d9 50414C43 		.string	"PALConfig"
+ 5211 08c1 50414C43 		.string	"PALConfig"
  5211      6F6E6669 
  5211      6700
  5212              	.LASF21:
- 5213 08e3 73697A65 		.string	"sizetype"
+ 5213 08cb 73697A65 		.string	"sizetype"
  5213      74797065 
  5213      00
  5214              	.LASF9:
- 5215 08ec 6C6F6E67 		.string	"long unsigned int"
+ 5215 08d4 6C6F6E67 		.string	"long unsigned int"
  5215      20756E73 
  5215      69676E65 
  5215      6420696E 
  5215      7400
  5216              	.LASF170:
- 5217 08fe 49464545 		.string	"IFEE20"
+ 5217 08e6 49464545 		.string	"IFEE20"
  5217      323000
  5218              	.LASF169:
- 5219 0905 49464545 		.string	"IFEE21"
+ 5219 08ed 49464545 		.string	"IFEE21"
  5219      323100
  5220              	.LASF168:
- 5221 090c 49464545 		.string	"IFEE22"
+ 5221 08f4 49464545 		.string	"IFEE22"
  5221      323200
  5222              	.LASF167:
- 5223 0913 49464545 		.string	"IFEE23"
+ 5223 08fb 49464545 		.string	"IFEE23"
  5223      323300
  5224              	.LASF277:
- 5225 091a 47504449 		.string	"GPDI"
+ 5225 0902 47504449 		.string	"GPDI"
  5225      00
  5226              	.LASF165:
- 5227 091f 49464545 		.string	"IFEE25"
+ 5227 0907 49464545 		.string	"IFEE25"
  5227      323500
  5228              	.LASF164:
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 99
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 99
 
 
- 5229 0926 49464545 		.string	"IFEE26"
+ 5229 090e 49464545 		.string	"IFEE26"
  5229      323600
  5230              	.LASF163:
- 5231 092d 49464545 		.string	"IFEE27"
+ 5231 0915 49464545 		.string	"IFEE27"
  5231      323700
  5232              	.LASF161:
- 5233 0934 49464545 		.string	"IFEE29"
+ 5233 091c 49464545 		.string	"IFEE29"
  5233      323900
  5234              	.LASF276:
- 5235 093b 4750444F 		.string	"GPDO"
+ 5235 0923 4750444F 		.string	"GPDO"
  5235      00
  5236              	.LASF295:
- 5237 0940 706F7274 		.string	"port"
+ 5237 0928 706F7274 		.string	"port"
  5237      00
  5238              	.LASF291:
- 5239 0945 6D736372 		.string	"mscr_io"
+ 5239 092d 6D736372 		.string	"mscr_io"
  5239      5F696F00 
  5240              	.LASF106:
- 5241 094d 44495253 		.string	"DIRS20"
+ 5241 0935 44495253 		.string	"DIRS20"
  5241      323000
  5242              	.LASF105:
- 5243 0954 44495253 		.string	"DIRS21"
+ 5243 093c 44495253 		.string	"DIRS21"
  5243      323100
  5244              	.LASF104:
- 5245 095b 44495253 		.string	"DIRS22"
+ 5245 0943 44495253 		.string	"DIRS22"
  5245      323200
  5246              	.LASF103:
- 5247 0962 44495253 		.string	"DIRS23"
+ 5247 094a 44495253 		.string	"DIRS23"
  5247      323300
  5248              	.LASF102:
- 5249 0969 44495253 		.string	"DIRS24"
+ 5249 0951 44495253 		.string	"DIRS24"
  5249      323400
  5250              	.LASF101:
- 5251 0970 44495253 		.string	"DIRS25"
+ 5251 0958 44495253 		.string	"DIRS25"
  5251      323500
  5252              	.LASF100:
- 5253 0977 44495253 		.string	"DIRS26"
+ 5253 095f 44495253 		.string	"DIRS26"
  5253      323600
  5254              	.LASF99:
- 5255 097e 44495253 		.string	"DIRS27"
+ 5255 0966 44495253 		.string	"DIRS27"
  5255      323700
  5256              	.LASF98:
- 5257 0985 44495253 		.string	"DIRS28"
+ 5257 096d 44495253 		.string	"DIRS28"
  5257      323800
  5258              	.LASF97:
- 5259 098c 44495253 		.string	"DIRS29"
+ 5259 0974 44495253 		.string	"DIRS29"
  5259      323900
  5260              	.LASF1:
- 5261 0993 756E7369 		.string	"unsigned char"
+ 5261 097b 756E7369 		.string	"unsigned char"
  5261      676E6564 
  5261      20636861 
  5261      7200
  5262              	.LASF8:
- 5263 09a1 5F5F7569 		.string	"__uint32_t"
+ 5263 0989 5F5F7569 		.string	"__uint32_t"
  5263      6E743332 
  5263      5F7400
  5264              	.LASF84:
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 100
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 100
 
 
- 5265 09ac 45495245 		.string	"EIRE10"
+ 5265 0994 45495245 		.string	"EIRE10"
  5265      313000
  5266              	.LASF83:
- 5267 09b3 45495245 		.string	"EIRE11"
+ 5267 099b 45495245 		.string	"EIRE11"
  5267      313100
  5268              	.LASF82:
- 5269 09ba 45495245 		.string	"EIRE12"
+ 5269 09a2 45495245 		.string	"EIRE12"
  5269      313200
  5270              	.LASF81:
- 5271 09c1 45495245 		.string	"EIRE13"
+ 5271 09a9 45495245 		.string	"EIRE13"
  5271      313300
  5272              	.LASF80:
- 5273 09c8 45495245 		.string	"EIRE14"
+ 5273 09b0 45495245 		.string	"EIRE14"
  5273      313400
  5274              	.LASF79:
- 5275 09cf 45495245 		.string	"EIRE15"
+ 5275 09b7 45495245 		.string	"EIRE15"
  5275      313500
  5276              	.LASF78:
- 5277 09d6 45495245 		.string	"EIRE16"
+ 5277 09be 45495245 		.string	"EIRE16"
  5277      313600
  5278              	.LASF190:
- 5279 09dd 49464545 		.string	"IFEE0"
+ 5279 09c5 49464545 		.string	"IFEE0"
  5279      3000
  5280              	.LASF189:
- 5281 09e3 49464545 		.string	"IFEE1"
+ 5281 09cb 49464545 		.string	"IFEE1"
  5281      3100
  5282              	.LASF188:
- 5283 09e9 49464545 		.string	"IFEE2"
+ 5283 09d1 49464545 		.string	"IFEE2"
  5283      3200
  5284              	.LASF187:
- 5285 09ef 49464545 		.string	"IFEE3"
+ 5285 09d7 49464545 		.string	"IFEE3"
  5285      3300
  5286              	.LASF186:
- 5287 09f5 49464545 		.string	"IFEE4"
+ 5287 09dd 49464545 		.string	"IFEE4"
  5287      3400
  5288              	.LASF185:
- 5289 09fb 49464545 		.string	"IFEE5"
+ 5289 09e3 49464545 		.string	"IFEE5"
  5289      3500
  5290              	.LASF184:
- 5291 0a01 49464545 		.string	"IFEE6"
+ 5291 09e9 49464545 		.string	"IFEE6"
  5291      3600
  5292              	.LASF183:
- 5293 0a07 49464545 		.string	"IFEE7"
+ 5293 09ef 49464545 		.string	"IFEE7"
  5293      3700
  5294              	.LASF182:
- 5295 0a0d 49464545 		.string	"IFEE8"
+ 5295 09f5 49464545 		.string	"IFEE8"
  5295      3800
  5296              	.LASF181:
- 5297 0a13 49464545 		.string	"IFEE9"
+ 5297 09fb 49464545 		.string	"IFEE9"
  5297      3900
  5298              	.LASF160:
- 5299 0a19 49464545 		.string	"IFEE30"
+ 5299 0a01 49464545 		.string	"IFEE30"
  5299      333000
  5300              	.LASF159:
- 5301 0a20 49464545 		.string	"IFEE31"
+ 5301 0a08 49464545 		.string	"IFEE31"
  5301      333100
  5302              	.LASF96:
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 101
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 101
 
 
- 5303 0a27 44495253 		.string	"DIRS30"
+ 5303 0a0f 44495253 		.string	"DIRS30"
  5303      333000
  5304              	.LASF95:
- 5305 0a2e 44495253 		.string	"DIRS31"
+ 5305 0a16 44495253 		.string	"DIRS31"
  5305      333100
  5306              	.LASF2:
- 5307 0a35 5F5F7569 		.string	"__uint8_t"
+ 5307 0a1d 5F5F7569 		.string	"__uint8_t"
  5307      6E74385F 
  5307      7400
  5308              	.LASF264:
- 5309 0a3f 49464545 		.string	"IFEER0"
+ 5309 0a27 49464545 		.string	"IFEER0"
  5309      523000
  5310              	.LASF284:
- 5311 0a46 696F6D6F 		.string	"iomode_t"
+ 5311 0a2e 696F6D6F 		.string	"iomode_t"
  5311      64655F74 
  5311      00
  5312              	.LASF239:
- 5313 0a4f 50414439 		.string	"PAD90_MUX_SEL"
+ 5313 0a37 50414439 		.string	"PAD90_MUX_SEL"
  5313      305F4D55 
  5313      585F5345 
  5313      4C00
  5314              	.LASF74:
- 5315 0a5d 45495245 		.string	"EIRE20"
+ 5315 0a45 45495245 		.string	"EIRE20"
  5315      323000
  5316              	.LASF73:
- 5317 0a64 45495245 		.string	"EIRE21"
+ 5317 0a4c 45495245 		.string	"EIRE21"
  5317      323100
  5318              	.LASF72:
- 5319 0a6b 45495245 		.string	"EIRE22"
+ 5319 0a53 45495245 		.string	"EIRE22"
  5319      323200
  5320              	.LASF71:
- 5321 0a72 45495245 		.string	"EIRE23"
+ 5321 0a5a 45495245 		.string	"EIRE23"
  5321      323300
  5322              	.LASF70:
- 5323 0a79 45495245 		.string	"EIRE24"
+ 5323 0a61 45495245 		.string	"EIRE24"
  5323      323400
  5324              	.LASF69:
- 5325 0a80 45495245 		.string	"EIRE25"
+ 5325 0a68 45495245 		.string	"EIRE25"
  5325      323500
  5326              	.LASF68:
- 5327 0a87 45495245 		.string	"EIRE26"
+ 5327 0a6f 45495245 		.string	"EIRE26"
  5327      323600
  5328              	.LASF67:
- 5329 0a8e 45495245 		.string	"EIRE27"
+ 5329 0a76 45495245 		.string	"EIRE27"
  5329      323700
  5330              	.LASF66:
- 5331 0a95 45495245 		.string	"EIRE28"
+ 5331 0a7d 45495245 		.string	"EIRE28"
  5331      323800
  5332              	.LASF65:
- 5333 0a9c 45495245 		.string	"EIRE29"
+ 5333 0a84 45495245 		.string	"EIRE29"
  5333      323900
  5334              	.LASF260:
- 5335 0aa3 44495253 		.string	"DIRSR0"
+ 5335 0a8b 44495253 		.string	"DIRSR0"
  5335      523000
  5336              	.LASF6:
- 5337 0aaa 73686F72 		.string	"short unsigned int"
+ 5337 0a92 73686F72 		.string	"short unsigned int"
  5337      7420756E 
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 102
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 102
 
 
  5337      7369676E 
  5337      65642069 
  5337      6E7400
  5338              	.LASF268:
- 5339 0abd 49464D43 		.string	"IFMCR"
+ 5339 0aa5 49464D43 		.string	"IFMCR"
  5339      5200
  5340              	.LASF224:
- 5341 0ac3 49464350 		.string	"IFCP"
+ 5341 0aab 49464350 		.string	"IFCP"
  5341      00
  5342              	.LASF222:
- 5343 0ac8 49464530 		.string	"IFE0"
+ 5343 0ab0 49464530 		.string	"IFE0"
  5343      00
  5344              	.LASF235:
- 5345 0acd 50414432 		.string	"PAD26_OPC_MASK"
+ 5345 0ab5 50414432 		.string	"PAD26_OPC_MASK"
  5345      365F4F50 
  5345      435F4D41 
  5345      534B00
  5346              	.LASF243:
- 5347 0adc 756E7573 		.string	"unused_4"
+ 5347 0ac4 756E7573 		.string	"unused_4"
  5347      65645F34 
  5347      00
  5348              	.LASF22:
- 5349 0ae5 50415254 		.string	"PARTNUM"
+ 5349 0acd 50415254 		.string	"PARTNUM"
  5349      4E554D00 
  5350              	.LASF244:
- 5351 0aed 4F455243 		.string	"OERC"
+ 5351 0ad5 4F455243 		.string	"OERC"
  5351      00
  5352              	.LASF298:
- 5353 0af2 70616C5F 		.string	"pal_init"
+ 5353 0ada 70616C5F 		.string	"pal_init"
  5353      696E6974 
  5353      00
  5354              	.LASF64:
- 5355 0afb 45495245 		.string	"EIRE30"
+ 5355 0ae3 45495245 		.string	"EIRE30"
  5355      333000
  5356              	.LASF63:
- 5357 0b02 45495245 		.string	"EIRE31"
+ 5357 0aea 45495245 		.string	"EIRE31"
  5357      333100
  5358              	.LASF62:
- 5359 0b09 45494630 		.string	"EIF0"
+ 5359 0af1 45494630 		.string	"EIF0"
  5359      00
  5360              	.LASF61:
- 5361 0b0e 45494631 		.string	"EIF1"
+ 5361 0af6 45494631 		.string	"EIF1"
  5361      00
  5362              	.LASF60:
- 5363 0b13 45494632 		.string	"EIF2"
+ 5363 0afb 45494632 		.string	"EIF2"
  5363      00
  5364              	.LASF59:
- 5365 0b18 45494633 		.string	"EIF3"
+ 5365 0b00 45494633 		.string	"EIF3"
  5365      00
  5366              	.LASF58:
- 5367 0b1d 45494634 		.string	"EIF4"
+ 5367 0b05 45494634 		.string	"EIF4"
  5367      00
  5368              	.LASF57:
- 5369 0b22 45494635 		.string	"EIF5"
+ 5369 0b0a 45494635 		.string	"EIF5"
  5369      00
  5370              	.LASF56:
- 5371 0b27 45494636 		.string	"EIF6"
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 103
+ 5371 0b0f 45494636 		.string	"EIF6"
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 103
 
 
  5371      00
  5372              	.LASF55:
- 5373 0b2c 45494637 		.string	"EIF7"
+ 5373 0b14 45494637 		.string	"EIF7"
  5373      00
  5374              	.LASF54:
- 5375 0b31 45494638 		.string	"EIF8"
+ 5375 0b19 45494638 		.string	"EIF8"
  5375      00
  5376              	.LASF53:
- 5377 0b36 45494639 		.string	"EIF9"
+ 5377 0b1e 45494639 		.string	"EIF9"
  5377      00
  5378              	.LASF242:
- 5379 0b3b 50414432 		.string	"PAD25_MUX_SEL"
+ 5379 0b23 50414432 		.string	"PAD25_MUX_SEL"
  5379      355F4D55 
  5379      585F5345 
  5379      4C00
  5380              	.LASF249:
- 5381 0b49 50504449 		.string	"PPDI"
+ 5381 0b31 50504449 		.string	"PPDI"
  5381      00
  5382              	.LASF248:
- 5383 0b4e 5050444F 		.string	"PPDO"
+ 5383 0b36 5050444F 		.string	"PPDO"
  5383      00
  5384              		.ident	"GCC: (GNU) 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         build.sh rev=gd8b6c20 s=F4
-GAS LISTING C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s 			page 104
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s 			page 104
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 pal.c
-C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s:10     .text.pal_init:00000000 pal_init
-C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s:172    .text._pal_readgroup:00000000 _pal_readgroup
-C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s:199    .text._pal_writegroup:00000000 _pal_writegroup
-C:\Users\amsb9\AppData\Local\Temp\cc6vS6Gx.s:224    .text._pal_setgroupmode:00000000 _pal_setgroupmode
+C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s:10     .text.pal_init:00000000 pal_init
+C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s:172    .text._pal_readgroup:00000000 _pal_readgroup
+C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s:199    .text._pal_writegroup:00000000 _pal_writegroup
+C:\Users\amsb9\AppData\Local\Temp\ccp8GOvh.s:224    .text._pal_setgroupmode:00000000 _pal_setgroupmode
 
 UNDEFINED SYMBOLS
 SPCSetPeripheralClockMode
