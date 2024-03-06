@@ -1,0 +1,290 @@
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSuR6av.s 			page 1
+
+
+   1              		.file	"swirq_cfg.c"
+   2              		.section	".text","axv"
+   3              	.Ltext0:
+   4              		.cfi_sections	.debug_frame
+   5              		.section	.text.swirq_init_prio,"axv",@progbits
+   6              		.align 1
+   7              		.p2align 4,,15
+   8              		.globl swirq_init_prio
+   9              		.type	swirq_init_prio, @function
+  10              	swirq_init_prio:
+  11              	.LFB2:
+  12              		.file 1 "./components/spc58ecxx_irq_component_rla/cfg/swirq_cfg.c"
+  13              		.loc 1 54 0
+  14              		.cfi_startproc
+  15              		.loc 1 56 0
+  16 0000 0004     		se_blr
+  17              		.cfi_endproc
+  18              	.LFE2:
+  19              		.size	swirq_init_prio, .-swirq_init_prio
+  20              		.section	".text","axv"
+  21              	.Letext0:
+  22              		.section	.debug_info,"",@progbits
+  23              	.Ldebug_info0:
+  24 0000 00000088 		.4byte	0x88
+  25 0004 0002     		.2byte	0x2
+  26 0006 00000000 		.4byte	.Ldebug_abbrev0
+  27 000a 04       		.byte	0x4
+  28 000b 01       		.uleb128 0x1
+  29 000c 00000000 		.4byte	.LASF10
+  30 0010 01       		.byte	0x1
+  31 0011 00000000 		.4byte	.LASF11
+  32 0015 00000000 		.4byte	.LASF12
+  33 0019 00000000 		.4byte	.Ldebug_ranges0+0
+  34 001d 00000000 		.4byte	0
+  35 0021 00000000 		.4byte	0
+  36 0025 00000000 		.4byte	.Ldebug_line0
+  37 0029 02       		.uleb128 0x2
+  38 002a 01       		.byte	0x1
+  39 002b 06       		.byte	0x6
+  40 002c 00000000 		.4byte	.LASF0
+  41 0030 02       		.uleb128 0x2
+  42 0031 01       		.byte	0x1
+  43 0032 08       		.byte	0x8
+  44 0033 00000000 		.4byte	.LASF1
+  45 0037 02       		.uleb128 0x2
+  46 0038 02       		.byte	0x2
+  47 0039 05       		.byte	0x5
+  48 003a 00000000 		.4byte	.LASF2
+  49 003e 02       		.uleb128 0x2
+  50 003f 02       		.byte	0x2
+  51 0040 07       		.byte	0x7
+  52 0041 00000000 		.4byte	.LASF3
+  53 0045 02       		.uleb128 0x2
+  54 0046 04       		.byte	0x4
+  55 0047 05       		.byte	0x5
+  56 0048 00000000 		.4byte	.LASF4
+  57 004c 02       		.uleb128 0x2
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSuR6av.s 			page 2
+
+
+  58 004d 04       		.byte	0x4
+  59 004e 07       		.byte	0x7
+  60 004f 00000000 		.4byte	.LASF5
+  61 0053 02       		.uleb128 0x2
+  62 0054 08       		.byte	0x8
+  63 0055 05       		.byte	0x5
+  64 0056 00000000 		.4byte	.LASF6
+  65 005a 02       		.uleb128 0x2
+  66 005b 08       		.byte	0x8
+  67 005c 07       		.byte	0x7
+  68 005d 00000000 		.4byte	.LASF7
+  69 0061 03       		.uleb128 0x3
+  70 0062 04       		.byte	0x4
+  71 0063 05       		.byte	0x5
+  72 0064 696E7400 		.string	"int"
+  73 0068 02       		.uleb128 0x2
+  74 0069 04       		.byte	0x4
+  75 006a 07       		.byte	0x7
+  76 006b 00000000 		.4byte	.LASF8
+  77 006f 02       		.uleb128 0x2
+  78 0070 04       		.byte	0x4
+  79 0071 07       		.byte	0x7
+  80 0072 00000000 		.4byte	.LASF9
+  81 0076 04       		.uleb128 0x4
+  82 0077 01       		.byte	0x1
+  83 0078 00000000 		.4byte	.LASF13
+  84 007c 01       		.byte	0x1
+  85 007d 36       		.byte	0x36
+  86 007e 01       		.byte	0x1
+  87 007f 00000000 		.4byte	.LFB2
+  88 0083 00000000 		.4byte	.LFE2
+  89 0087 02       		.byte	0x2
+  90 0088 71       		.byte	0x71
+  91 0089 00       		.sleb128 0
+  92 008a 01       		.byte	0x1
+  93 008b 00       		.byte	0
+  94              		.section	.debug_abbrev,"",@progbits
+  95              	.Ldebug_abbrev0:
+  96 0000 01       		.uleb128 0x1
+  97 0001 11       		.uleb128 0x11
+  98 0002 01       		.byte	0x1
+  99 0003 25       		.uleb128 0x25
+ 100 0004 0E       		.uleb128 0xe
+ 101 0005 13       		.uleb128 0x13
+ 102 0006 0B       		.uleb128 0xb
+ 103 0007 03       		.uleb128 0x3
+ 104 0008 0E       		.uleb128 0xe
+ 105 0009 1B       		.uleb128 0x1b
+ 106 000a 0E       		.uleb128 0xe
+ 107 000b 55       		.uleb128 0x55
+ 108 000c 06       		.uleb128 0x6
+ 109 000d 11       		.uleb128 0x11
+ 110 000e 01       		.uleb128 0x1
+ 111 000f 52       		.uleb128 0x52
+ 112 0010 01       		.uleb128 0x1
+ 113 0011 10       		.uleb128 0x10
+ 114 0012 06       		.uleb128 0x6
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSuR6av.s 			page 3
+
+
+ 115 0013 00       		.byte	0
+ 116 0014 00       		.byte	0
+ 117 0015 02       		.uleb128 0x2
+ 118 0016 24       		.uleb128 0x24
+ 119 0017 00       		.byte	0
+ 120 0018 0B       		.uleb128 0xb
+ 121 0019 0B       		.uleb128 0xb
+ 122 001a 3E       		.uleb128 0x3e
+ 123 001b 0B       		.uleb128 0xb
+ 124 001c 03       		.uleb128 0x3
+ 125 001d 0E       		.uleb128 0xe
+ 126 001e 00       		.byte	0
+ 127 001f 00       		.byte	0
+ 128 0020 03       		.uleb128 0x3
+ 129 0021 24       		.uleb128 0x24
+ 130 0022 00       		.byte	0
+ 131 0023 0B       		.uleb128 0xb
+ 132 0024 0B       		.uleb128 0xb
+ 133 0025 3E       		.uleb128 0x3e
+ 134 0026 0B       		.uleb128 0xb
+ 135 0027 03       		.uleb128 0x3
+ 136 0028 08       		.uleb128 0x8
+ 137 0029 00       		.byte	0
+ 138 002a 00       		.byte	0
+ 139 002b 04       		.uleb128 0x4
+ 140 002c 2E       		.uleb128 0x2e
+ 141 002d 00       		.byte	0
+ 142 002e 3F       		.uleb128 0x3f
+ 143 002f 0C       		.uleb128 0xc
+ 144 0030 03       		.uleb128 0x3
+ 145 0031 0E       		.uleb128 0xe
+ 146 0032 3A       		.uleb128 0x3a
+ 147 0033 0B       		.uleb128 0xb
+ 148 0034 3B       		.uleb128 0x3b
+ 149 0035 0B       		.uleb128 0xb
+ 150 0036 27       		.uleb128 0x27
+ 151 0037 0C       		.uleb128 0xc
+ 152 0038 11       		.uleb128 0x11
+ 153 0039 01       		.uleb128 0x1
+ 154 003a 12       		.uleb128 0x12
+ 155 003b 01       		.uleb128 0x1
+ 156 003c 40       		.uleb128 0x40
+ 157 003d 0A       		.uleb128 0xa
+ 158 003e 9742     		.uleb128 0x2117
+ 159 0040 0C       		.uleb128 0xc
+ 160 0041 00       		.byte	0
+ 161 0042 00       		.byte	0
+ 162 0043 00       		.byte	0
+ 163              		.section	.debug_aranges,"",@progbits
+ 164 0000 0000001C 		.4byte	0x1c
+ 165 0004 0002     		.2byte	0x2
+ 166 0006 00000000 		.4byte	.Ldebug_info0
+ 167 000a 04       		.byte	0x4
+ 168 000b 00       		.byte	0
+ 169 000c 0000     		.2byte	0
+ 170 000e 0000     		.2byte	0
+ 171 0010 00000000 		.4byte	.LFB2
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSuR6av.s 			page 4
+
+
+ 172 0014 00000002 		.4byte	.LFE2-.LFB2
+ 173 0018 00000000 		.4byte	0
+ 174 001c 00000000 		.4byte	0
+ 175              		.section	.debug_ranges,"",@progbits
+ 176              	.Ldebug_ranges0:
+ 177 0000 00000000 		.4byte	.LFB2
+ 178 0004 00000000 		.4byte	.LFE2
+ 179 0008 00000000 		.4byte	0
+ 180 000c 00000000 		.4byte	0
+ 181              		.section	.debug_line,"",@progbits
+ 182              	.Ldebug_line0:
+ 183 0000 00000065 		.section	.debug_str,"MS",@progbits,1
+ 183      00020000 
+ 183      004F0201 
+ 183      FB0E0D00 
+ 183      01010101 
+ 184              	.LASF8:
+ 185 0000 756E7369 		.string	"unsigned int"
+ 185      676E6564 
+ 185      20696E74 
+ 185      00
+ 186              	.LASF5:
+ 187 000d 6C6F6E67 		.string	"long unsigned int"
+ 187      20756E73 
+ 187      69676E65 
+ 187      6420696E 
+ 187      7400
+ 188              	.LASF0:
+ 189 001f 7369676E 		.string	"signed char"
+ 189      65642063 
+ 189      68617200 
+ 190              	.LASF11:
+ 191 002b 2E2F636F 		.string	"./components/spc58ecxx_irq_component_rla/cfg/swirq_cfg.c"
+ 191      6D706F6E 
+ 191      656E7473 
+ 191      2F737063 
+ 191      35386563 
+ 192              	.LASF3:
+ 193 0064 73686F72 		.string	"short unsigned int"
+ 193      7420756E 
+ 193      7369676E 
+ 193      65642069 
+ 193      6E7400
+ 194              	.LASF10:
+ 195 0077 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
+ 195      4320342E 
+ 195      392E3420 
+ 195      32303136 
+ 195      30373236 
+ 196 00b3 75696C64 		.ascii	"uild.sh"
+ 196      2E7368
+ 197 00ba 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
+ 197      3D676438 
+ 197      62366332 
+ 197      3020733D 
+ 197      46343934 
+ 198              	.LASF13:
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSuR6av.s 			page 5
+
+
+ 199 01bb 73776972 		.string	"swirq_init_prio"
+ 199      715F696E 
+ 199      69745F70 
+ 199      72696F00 
+ 200              	.LASF7:
+ 201 01cb 6C6F6E67 		.string	"long long unsigned int"
+ 201      206C6F6E 
+ 201      6720756E 
+ 201      7369676E 
+ 201      65642069 
+ 202              	.LASF1:
+ 203 01e2 756E7369 		.string	"unsigned char"
+ 203      676E6564 
+ 203      20636861 
+ 203      7200
+ 204              	.LASF4:
+ 205 01f0 6C6F6E67 		.string	"long int"
+ 205      20696E74 
+ 205      00
+ 206              	.LASF9:
+ 207 01f9 73697A65 		.string	"sizetype"
+ 207      74797065 
+ 207      00
+ 208              	.LASF2:
+ 209 0202 73686F72 		.string	"short int"
+ 209      7420696E 
+ 209      7400
+ 210              	.LASF12:
+ 211 020c 433A5C53 		.string	"C:\\SPC5Studio-6.0\\workspace\\SPC58ECxx_RLA CAN Test Application for DiscoveryPlus"
+ 211      50433553 
+ 211      74756469 
+ 211      6F2D362E 
+ 211      305C776F 
+ 212              	.LASF6:
+ 213 025d 6C6F6E67 		.string	"long long int"
+ 213      206C6F6E 
+ 213      6720696E 
+ 213      7400
+ 214              		.ident	"GCC: (GNU) 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         build.sh rev=gd8b6c20 s=F4
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccSuR6av.s 			page 6
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 swirq_cfg.c
+C:\Users\amsb9\AppData\Local\Temp\ccSuR6av.s:10     .text.swirq_init_prio:00000000 swirq_init_prio
+
+NO UNDEFINED SYMBOLS
