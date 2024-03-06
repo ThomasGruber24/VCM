@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;SPC58EC_Disp CAN VCS&apos; to &apos;SPC58EC_Disp CAN VCM&apos;" description="Rename resource &apos;SPC58EC_Disp CAN VCS&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/SPC58EC_Disp CAN VCS" name="SPC58EC_Disp CAN VCM" stamp="1709689543126" updateReferences="true"/>&#x0A;<refactoring comment="Delete resource &apos;SPC58EC_Disp CAN VCM&apos;" deleteContents="false" description="Delete resource &apos;SPC58EC_Disp CAN VCM&apos;" element1="/SPC58EC_Disp CAN VCM" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1709689654566"/>
+</session>
