@@ -1,16 +1,16 @@
-19:33:05 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+19:28:34 **** Incremental Build of configuration Default for project SPC58EC_Disp CAN VCM ****
 make -j12 all 
 Compiling main.c
-Linking build/out.elf
-Creating build/out.hex
-Creating build/out.mot
-Creating build/out.bin
-Creating build/out.dmp
+main.c:99:6: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ void sendTestSerialMessage() {
+      ^
+main.c: In function 'sendTestSerialMessage':
+main.c:101:5: error: 'Serial' undeclared (first use in this function)
+     Serial.print("<Test Message,");
+     ^
+main.c:101:5: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
 
-   text	   data	    bss	    dec	    hex	filename
-  32990	    360	   4468	  37818	   93ba	build/out.elf
-
-Done
-
-19:33:07 Build Finished. 0 errors, 0 warnings. (took 2s.111ms)
+19:28:38 Build Failed. 2 errors, 1 warnings. (took 4s.234ms)
 

@@ -1,9 +1,9 @@
-//#include <SoftwareSerial.h>
+// #include <SoftwareSerial.h>
 #include <UTFT.h>
 #include <URTouch.h>
 #include <math.h>
 
-//SoftwareSerial mySerial(10, 11); // RX, TX
+// SoftwareSerial mySerial(10, 11); // RX, TX
 
 UTFT myGLCD(SSD1289, 38, 39, 40, 41);
 URTouch myTouch(6, 5, 4, 3, 2);

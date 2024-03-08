@@ -8,7 +8,7 @@
  automatically.*/
 #include "components.h"
 #include "can_lld_cfg.h"
-//#include <stdint.h>
+#include <stdint.h>
 
 static uint32_t counter;
 
