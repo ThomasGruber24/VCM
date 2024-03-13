@@ -1,0 +1,3969 @@
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 1
+
+
+   1              		.file	"osal.c"
+   2              		.section	".text","axv"
+   3              	.Ltext0:
+   4              		.cfi_sections	.debug_frame
+   5              		.section	.text.osalSysTimeDelayTicks,"axv",@progbits
+   6              		.align 1
+   7              		.p2align 4,,15
+   8              		.type	osalSysTimeDelayTicks, @function
+   9              	osalSysTimeDelayTicks:
+  10              	.LFB12:
+  11              		.file 1 "./components/spc58ecxx_osal_component_rla/lib/src/osal.c"
+  12              		.loc 1 229 0
+  13              		.cfi_startproc
+  14              	.LVL0:
+  15              		.loc 1 233 0
+  16 0000 70C0E000 		e_lis %r6,.LANCHOR0@ha
+  17 0004 50E60000 		e_lwz %r7,.LANCHOR0@l(%r6)
+  18              	.LVL1:
+  19              		.loc 1 234 0
+  20 0008 1CC60000 		e_la %r6,.LANCHOR0@l(%r6)
+  21 000c 0473     		se_add %r3,%r7
+  22              	.LVL2:
+  23              	.L2:
+  24              		.loc 1 234 0 is_stmt 0 discriminator 1
+  25 000e C076     		se_lwz %r7,0(%r6)
+  26 0010 0D37     		se_cmpl %r7,%r3
+  27 0012 7A10FFFC 		e_blt %cr0,.L2
+  28              		.loc 1 237 0 is_stmt 1
+  29 0016 0004     		se_blr
+  30              		.cfi_endproc
+  31              	.LFE12:
+  32              		.size	osalSysTimeDelayTicks, .-osalSysTimeDelayTicks
+  33              		.section	.text.osalSysTimeGetTicks,"axv",@progbits
+  34              		.align 1
+  35              		.p2align 4,,15
+  36              		.type	osalSysTimeGetTicks, @function
+  37              	osalSysTimeGetTicks:
+  38              	.LFB13:
+  39              		.loc 1 246 0
+  40              		.cfi_startproc
+  41              		.loc 1 248 0
+  42 0000 70E0E000 		e_lis %r7,.LANCHOR0@ha
+  43 0004 50670000 		e_lwz %r3,.LANCHOR0@l(%r7)
+  44              		.loc 1 249 0
+  45 0008 0004     		se_blr
+  46              		.cfi_endproc
+  47              	.LFE13:
+  48              		.size	osalSysTimeGetTicks, .-osalSysTimeGetTicks
+  49              		.section	.text.osalIsrEnable,"axv",@progbits
+  50              		.align 1
+  51              		.p2align 4,,15
+  52              		.type	osalIsrEnable, @function
+  53              	osalIsrEnable:
+  54              	.LFB15:
+  55              		.loc 1 276 0
+  56              		.cfi_startproc
+  57              		.loc 1 278 0
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 2
+
+
+  58 0000 70A0E000 		e_lis %r5,.LANCHOR1@ha
+  59              		.loc 1 279 0
+  60 0004 70C0E000 		e_lis %r6,.LANCHOR2@ha
+  61              		.loc 1 278 0
+  62 0008 50E50000 		e_lwz %r7,.LANCHOR1@l(%r5)
+  63              		.loc 1 279 0
+  64 000c 50C60000 		e_lwz %r6,.LANCHOR2@l(%r6)
+  65              		.loc 1 278 0
+  66 0010 18E784FF 		e_addi %r7,%r7,-1
+  67              		.loc 1 279 0
+  68 0014 2A06     		se_cmpi %r6,0
+  69              		.loc 1 278 0
+  70 0016 54E50000 		e_stw %r7,.LANCHOR1@l(%r5)
+  71              		.loc 1 279 0
+  72 001a 7A12000E 		e_beq %cr0,.L6
+  73              		.loc 1 279 0 is_stmt 0 discriminator 1
+  74 001e 2A07     		se_cmpi %r7,0
+  75 0020 7A020008 		e_bne %cr0,.L6
+  76              		.loc 1 280 0 is_stmt 1
+  77              	 # 280 "./components/spc58ecxx_osal_component_rla/lib/src/osal.c" 1
+  78 0024 7C008146 		wrteei  1
+  79              	 # 0 "" 2
+  80              	.L6:
+  81 0028 0004     		se_blr
+  82              		.cfi_endproc
+  83              	.LFE15:
+  84              		.size	osalIsrEnable, .-osalIsrEnable
+  85              		.section	.text.osalIsrDisable,"axv",@progbits
+  86              		.align 1
+  87              		.p2align 4,,15
+  88              		.type	osalIsrDisable, @function
+  89              	osalIsrDisable:
+  90              	.LFB14:
+  91              		.loc 1 260 0
+  92              		.cfi_startproc
+  93              		.loc 1 262 0
+  94 0000 70C0E000 		e_lis %r6,.LANCHOR1@ha
+  95 0004 50E60000 		e_lwz %r7,.LANCHOR1@l(%r6)
+  96 0008 2007     		se_addi %r7,1
+  97 000a 54E60000 		e_stw %r7,.LANCHOR1@l(%r6)
+  98              		.loc 1 263 0
+  99 000e 2207     		se_cmpli %r7,1
+ 100 0010 7A120006 		e_beq %cr0,.L12
+ 101              	.L8:
+ 102 0014 0004     		se_blr
+ 103              	.L12:
+ 104              	.LVL3:
+ 105              	.LBB58:
+ 106              	.LBB59:
+ 107              	.LBB60:
+ 108              	.LBB61:
+ 109              	.LBB62:
+ 110              		.file 2 "./components/spc58ecxx_irq_component_rla/lib/include/irq.h"
+ 111              		.loc 2 87 0
+ 112              	 # 87 "./components/spc58ecxx_irq_component_rla/lib/include/irq.h" 1
+ 113 0016 7CE000A6 		mfmsr %r7
+ 114              	 # 0 "" 2
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 3
+
+
+ 115              	.LVL4:
+ 116              	.LBE62:
+ 117              	.LBE61:
+ 118              	.LBE60:
+ 119              	.LBE59:
+ 120              		.loc 1 264 0
+ 121 001a 70C0E000 		e_lis %r6,.LANCHOR2@ha
+ 122              	.LBB64:
+ 123              	.LBB63:
+ 124              		.loc 2 104 0
+ 125 001e 74E78FFF 		e_rlwinm %r7,%r7,17,31,31
+ 126              	.LVL5:
+ 127              	.LBE63:
+ 128              	.LBE64:
+ 129              		.loc 1 264 0
+ 130 0022 54E60000 		e_stw %r7,.LANCHOR2@l(%r6)
+ 131              		.loc 1 265 0
+ 132 0026 2A07     		se_cmpi %r7,0
+ 133 0028 7A12FFEC 		e_beq %cr0,.L8
+ 134              		.loc 1 266 0
+ 135              	 # 266 "./components/spc58ecxx_osal_component_rla/lib/src/osal.c" 1
+ 136 002c 7C000146 		wrteei  0
+ 137              	 # 0 "" 2
+ 138 0030 0004     		se_blr
+ 139              	.LBE58:
+ 140              		.cfi_endproc
+ 141              	.LFE14:
+ 142              		.size	osalIsrDisable, .-osalIsrDisable
+ 143              		.section	.text.osalSysTimeSetup,"axv",@progbits
+ 144              		.align 1
+ 145              		.p2align 4,,15
+ 146              		.globl osalSysTimeSetup
+ 147              		.type	osalSysTimeSetup, @function
+ 148              	osalSysTimeSetup:
+ 149              	.LFB3:
+ 150              		.loc 1 102 0
+ 151              		.cfi_startproc
+ 152              	.LVL6:
+ 153 0000 182106F8 		e_stwu %r1,-8(%r1)
+ 154              	.LCFI0:
+ 155              		.cfi_def_cfa_offset 8
+ 156 0004 0080     		se_mflr %r0
+ 157              		.loc 1 104 0
+ 158 0006 70E0E000 		e_lis %r7,.LANCHOR3@ha
+ 159              		.loc 1 102 0
+ 160 000a D301     		se_stw %r0,12(%r1)
+ 161              		.cfi_offset 65, 4
+ 162              		.loc 1 104 0
+ 163 000c 54670000 		e_stw %r3,.LANCHOR3@l(%r7)
+ 164              		.loc 1 106 0
+ 165 0010 78000001 		e_bl sysTimeSetup
+ 166              	.LVL7:
+ 167              		.loc 1 109 0
+ 168 0014 C301     		se_lwz %r0,12(%r1)
+ 169 0016 0090     		se_mtlr %r0
+ 170              		.cfi_restore 65
+ 171              		.loc 1 108 0
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 4
+
+
+ 172 0018 7060E000 		e_lis %r3,.LANCHOR0@ha
+ 173              		.loc 1 109 0
+ 174 001c 1C630000 		e_la %r3,.LANCHOR0@l(%r3)
+ 175 0020 2071     		se_addi %r1,8
+ 176              	.LCFI1:
+ 177              		.cfi_def_cfa_offset 0
+ 178 0022 0004     		se_blr
+ 179              		.cfi_endproc
+ 180              	.LFE3:
+ 181              		.size	osalSysTimeSetup, .-osalSysTimeSetup
+ 182              		.section	.text.osalSysTimeReset,"axv",@progbits
+ 183              		.align 1
+ 184              		.p2align 4,,15
+ 185              		.globl osalSysTimeReset
+ 186              		.type	osalSysTimeReset, @function
+ 187              	osalSysTimeReset:
+ 188              	.LFB4:
+ 189              		.loc 1 117 0
+ 190              		.cfi_startproc
+ 191              		.loc 1 120 0
+ 192              		.loc 1 119 0
+ 193 0000 78000000 		e_b sysTimeReset
+ 194              	.LVL8:
+ 195              		.cfi_endproc
+ 196              	.LFE4:
+ 197              		.size	osalSysTimeReset, .-osalSysTimeReset
+ 198              		.section	.text.vector226,"axv",@progbits
+ 199              		.align 1
+ 200              		.p2align 4,,15
+ 201              		.globl vector226
+ 202              		.type	vector226, @function
+ 203              	vector226:
+ 204              	.LFB16:
+ 205              		.loc 1 296 0
+ 206              		.cfi_startproc
+ 207              		.loc 1 302 0
+ 208 0000 70C0E000 		e_lis %r6,.LANCHOR0@ha
+ 209              		.loc 1 309 0
+ 210              		.loc 1 302 0
+ 211 0004 50E60000 		e_lwz %r7,.LANCHOR0@l(%r6)
+ 212 0008 2007     		se_addi %r7,1
+ 213 000a 54E60000 		e_stw %r7,.LANCHOR0@l(%r6)
+ 214              	.LBB65:
+ 215              	.LBB66:
+ 216              		.loc 1 119 0
+ 217 000e 78000000 		e_b sysTimeReset
+ 218              	.LVL9:
+ 219              	.LBE66:
+ 220              	.LBE65:
+ 221              		.cfi_endproc
+ 222              	.LFE16:
+ 223              		.size	vector226, .-vector226
+ 224              		.section	.text.osalThreadDelaySeconds,"axv",@progbits
+ 225              		.align 1
+ 226              		.p2align 4,,15
+ 227              		.globl osalThreadDelaySeconds
+ 228              		.type	osalThreadDelaySeconds, @function
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 5
+
+
+ 229              	osalThreadDelaySeconds:
+ 230              	.LFB17:
+ 231              		.loc 1 328 0
+ 232              		.cfi_startproc
+ 233              	.LVL10:
+ 234 0000 182106E8 		e_stwu %r1,-24(%r1)
+ 235              	.LCFI2:
+ 236              		.cfi_def_cfa_offset 24
+ 237 0004 0080     		se_mflr %r0
+ 238              	.LBB67:
+ 239              	.LBB68:
+ 240              		.file 3 "./components/spc58ecxx_osal_component_rla/cfg/osal_cfg.h"
+ 241              		.loc 3 100 0
+ 242 0006 2C07     		se_bmaski %r7,0
+ 243              	.LBE68:
+ 244              	.LBE67:
+ 245              		.loc 1 328 0
+ 246 0008 D701     		se_stw %r0,28(%r1)
+ 247              		.cfi_offset 65, 4
+ 248              	.LBB70:
+ 249              	.LBB69:
+ 250              		.loc 3 100 0
+ 251 000a 9871     		se_stb %r7,8(%r1)
+ 252              		.loc 3 101 0
+ 253              	 # 101 "./components/spc58ecxx_osal_component_rla/cfg/osal_cfg.h" 1
+ 254 000c 7CDE42A6 		mfspr %r6, 286
+ 255              	 # 0 "" 2
+ 256              		.loc 3 102 0
+ 257 0010 4827     		se_li %r7,2
+ 258              		.loc 3 101 0
+ 259 0012 9861     		se_stb %r6,8(%r1)
+ 260              		.loc 3 102 0
+ 261 0014 8861     		se_lbz %r6,8(%r1)
+ 262 0016 2216     		se_cmpli %r6,2
+ 263 0018 7A110006 		e_bgt %cr0,.L17
+ 264 001c 8871     		se_lbz %r7,8(%r1)
+ 265              	.L17:
+ 266              	.LVL11:
+ 267              	.LBE69:
+ 268              	.LBE70:
+ 269              	.LBB71:
+ 270              	.LBB72:
+ 271              		.loc 1 133 0
+ 272 001e 70C0E000 		e_lis %r6,.LANCHOR3@ha
+ 273              	.LBE72:
+ 274              	.LBE71:
+ 275              		.loc 1 329 0
+ 276 0022 6C47     		se_slwi %r7, 4
+ 277              	.LBB74:
+ 278              	.LBB73:
+ 279              		.loc 1 133 0
+ 280 0024 50C60000 		e_lwz %r6,.LANCHOR3@l(%r6)
+ 281              	.LBE73:
+ 282              	.LBE74:
+ 283              		.loc 1 329 0
+ 284 0028 0563     		se_mullw %r3,%r6
+ 285              	.LVL12:
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 6
+
+
+ 286 002a 70C0E000 		e_lis %r6,.LANCHOR4@ha
+ 287 002e 1CC60000 		e_la %r6,.LANCHOR4@l(%r6)
+ 288 0032 7CE6382E 		lwzx %r7,%r6,%r7
+ 289 0036 00B7     		se_mtctr %r7
+ 290 0038 0007     		se_bctrl
+ 291              	.LVL13:
+ 292              		.loc 1 330 0
+ 293 003a C701     		se_lwz %r0,28(%r1)
+ 294 003c 0090     		se_mtlr %r0
+ 295              		.cfi_restore 65
+ 296 003e 2171     		se_addi %r1,24
+ 297              	.LCFI3:
+ 298              		.cfi_def_cfa_offset 0
+ 299 0040 0004     		se_blr
+ 300              		.cfi_endproc
+ 301              	.LFE17:
+ 302              		.size	osalThreadDelaySeconds, .-osalThreadDelaySeconds
+ 303              		.section	.text.osalThreadDelayMilliseconds,"axv",@progbits
+ 304              		.align 1
+ 305              		.p2align 4,,15
+ 306              		.globl osalThreadDelayMilliseconds
+ 307              		.type	osalThreadDelayMilliseconds, @function
+ 308              	osalThreadDelayMilliseconds:
+ 309              	.LFB18:
+ 310              		.loc 1 342 0
+ 311              		.cfi_startproc
+ 312              	.LVL14:
+ 313 0000 182106E8 		e_stwu %r1,-24(%r1)
+ 314              	.LCFI4:
+ 315              		.cfi_def_cfa_offset 24
+ 316 0004 0080     		se_mflr %r0
+ 317              	.LBB75:
+ 318              	.LBB76:
+ 319              		.loc 3 100 0
+ 320 0006 2C07     		se_bmaski %r7,0
+ 321              	.LBE76:
+ 322              	.LBE75:
+ 323              		.loc 1 342 0
+ 324 0008 D701     		se_stw %r0,28(%r1)
+ 325              		.cfi_offset 65, 4
+ 326              	.LBB78:
+ 327              	.LBB77:
+ 328              		.loc 3 100 0
+ 329 000a 9871     		se_stb %r7,8(%r1)
+ 330              		.loc 3 101 0
+ 331              	 # 101 "./components/spc58ecxx_osal_component_rla/cfg/osal_cfg.h" 1
+ 332 000c 7CBE42A6 		mfspr %r5, 286
+ 333              	 # 0 "" 2
+ 334              		.loc 3 102 0
+ 335 0010 4826     		se_li %r6,2
+ 336              		.loc 3 101 0
+ 337 0012 9851     		se_stb %r5,8(%r1)
+ 338              		.loc 3 102 0
+ 339 0014 8851     		se_lbz %r5,8(%r1)
+ 340 0016 2215     		se_cmpli %r5,2
+ 341 0018 7A110006 		e_bgt %cr0,.L20
+ 342 001c 8861     		se_lbz %r6,8(%r1)
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 7
+
+
+ 343              	.L20:
+ 344              	.LBE77:
+ 345              	.LBE78:
+ 346              		.loc 1 343 0
+ 347 001e 6C46     		se_slwi %r6, 4
+ 348 0020 70A0E000 		e_lis %r5,.LANCHOR4@ha
+ 349              	.LBB79:
+ 350              	.LBB80:
+ 351              		.loc 1 147 0
+ 352 0024 4807     		se_li %r7,0
+ 353              	.LBE80:
+ 354              	.LBE79:
+ 355              		.loc 1 343 0
+ 356 0026 1CA50000 		e_la %r5,.LANCHOR4@l(%r5)
+ 357              	.LBB83:
+ 358              	.LBB81:
+ 359              		.loc 1 147 0
+ 360 002a 2A03     		se_cmpi %r3,0
+ 361              	.LBE81:
+ 362              	.LBE83:
+ 363              		.loc 1 343 0
+ 364 002c 7CA5302E 		lwzx %r5,%r5,%r6
+ 365              	.LVL15:
+ 366              	.LBB84:
+ 367              	.LBB82:
+ 368              		.loc 1 147 0
+ 369 0030 7A120022 		e_beq %cr0,.L21
+ 370              		.loc 1 148 0
+ 371 0034 70E0E000 		e_lis %r7,.LANCHOR3@ha
+ 372 0038 70C2E062 		e_lis %r6,0x1062
+ 373 003c 50E70000 		e_lwz %r7,.LANCHOR3@l(%r7)
+ 374 0040 70C9C5D3 		e_or2i %r6,19923
+ 375 0044 0537     		se_mullw %r7,%r3
+ 376 0046 18E784FF 		e_addi %r7,%r7,-1
+ 377 004a 7CE73016 		mulhwu %r7,%r7,%r6
+ 378 004e 6867     		se_srwi %r7,6
+ 379              		.loc 1 147 0
+ 380 0050 2007     		se_addi %r7,1
+ 381              	.L21:
+ 382              	.LBE82:
+ 383              	.LBE84:
+ 384              		.loc 1 343 0
+ 385 0052 0173     		se_mr %r3,%r7
+ 386              	.LVL16:
+ 387 0054 00B5     		se_mtctr %r5
+ 388 0056 0007     		se_bctrl
+ 389              	.LVL17:
+ 390              		.loc 1 344 0
+ 391 0058 C701     		se_lwz %r0,28(%r1)
+ 392 005a 0090     		se_mtlr %r0
+ 393              		.cfi_restore 65
+ 394 005c 2171     		se_addi %r1,24
+ 395              	.LCFI5:
+ 396              		.cfi_def_cfa_offset 0
+ 397 005e 0004     		se_blr
+ 398              		.cfi_endproc
+ 399              	.LFE18:
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 8
+
+
+ 400              		.size	osalThreadDelayMilliseconds, .-osalThreadDelayMilliseconds
+ 401              		.section	.text.osalThreadDelayMicroseconds,"axv",@progbits
+ 402              		.align 1
+ 403              		.p2align 4,,15
+ 404              		.globl osalThreadDelayMicroseconds
+ 405              		.type	osalThreadDelayMicroseconds, @function
+ 406              	osalThreadDelayMicroseconds:
+ 407              	.LFB19:
+ 408              		.loc 1 356 0
+ 409              		.cfi_startproc
+ 410              	.LVL18:
+ 411 0000 182106E8 		e_stwu %r1,-24(%r1)
+ 412              	.LCFI6:
+ 413              		.cfi_def_cfa_offset 24
+ 414 0004 0080     		se_mflr %r0
+ 415              	.LBB85:
+ 416              	.LBB86:
+ 417              		.loc 3 100 0
+ 418 0006 2C07     		se_bmaski %r7,0
+ 419              	.LBE86:
+ 420              	.LBE85:
+ 421              		.loc 1 356 0
+ 422 0008 D701     		se_stw %r0,28(%r1)
+ 423              		.cfi_offset 65, 4
+ 424              	.LBB88:
+ 425              	.LBB87:
+ 426              		.loc 3 100 0
+ 427 000a 9871     		se_stb %r7,8(%r1)
+ 428              		.loc 3 101 0
+ 429              	 # 101 "./components/spc58ecxx_osal_component_rla/cfg/osal_cfg.h" 1
+ 430 000c 7CBE42A6 		mfspr %r5, 286
+ 431              	 # 0 "" 2
+ 432              		.loc 3 102 0
+ 433 0010 4826     		se_li %r6,2
+ 434              		.loc 3 101 0
+ 435 0012 9851     		se_stb %r5,8(%r1)
+ 436              		.loc 3 102 0
+ 437 0014 8851     		se_lbz %r5,8(%r1)
+ 438 0016 2215     		se_cmpli %r5,2
+ 439 0018 7A110006 		e_bgt %cr0,.L25
+ 440 001c 8861     		se_lbz %r6,8(%r1)
+ 441              	.L25:
+ 442              	.LBE87:
+ 443              	.LBE88:
+ 444              		.loc 1 357 0
+ 445 001e 6C46     		se_slwi %r6, 4
+ 446 0020 70A0E000 		e_lis %r5,.LANCHOR4@ha
+ 447              	.LBB89:
+ 448              	.LBB90:
+ 449              		.loc 1 162 0
+ 450 0024 4807     		se_li %r7,0
+ 451              	.LBE90:
+ 452              	.LBE89:
+ 453              		.loc 1 357 0
+ 454 0026 1CA50000 		e_la %r5,.LANCHOR4@l(%r5)
+ 455              	.LBB93:
+ 456              	.LBB91:
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 9
+
+
+ 457              		.loc 1 162 0
+ 458 002a 2A03     		se_cmpi %r3,0
+ 459              	.LBE91:
+ 460              	.LBE93:
+ 461              		.loc 1 357 0
+ 462 002c 7CA5302E 		lwzx %r5,%r5,%r6
+ 463              	.LVL19:
+ 464              	.LBB94:
+ 465              	.LBB92:
+ 466              		.loc 1 162 0
+ 467 0030 7A120022 		e_beq %cr0,.L26
+ 468              		.loc 1 163 0
+ 469 0034 70E0E000 		e_lis %r7,.LANCHOR3@ha
+ 470 0038 70C8E31B 		e_lis %r6,0x431b
+ 471 003c 50E70000 		e_lwz %r7,.LANCHOR3@l(%r7)
+ 472 0040 70DBC683 		e_or2i %r6,56963
+ 473 0044 0537     		se_mullw %r7,%r3
+ 474 0046 18E784FF 		e_addi %r7,%r7,-1
+ 475 004a 7CE73016 		mulhwu %r7,%r7,%r6
+ 476 004e 6927     		se_srwi %r7,18
+ 477              		.loc 1 162 0
+ 478 0050 2007     		se_addi %r7,1
+ 479              	.L26:
+ 480              	.LBE92:
+ 481              	.LBE94:
+ 482              		.loc 1 357 0
+ 483 0052 0173     		se_mr %r3,%r7
+ 484              	.LVL20:
+ 485 0054 00B5     		se_mtctr %r5
+ 486 0056 0007     		se_bctrl
+ 487              	.LVL21:
+ 488              		.loc 1 358 0
+ 489 0058 C701     		se_lwz %r0,28(%r1)
+ 490 005a 0090     		se_mtlr %r0
+ 491              		.cfi_restore 65
+ 492 005c 2171     		se_addi %r1,24
+ 493              	.LCFI7:
+ 494              		.cfi_def_cfa_offset 0
+ 495 005e 0004     		se_blr
+ 496              		.cfi_endproc
+ 497              	.LFE19:
+ 498              		.size	osalThreadDelayMicroseconds, .-osalThreadDelayMicroseconds
+ 499              		.section	.text.osalThreadGetSeconds,"axv",@progbits
+ 500              		.align 1
+ 501              		.p2align 4,,15
+ 502              		.globl osalThreadGetSeconds
+ 503              		.type	osalThreadGetSeconds, @function
+ 504              	osalThreadGetSeconds:
+ 505              	.LFB20:
+ 506              		.loc 1 367 0
+ 507              		.cfi_startproc
+ 508 0000 182106E8 		e_stwu %r1,-24(%r1)
+ 509              	.LCFI8:
+ 510              		.cfi_def_cfa_offset 24
+ 511 0004 0080     		se_mflr %r0
+ 512              	.LBB95:
+ 513              	.LBB96:
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 10
+
+
+ 514              		.loc 3 100 0
+ 515 0006 2C07     		se_bmaski %r7,0
+ 516              	.LBE96:
+ 517              	.LBE95:
+ 518              		.loc 1 367 0
+ 519 0008 D701     		se_stw %r0,28(%r1)
+ 520              		.cfi_offset 65, 4
+ 521              	.LBB98:
+ 522              	.LBB97:
+ 523              		.loc 3 100 0
+ 524 000a 9871     		se_stb %r7,8(%r1)
+ 525              		.loc 3 101 0
+ 526              	 # 101 "./components/spc58ecxx_osal_component_rla/cfg/osal_cfg.h" 1
+ 527 000c 7CDE42A6 		mfspr %r6, 286
+ 528              	 # 0 "" 2
+ 529              		.loc 3 102 0
+ 530 0010 4827     		se_li %r7,2
+ 531              		.loc 3 101 0
+ 532 0012 9861     		se_stb %r6,8(%r1)
+ 533              		.loc 3 102 0
+ 534 0014 8861     		se_lbz %r6,8(%r1)
+ 535 0016 2216     		se_cmpli %r6,2
+ 536 0018 7A110006 		e_bgt %cr0,.L30
+ 537 001c 8871     		se_lbz %r7,8(%r1)
+ 538              	.L30:
+ 539              	.LBE97:
+ 540              	.LBE98:
+ 541              		.loc 1 368 0
+ 542 001e 6C47     		se_slwi %r7, 4
+ 543 0020 70C0E000 		e_lis %r6,.LANCHOR4@ha
+ 544 0024 1CC60000 		e_la %r6,.LANCHOR4@l(%r6)
+ 545 0028 7CE63A14 		add %r7,%r6,%r7
+ 546 002c C177     		se_lwz %r7,4(%r7)
+ 547 002e 00B7     		se_mtctr %r7
+ 548 0030 0007     		se_bctrl
+ 549              	.LVL22:
+ 550              		.loc 1 369 0
+ 551 0032 C701     		se_lwz %r0,28(%r1)
+ 552 0034 0090     		se_mtlr %r0
+ 553              		.cfi_restore 65
+ 554              	.LBB99:
+ 555              	.LBB100:
+ 556              		.loc 1 177 0
+ 557 0036 70E0E000 		e_lis %r7,.LANCHOR3@ha
+ 558              	.LBE100:
+ 559              	.LBE99:
+ 560              		.loc 1 369 0
+ 561              	.LBB102:
+ 562              	.LBB101:
+ 563              		.loc 1 177 0
+ 564 003a 50E70000 		e_lwz %r7,.LANCHOR3@l(%r7)
+ 565              	.LBE101:
+ 566              	.LBE102:
+ 567              		.loc 1 369 0
+ 568 003e 2171     		se_addi %r1,24
+ 569              	.LCFI9:
+ 570              		.cfi_def_cfa_offset 0
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 11
+
+
+ 571 0040 7C633B96 		divwu %r3,%r3,%r7
+ 572              	.LVL23:
+ 573 0044 0004     		se_blr
+ 574              		.cfi_endproc
+ 575              	.LFE20:
+ 576              		.size	osalThreadGetSeconds, .-osalThreadGetSeconds
+ 577              		.section	.text.osalThreadGetMilliseconds,"axv",@progbits
+ 578              		.align 1
+ 579              		.p2align 4,,15
+ 580              		.globl osalThreadGetMilliseconds
+ 581              		.type	osalThreadGetMilliseconds, @function
+ 582              	osalThreadGetMilliseconds:
+ 583              	.LFB21:
+ 584              		.loc 1 378 0
+ 585              		.cfi_startproc
+ 586 0000 182106E8 		e_stwu %r1,-24(%r1)
+ 587              	.LCFI10:
+ 588              		.cfi_def_cfa_offset 24
+ 589 0004 0080     		se_mflr %r0
+ 590              	.LBB103:
+ 591              	.LBB104:
+ 592              		.loc 3 100 0
+ 593 0006 2C07     		se_bmaski %r7,0
+ 594              	.LBE104:
+ 595              	.LBE103:
+ 596              		.loc 1 378 0
+ 597 0008 D701     		se_stw %r0,28(%r1)
+ 598              		.cfi_offset 65, 4
+ 599              	.LBB106:
+ 600              	.LBB105:
+ 601              		.loc 3 100 0
+ 602 000a 9871     		se_stb %r7,8(%r1)
+ 603              		.loc 3 101 0
+ 604              	 # 101 "./components/spc58ecxx_osal_component_rla/cfg/osal_cfg.h" 1
+ 605 000c 7CDE42A6 		mfspr %r6, 286
+ 606              	 # 0 "" 2
+ 607              		.loc 3 102 0
+ 608 0010 4827     		se_li %r7,2
+ 609              		.loc 3 101 0
+ 610 0012 9861     		se_stb %r6,8(%r1)
+ 611              		.loc 3 102 0
+ 612 0014 8861     		se_lbz %r6,8(%r1)
+ 613 0016 2216     		se_cmpli %r6,2
+ 614 0018 7A110006 		e_bgt %cr0,.L33
+ 615 001c 8871     		se_lbz %r7,8(%r1)
+ 616              	.L33:
+ 617              	.LBE105:
+ 618              	.LBE106:
+ 619              		.loc 1 379 0
+ 620 001e 6C47     		se_slwi %r7, 4
+ 621 0020 70C0E000 		e_lis %r6,.LANCHOR4@ha
+ 622 0024 1CC60000 		e_la %r6,.LANCHOR4@l(%r6)
+ 623 0028 7CE63A14 		add %r7,%r6,%r7
+ 624 002c C177     		se_lwz %r7,4(%r7)
+ 625 002e 00B7     		se_mtctr %r7
+ 626 0030 0007     		se_bctrl
+ 627              	.LVL24:
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 12
+
+
+ 628              		.loc 1 380 0
+ 629 0032 C701     		se_lwz %r0,28(%r1)
+ 630 0034 0090     		se_mtlr %r0
+ 631              		.cfi_restore 65
+ 632              	.LBB107:
+ 633              	.LBB108:
+ 634              		.loc 1 191 0
+ 635 0036 7003A3E8 		e_mull2i %r3,1000
+ 636              	.LVL25:
+ 637 003a 70E0E000 		e_lis %r7,.LANCHOR3@ha
+ 638              	.LBE108:
+ 639              	.LBE107:
+ 640              		.loc 1 380 0
+ 641              	.LBB110:
+ 642              	.LBB109:
+ 643              		.loc 1 191 0
+ 644 003e 50E70000 		e_lwz %r7,.LANCHOR3@l(%r7)
+ 645              	.LBE109:
+ 646              	.LBE110:
+ 647              		.loc 1 380 0
+ 648 0042 2171     		se_addi %r1,24
+ 649              	.LCFI11:
+ 650              		.cfi_def_cfa_offset 0
+ 651 0044 7C633B96 		divwu %r3,%r3,%r7
+ 652 0048 0004     		se_blr
+ 653              		.cfi_endproc
+ 654              	.LFE21:
+ 655              		.size	osalThreadGetMilliseconds, .-osalThreadGetMilliseconds
+ 656              		.section	.text.osalThreadGetMicroseconds,"axv",@progbits
+ 657              		.align 1
+ 658              		.p2align 4,,15
+ 659              		.globl osalThreadGetMicroseconds
+ 660              		.type	osalThreadGetMicroseconds, @function
+ 661              	osalThreadGetMicroseconds:
+ 662              	.LFB22:
+ 663              		.loc 1 389 0
+ 664              		.cfi_startproc
+ 665 0000 182106E8 		e_stwu %r1,-24(%r1)
+ 666              	.LCFI12:
+ 667              		.cfi_def_cfa_offset 24
+ 668 0004 0080     		se_mflr %r0
+ 669              	.LBB111:
+ 670              	.LBB112:
+ 671              		.loc 3 100 0
+ 672 0006 2C07     		se_bmaski %r7,0
+ 673              	.LBE112:
+ 674              	.LBE111:
+ 675              		.loc 1 389 0
+ 676 0008 D701     		se_stw %r0,28(%r1)
+ 677              		.cfi_offset 65, 4
+ 678              	.LBB114:
+ 679              	.LBB113:
+ 680              		.loc 3 100 0
+ 681 000a 9871     		se_stb %r7,8(%r1)
+ 682              		.loc 3 101 0
+ 683              	 # 101 "./components/spc58ecxx_osal_component_rla/cfg/osal_cfg.h" 1
+ 684 000c 7CDE42A6 		mfspr %r6, 286
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 13
+
+
+ 685              	 # 0 "" 2
+ 686              		.loc 3 102 0
+ 687 0010 4827     		se_li %r7,2
+ 688              		.loc 3 101 0
+ 689 0012 9861     		se_stb %r6,8(%r1)
+ 690              		.loc 3 102 0
+ 691 0014 8861     		se_lbz %r6,8(%r1)
+ 692 0016 2216     		se_cmpli %r6,2
+ 693 0018 7A110006 		e_bgt %cr0,.L36
+ 694 001c 8871     		se_lbz %r7,8(%r1)
+ 695              	.L36:
+ 696              	.LBE113:
+ 697              	.LBE114:
+ 698              		.loc 1 390 0
+ 699 001e 6C47     		se_slwi %r7, 4
+ 700 0020 70C0E000 		e_lis %r6,.LANCHOR4@ha
+ 701 0024 1CC60000 		e_la %r6,.LANCHOR4@l(%r6)
+ 702 0028 7CE63A14 		add %r7,%r6,%r7
+ 703 002c C177     		se_lwz %r7,4(%r7)
+ 704 002e 00B7     		se_mtctr %r7
+ 705 0030 0007     		se_bctrl
+ 706              	.LVL26:
+ 707              		.loc 1 391 0
+ 708 0032 C701     		se_lwz %r0,28(%r1)
+ 709 0034 0090     		se_mtlr %r0
+ 710              		.cfi_restore 65
+ 711              	.LBB115:
+ 712              	.LBB116:
+ 713              		.loc 1 205 0
+ 714 0036 70E0E000 		e_lis %r7,.LANCHOR3@ha
+ 715              	.LBE116:
+ 716              	.LBE115:
+ 717              		.loc 1 391 0
+ 718              	.LBB119:
+ 719              	.LBB117:
+ 720              		.loc 1 205 0
+ 721 003a 50C70000 		e_lwz %r6,.LANCHOR3@l(%r7)
+ 722              	.LBE117:
+ 723              	.LBE119:
+ 724              		.loc 1 391 0
+ 725 003e 2171     		se_addi %r1,24
+ 726              	.LCFI13:
+ 727              		.cfi_def_cfa_offset 0
+ 728              	.LBB120:
+ 729              	.LBB118:
+ 730              		.loc 1 205 0
+ 731 0040 70E0E00F 		e_lis %r7,0xf
+ 732 0044 70E8C240 		e_or2i %r7,16960
+ 733 0048 0573     		se_mullw %r3,%r7
+ 734              	.LVL27:
+ 735              	.LBE118:
+ 736              	.LBE120:
+ 737              		.loc 1 391 0
+ 738 004a 7C633396 		divwu %r3,%r3,%r6
+ 739 004e 0004     		se_blr
+ 740              		.cfi_endproc
+ 741              	.LFE22:
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 14
+
+
+ 742              		.size	osalThreadGetMicroseconds, .-osalThreadGetMicroseconds
+ 743              		.section	.text.osalEnterCritical,"axv",@progbits
+ 744              		.align 1
+ 745              		.p2align 4,,15
+ 746              		.globl osalEnterCritical
+ 747              		.type	osalEnterCritical, @function
+ 748              	osalEnterCritical:
+ 749              	.LFB23:
+ 750              		.loc 1 399 0
+ 751              		.cfi_startproc
+ 752 0000 182106E8 		e_stwu %r1,-24(%r1)
+ 753              	.LCFI14:
+ 754              		.cfi_def_cfa_offset 24
+ 755 0004 0080     		se_mflr %r0
+ 756              	.LBB121:
+ 757              	.LBB122:
+ 758              		.loc 3 100 0
+ 759 0006 2C07     		se_bmaski %r7,0
+ 760              	.LBE122:
+ 761              	.LBE121:
+ 762              		.loc 1 399 0
+ 763 0008 D701     		se_stw %r0,28(%r1)
+ 764              		.cfi_offset 65, 4
+ 765              	.LBB124:
+ 766              	.LBB123:
+ 767              		.loc 3 100 0
+ 768 000a 9871     		se_stb %r7,8(%r1)
+ 769              		.loc 3 101 0
+ 770              	 # 101 "./components/spc58ecxx_osal_component_rla/cfg/osal_cfg.h" 1
+ 771 000c 7CDE42A6 		mfspr %r6, 286
+ 772              	 # 0 "" 2
+ 773              		.loc 3 102 0
+ 774 0010 4827     		se_li %r7,2
+ 775              		.loc 3 101 0
+ 776 0012 9861     		se_stb %r6,8(%r1)
+ 777              		.loc 3 102 0
+ 778 0014 8861     		se_lbz %r6,8(%r1)
+ 779 0016 2216     		se_cmpli %r6,2
+ 780 0018 7A110006 		e_bgt %cr0,.L39
+ 781 001c 8871     		se_lbz %r7,8(%r1)
+ 782              	.L39:
+ 783              	.LBE123:
+ 784              	.LBE124:
+ 785              		.loc 1 400 0
+ 786 001e 6C47     		se_slwi %r7, 4
+ 787 0020 70C0E000 		e_lis %r6,.LANCHOR4@ha
+ 788 0024 1CC60000 		e_la %r6,.LANCHOR4@l(%r6)
+ 789 0028 7CE63A14 		add %r7,%r6,%r7
+ 790 002c C277     		se_lwz %r7,8(%r7)
+ 791 002e 00B7     		se_mtctr %r7
+ 792 0030 0007     		se_bctrl
+ 793              	.LVL28:
+ 794              		.loc 1 401 0
+ 795 0032 C701     		se_lwz %r0,28(%r1)
+ 796 0034 0090     		se_mtlr %r0
+ 797              		.cfi_restore 65
+ 798 0036 2171     		se_addi %r1,24
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 15
+
+
+ 799              	.LCFI15:
+ 800              		.cfi_def_cfa_offset 0
+ 801 0038 0004     		se_blr
+ 802              		.cfi_endproc
+ 803              	.LFE23:
+ 804              		.size	osalEnterCritical, .-osalEnterCritical
+ 805              		.section	.text.osalExitCritical,"axv",@progbits
+ 806              		.align 1
+ 807              		.p2align 4,,15
+ 808              		.globl osalExitCritical
+ 809              		.type	osalExitCritical, @function
+ 810              	osalExitCritical:
+ 811              	.LFB24:
+ 812              		.loc 1 408 0
+ 813              		.cfi_startproc
+ 814 0000 182106E8 		e_stwu %r1,-24(%r1)
+ 815              	.LCFI16:
+ 816              		.cfi_def_cfa_offset 24
+ 817 0004 0080     		se_mflr %r0
+ 818              	.LBB125:
+ 819              	.LBB126:
+ 820              		.loc 3 100 0
+ 821 0006 2C07     		se_bmaski %r7,0
+ 822              	.LBE126:
+ 823              	.LBE125:
+ 824              		.loc 1 408 0
+ 825 0008 D701     		se_stw %r0,28(%r1)
+ 826              		.cfi_offset 65, 4
+ 827              	.LBB128:
+ 828              	.LBB127:
+ 829              		.loc 3 100 0
+ 830 000a 9871     		se_stb %r7,8(%r1)
+ 831              		.loc 3 101 0
+ 832              	 # 101 "./components/spc58ecxx_osal_component_rla/cfg/osal_cfg.h" 1
+ 833 000c 7CDE42A6 		mfspr %r6, 286
+ 834              	 # 0 "" 2
+ 835              		.loc 3 102 0
+ 836 0010 4827     		se_li %r7,2
+ 837              		.loc 3 101 0
+ 838 0012 9861     		se_stb %r6,8(%r1)
+ 839              		.loc 3 102 0
+ 840 0014 8861     		se_lbz %r6,8(%r1)
+ 841 0016 2216     		se_cmpli %r6,2
+ 842 0018 7A110006 		e_bgt %cr0,.L42
+ 843 001c 8871     		se_lbz %r7,8(%r1)
+ 844              	.L42:
+ 845              	.LBE127:
+ 846              	.LBE128:
+ 847              		.loc 1 409 0
+ 848 001e 6C47     		se_slwi %r7, 4
+ 849 0020 70C0E000 		e_lis %r6,.LANCHOR4@ha
+ 850 0024 1CC60000 		e_la %r6,.LANCHOR4@l(%r6)
+ 851 0028 7CE63A14 		add %r7,%r6,%r7
+ 852 002c C377     		se_lwz %r7,12(%r7)
+ 853 002e 00B7     		se_mtctr %r7
+ 854 0030 0007     		se_bctrl
+ 855              	.LVL29:
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 16
+
+
+ 856              		.loc 1 410 0
+ 857 0032 C701     		se_lwz %r0,28(%r1)
+ 858 0034 0090     		se_mtlr %r0
+ 859              		.cfi_restore 65
+ 860 0036 2171     		se_addi %r1,24
+ 861              	.LCFI17:
+ 862              		.cfi_def_cfa_offset 0
+ 863 0038 0004     		se_blr
+ 864              		.cfi_endproc
+ 865              	.LFE24:
+ 866              		.size	osalExitCritical, .-osalExitCritical
+ 867              		.section	.text.osalEnterCriticalFromISR,"axv",@progbits
+ 868              		.align 1
+ 869              		.p2align 4,,15
+ 870              		.globl osalEnterCriticalFromISR
+ 871              		.type	osalEnterCriticalFromISR, @function
+ 872              	osalEnterCriticalFromISR:
+ 873              	.LFB25:
+ 874              		.loc 1 417 0
+ 875              		.cfi_startproc
+ 876 0000 0004     		se_blr
+ 877              		.cfi_endproc
+ 878              	.LFE25:
+ 879              		.size	osalEnterCriticalFromISR, .-osalEnterCriticalFromISR
+ 880              		.section	.text.osalExitCriticalFromISR,"axv",@progbits
+ 881              		.align 1
+ 882              		.p2align 4,,15
+ 883              		.globl osalExitCriticalFromISR
+ 884              		.type	osalExitCriticalFromISR, @function
+ 885              	osalExitCriticalFromISR:
+ 886              	.LFB26:
+ 887              		.loc 1 429 0
+ 888              		.cfi_startproc
+ 889 0000 0004     		se_blr
+ 890              		.cfi_endproc
+ 891              	.LFE26:
+ 892              		.size	osalExitCriticalFromISR, .-osalExitCriticalFromISR
+ 893              		.section	.text.osalInit,"axv",@progbits
+ 894              		.align 1
+ 895              		.p2align 4,,15
+ 896              		.globl osalInit
+ 897              		.type	osalInit, @function
+ 898              	osalInit:
+ 899              	.LFB27:
+ 900              		.loc 1 442 0
+ 901              		.cfi_startproc
+ 902              		.loc 1 442 0
+ 903 0000 182106F0 		e_stwu %r1,-16(%r1)
+ 904              	.LCFI18:
+ 905              		.cfi_def_cfa_offset 16
+ 906 0004 0080     		se_mflr %r0
+ 907 0006 D3F1     		se_stw %r31,12(%r1)
+ 908 0008 D501     		se_stw %r0,20(%r1)
+ 909              		.cfi_offset 65, 4
+ 910              		.cfi_offset 31, -4
+ 911              		.loc 1 452 0
+ 912 000a 4804     		se_li %r4,0
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 17
+
+
+ 913 000c 73E0E000 		e_lis %r31,.LANCHOR4@ha
+ 914 0010 4B05     		se_li %r5,48
+ 915 0012 1FFF0000 		e_la %r31,.LANCHOR4@l(%r31)
+ 916 0016 01F3     		se_mr %r3,%r31
+ 917 0018 78000001 		e_bl memset
+ 918              	.LVL30:
+ 919              		.loc 1 582 0
+ 920 001c C501     		se_lwz %r0,20(%r1)
+ 921              	.LBB129:
+ 922              	.LBB130:
+ 923              	.LBB131:
+ 924              	.LBB132:
+ 925              		.loc 1 104 0
+ 926 001e 706003E8 		e_li %r3,1000
+ 927              	.LBE132:
+ 928              	.LBE131:
+ 929              	.LBE130:
+ 930              	.LBE129:
+ 931              		.loc 1 571 0
+ 932 0022 70E0E000 		e_lis %r7,osalSysTimeDelayTicks@ha
+ 933              	.LBB142:
+ 934              	.LBB137:
+ 935              		.loc 1 217 0
+ 936 0026 4806     		se_li %r6,0
+ 937              	.LBE137:
+ 938              	.LBE142:
+ 939              		.loc 1 571 0
+ 940 0028 1CE70000 		e_la %r7,osalSysTimeDelayTicks@l(%r7)
+ 941              		.loc 1 582 0
+ 942 002c 0090     		se_mtlr %r0
+ 943              		.cfi_restore 65
+ 944              		.loc 1 571 0
+ 945 002e D87F     		se_stw %r7,32(%r31)
+ 946              		.loc 1 572 0
+ 947 0030 70E0E000 		e_lis %r7,osalSysTimeGetTicks@ha
+ 948 0034 1CE70000 		e_la %r7,osalSysTimeGetTicks@l(%r7)
+ 949 0038 D97F     		se_stw %r7,36(%r31)
+ 950              		.loc 1 574 0
+ 951 003a 70E0E000 		e_lis %r7,osalIsrDisable@ha
+ 952 003e 1CE70000 		e_la %r7,osalIsrDisable@l(%r7)
+ 953 0042 DA7F     		se_stw %r7,40(%r31)
+ 954              		.loc 1 575 0
+ 955 0044 70E0E000 		e_lis %r7,osalIsrEnable@ha
+ 956 0048 1CE70000 		e_la %r7,osalIsrEnable@l(%r7)
+ 957 004c DB7F     		se_stw %r7,44(%r31)
+ 958              	.LBB143:
+ 959              	.LBB138:
+ 960              		.loc 1 217 0
+ 961 004e 70E0E000 		e_lis %r7,.LANCHOR0@ha
+ 962              	.LBE138:
+ 963              	.LBE143:
+ 964              		.loc 1 582 0
+ 965 0052 C3F1     		se_lwz %r31,12(%r1)
+ 966              	.LBB144:
+ 967              	.LBB139:
+ 968              		.loc 1 217 0
+ 969 0054 54C70000 		e_stw %r6,.LANCHOR0@l(%r7)
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 18
+
+
+ 970              	.LVL31:
+ 971              	.LBE139:
+ 972              	.LBE144:
+ 973              		.loc 1 582 0
+ 974              	.LBB145:
+ 975              	.LBB140:
+ 976              	.LBB135:
+ 977              	.LBB133:
+ 978              		.loc 1 104 0
+ 979 0058 70E0E000 		e_lis %r7,.LANCHOR3@ha
+ 980              	.LBE133:
+ 981              	.LBE135:
+ 982              	.LBE140:
+ 983              	.LBE145:
+ 984              		.loc 1 582 0
+ 985 005c 20F1     		se_addi %r1,16
+ 986              	.LCFI19:
+ 987              		.cfi_restore 31
+ 988              		.cfi_def_cfa_offset 0
+ 989              	.LBB146:
+ 990              	.LBB141:
+ 991              	.LBB136:
+ 992              	.LBB134:
+ 993              		.loc 1 104 0
+ 994 005e 54670000 		e_stw %r3,.LANCHOR3@l(%r7)
+ 995              		.loc 1 106 0
+ 996 0062 78000000 		e_b sysTimeSetup
+ 997              	.LVL32:
+ 998              	.LBE134:
+ 999              	.LBE136:
+ 1000              	.LBE141:
+ 1001              	.LBE146:
+ 1002              		.cfi_endproc
+ 1003              	.LFE27:
+ 1004              		.size	osalInit, .-osalInit
+ 1005              		.section	.bss.osalIsExtIntEnable,"aw",@nobits
+ 1006              		.align 2
+ 1007              		.set	.LANCHOR2,. + 0
+ 1008              		.type	osalIsExtIntEnable, @object
+ 1009              		.size	osalIsExtIntEnable, 4
+ 1010              	osalIsExtIntEnable:
+ 1011 0000 00000000 		.zero	4
+ 1012              		.section	.bss.osalsystime,"aw",@nobits
+ 1013              		.align 2
+ 1014              		.set	.LANCHOR0,. + 0
+ 1015              		.type	osalsystime, @object
+ 1016              		.size	osalsystime, 4
+ 1017              	osalsystime:
+ 1018 0000 00000000 		.zero	4
+ 1019              		.section	.bss.osal_ticks_per_sec,"aw",@nobits
+ 1020              		.align 2
+ 1021              		.set	.LANCHOR3,. + 0
+ 1022              		.type	osal_ticks_per_sec, @object
+ 1023              		.size	osal_ticks_per_sec, 4
+ 1024              	osal_ticks_per_sec:
+ 1025 0000 00000000 		.zero	4
+ 1026              		.section	.bss.osalTimeOps,"aw",@nobits
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 19
+
+
+ 1027              		.align 2
+ 1028              		.set	.LANCHOR4,. + 0
+ 1029              		.type	osalTimeOps, @object
+ 1030              		.size	osalTimeOps, 48
+ 1031              	osalTimeOps:
+ 1032 0000 00000000 		.zero	48
+ 1032      00000000 
+ 1032      00000000 
+ 1032      00000000 
+ 1032      00000000 
+ 1033              		.section	.bss.osalIsrCnt,"aw",@nobits
+ 1034              		.align 2
+ 1035              		.set	.LANCHOR1,. + 0
+ 1036              		.type	osalIsrCnt, @object
+ 1037              		.size	osalIsrCnt, 4
+ 1038              	osalIsrCnt:
+ 1039 0000 00000000 		.zero	4
+ 1040              		.section	".text","axv"
+ 1041              	.Letext0:
+ 1042              		.file 4 "c:\\spc5studio-6.0\\eclipse\\plugins\\com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.
+ 1043              		.file 5 "c:\\spc5studio-6.0\\eclipse\\plugins\\com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.
+ 1044              		.file 6 "./components/spc58ecxx_osal_component_rla/lib/include/osal.h"
+ 1045              		.file 7 "./components/spc58ecxx_osal_component_rla/lib/include/systimer.h"
+ 1046              		.section	.debug_info,"",@progbits
+ 1047              	.Ldebug_info0:
+ 1048 0000 000007FF 		.4byte	0x7ff
+ 1049 0004 0002     		.2byte	0x2
+ 1050 0006 00000000 		.4byte	.Ldebug_abbrev0
+ 1051 000a 04       		.byte	0x4
+ 1052 000b 01       		.uleb128 0x1
+ 1053 000c 00000000 		.4byte	.LASF60
+ 1054 0010 01       		.byte	0x1
+ 1055 0011 00000000 		.4byte	.LASF61
+ 1056 0015 00000000 		.4byte	.LASF62
+ 1057 0019 00000000 		.4byte	.Ldebug_ranges0+0x1d8
+ 1058 001d 00000000 		.4byte	0
+ 1059 0021 00000000 		.4byte	0
+ 1060 0025 00000000 		.4byte	.Ldebug_line0
+ 1061 0029 02       		.uleb128 0x2
+ 1062 002a 04       		.byte	0x4
+ 1063 002b 05       		.byte	0x5
+ 1064 002c 696E7400 		.string	"int"
+ 1065 0030 03       		.uleb128 0x3
+ 1066 0031 04       		.byte	0x4
+ 1067 0032 07       		.byte	0x7
+ 1068 0033 00000000 		.4byte	.LASF0
+ 1069 0037 03       		.uleb128 0x3
+ 1070 0038 04       		.byte	0x4
+ 1071 0039 05       		.byte	0x5
+ 1072 003a 00000000 		.4byte	.LASF1
+ 1073 003e 03       		.uleb128 0x3
+ 1074 003f 01       		.byte	0x1
+ 1075 0040 06       		.byte	0x6
+ 1076 0041 00000000 		.4byte	.LASF2
+ 1077 0045 04       		.uleb128 0x4
+ 1078 0046 00000000 		.4byte	.LASF6
+ 1079 004a 04       		.byte	0x4
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 20
+
+
+ 1080 004b 1D       		.byte	0x1d
+ 1081 004c 00000050 		.4byte	0x50
+ 1082 0050 03       		.uleb128 0x3
+ 1083 0051 01       		.byte	0x1
+ 1084 0052 08       		.byte	0x8
+ 1085 0053 00000000 		.4byte	.LASF3
+ 1086 0057 03       		.uleb128 0x3
+ 1087 0058 02       		.byte	0x2
+ 1088 0059 05       		.byte	0x5
+ 1089 005a 00000000 		.4byte	.LASF4
+ 1090 005e 03       		.uleb128 0x3
+ 1091 005f 02       		.byte	0x2
+ 1092 0060 07       		.byte	0x7
+ 1093 0061 00000000 		.4byte	.LASF5
+ 1094 0065 04       		.uleb128 0x4
+ 1095 0066 00000000 		.4byte	.LASF7
+ 1096 006a 04       		.byte	0x4
+ 1097 006b 41       		.byte	0x41
+ 1098 006c 00000070 		.4byte	0x70
+ 1099 0070 03       		.uleb128 0x3
+ 1100 0071 04       		.byte	0x4
+ 1101 0072 07       		.byte	0x7
+ 1102 0073 00000000 		.4byte	.LASF8
+ 1103 0077 03       		.uleb128 0x3
+ 1104 0078 08       		.byte	0x8
+ 1105 0079 05       		.byte	0x5
+ 1106 007a 00000000 		.4byte	.LASF9
+ 1107 007e 03       		.uleb128 0x3
+ 1108 007f 08       		.byte	0x8
+ 1109 0080 07       		.byte	0x7
+ 1110 0081 00000000 		.4byte	.LASF10
+ 1111 0085 03       		.uleb128 0x3
+ 1112 0086 04       		.byte	0x4
+ 1113 0087 07       		.byte	0x7
+ 1114 0088 00000000 		.4byte	.LASF11
+ 1115 008c 05       		.uleb128 0x5
+ 1116 008d 04       		.byte	0x4
+ 1117 008e 06       		.uleb128 0x6
+ 1118 008f 04       		.byte	0x4
+ 1119 0090 00000094 		.4byte	0x94
+ 1120 0094 07       		.uleb128 0x7
+ 1121 0095 01       		.byte	0x1
+ 1122 0096 03       		.uleb128 0x3
+ 1123 0097 01       		.byte	0x1
+ 1124 0098 08       		.byte	0x8
+ 1125 0099 00000000 		.4byte	.LASF12
+ 1126 009d 04       		.uleb128 0x4
+ 1127 009e 00000000 		.4byte	.LASF13
+ 1128 00a2 05       		.byte	0x5
+ 1129 00a3 15       		.byte	0x15
+ 1130 00a4 00000045 		.4byte	0x45
+ 1131 00a8 04       		.uleb128 0x4
+ 1132 00a9 00000000 		.4byte	.LASF14
+ 1133 00ad 05       		.byte	0x5
+ 1134 00ae 2D       		.byte	0x2d
+ 1135 00af 00000065 		.4byte	0x65
+ 1136 00b3 08       		.uleb128 0x8
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 21
+
+
+ 1137 00b4 0000009D 		.4byte	0x9d
+ 1138 00b8 08       		.uleb128 0x8
+ 1139 00b9 000000A8 		.4byte	0xa8
+ 1140 00bd 04       		.uleb128 0x4
+ 1141 00be 00000000 		.4byte	.LASF15
+ 1142 00c2 06       		.byte	0x6
+ 1143 00c3 56       		.byte	0x56
+ 1144 00c4 000000A8 		.4byte	0xa8
+ 1145 00c8 04       		.uleb128 0x4
+ 1146 00c9 00000000 		.4byte	.LASF16
+ 1147 00cd 01       		.byte	0x1
+ 1148 00ce 29       		.byte	0x29
+ 1149 00cf 000000D3 		.4byte	0xd3
+ 1150 00d3 06       		.uleb128 0x6
+ 1151 00d4 04       		.byte	0x4
+ 1152 00d5 000000D9 		.4byte	0xd9
+ 1153 00d9 09       		.uleb128 0x9
+ 1154 00da 01       		.byte	0x1
+ 1155 00db 000000E5 		.4byte	0xe5
+ 1156 00df 0A       		.uleb128 0xa
+ 1157 00e0 000000BD 		.4byte	0xbd
+ 1158 00e4 00       		.byte	0
+ 1159 00e5 04       		.uleb128 0x4
+ 1160 00e6 00000000 		.4byte	.LASF17
+ 1161 00ea 01       		.byte	0x1
+ 1162 00eb 2A       		.byte	0x2a
+ 1163 00ec 000000F0 		.4byte	0xf0
+ 1164 00f0 06       		.uleb128 0x6
+ 1165 00f1 04       		.byte	0x4
+ 1166 00f2 000000F6 		.4byte	0xf6
+ 1167 00f6 0B       		.uleb128 0xb
+ 1168 00f7 01       		.byte	0x1
+ 1169 00f8 000000A8 		.4byte	0xa8
+ 1170 00fc 04       		.uleb128 0x4
+ 1171 00fd 00000000 		.4byte	.LASF18
+ 1172 0101 01       		.byte	0x1
+ 1173 0102 2B       		.byte	0x2b
+ 1174 0103 0000008E 		.4byte	0x8e
+ 1175 0107 04       		.uleb128 0x4
+ 1176 0108 00000000 		.4byte	.LASF19
+ 1177 010c 01       		.byte	0x1
+ 1178 010d 2C       		.byte	0x2c
+ 1179 010e 0000008E 		.4byte	0x8e
+ 1180 0112 0C       		.uleb128 0xc
+ 1181 0113 00000000 		.4byte	.LASF63
+ 1182 0117 10       		.byte	0x10
+ 1183 0118 01       		.byte	0x1
+ 1184 0119 2E       		.byte	0x2e
+ 1185 011a 00000157 		.4byte	0x157
+ 1186 011e 0D       		.uleb128 0xd
+ 1187 011f 00000000 		.4byte	.LASF20
+ 1188 0123 01       		.byte	0x1
+ 1189 0124 2F       		.byte	0x2f
+ 1190 0125 000000C8 		.4byte	0xc8
+ 1191 0129 02       		.byte	0x2
+ 1192 012a 23       		.byte	0x23
+ 1193 012b 00       		.uleb128 0
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 22
+
+
+ 1194 012c 0D       		.uleb128 0xd
+ 1195 012d 00000000 		.4byte	.LASF21
+ 1196 0131 01       		.byte	0x1
+ 1197 0132 30       		.byte	0x30
+ 1198 0133 000000E5 		.4byte	0xe5
+ 1199 0137 02       		.byte	0x2
+ 1200 0138 23       		.byte	0x23
+ 1201 0139 04       		.uleb128 0x4
+ 1202 013a 0D       		.uleb128 0xd
+ 1203 013b 00000000 		.4byte	.LASF22
+ 1204 013f 01       		.byte	0x1
+ 1205 0140 31       		.byte	0x31
+ 1206 0141 000000FC 		.4byte	0xfc
+ 1207 0145 02       		.byte	0x2
+ 1208 0146 23       		.byte	0x23
+ 1209 0147 08       		.uleb128 0x8
+ 1210 0148 0D       		.uleb128 0xd
+ 1211 0149 00000000 		.4byte	.LASF23
+ 1212 014d 01       		.byte	0x1
+ 1213 014e 32       		.byte	0x32
+ 1214 014f 00000107 		.4byte	0x107
+ 1215 0153 02       		.byte	0x2
+ 1216 0154 23       		.byte	0x23
+ 1217 0155 0C       		.uleb128 0xc
+ 1218 0156 00       		.byte	0
+ 1219 0157 04       		.uleb128 0x4
+ 1220 0158 00000000 		.4byte	.LASF24
+ 1221 015c 01       		.byte	0x1
+ 1222 015d 33       		.byte	0x33
+ 1223 015e 00000112 		.4byte	0x112
+ 1224 0162 0E       		.uleb128 0xe
+ 1225 0163 00000000 		.4byte	.LASF25
+ 1226 0167 02       		.byte	0x2
+ 1227 0168 53       		.byte	0x53
+ 1228 0169 01       		.byte	0x1
+ 1229 016a 000000A8 		.4byte	0xa8
+ 1230 016e 03       		.byte	0x3
+ 1231 016f 0000017F 		.4byte	0x17f
+ 1232 0173 0F       		.uleb128 0xf
+ 1233 0174 6D737200 		.string	"msr"
+ 1234 0178 02       		.byte	0x2
+ 1235 0179 55       		.byte	0x55
+ 1236 017a 000000A8 		.4byte	0xa8
+ 1237 017e 00       		.byte	0
+ 1238 017f 0E       		.uleb128 0xe
+ 1239 0180 00000000 		.4byte	.LASF26
+ 1240 0184 02       		.byte	0x2
+ 1241 0185 62       		.byte	0x62
+ 1242 0186 01       		.byte	0x1
+ 1243 0187 000000A8 		.4byte	0xa8
+ 1244 018b 03       		.byte	0x3
+ 1245 018c 0000019C 		.4byte	0x19c
+ 1246 0190 0F       		.uleb128 0xf
+ 1247 0191 6D737200 		.string	"msr"
+ 1248 0195 02       		.byte	0x2
+ 1249 0196 64       		.byte	0x64
+ 1250 0197 000000A8 		.4byte	0xa8
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 23
+
+
+ 1251 019b 00       		.byte	0
+ 1252 019c 10       		.uleb128 0x10
+ 1253 019d 00000000 		.4byte	.LASF41
+ 1254 01a1 01       		.byte	0x1
+ 1255 01a2 0104     		.2byte	0x104
+ 1256 01a4 01       		.byte	0x1
+ 1257 01a5 01       		.byte	0x1
+ 1258 01a6 11       		.uleb128 0x11
+ 1259 01a7 01       		.byte	0x1
+ 1260 01a8 00000000 		.4byte	.LASF64
+ 1261 01ac 01       		.byte	0x1
+ 1262 01ad 65       		.byte	0x65
+ 1263 01ae 01       		.byte	0x1
+ 1264 01af 000001C4 		.4byte	0x1c4
+ 1265 01b3 01       		.byte	0x1
+ 1266 01b4 000001C4 		.4byte	0x1c4
+ 1267 01b8 12       		.uleb128 0x12
+ 1268 01b9 00000000 		.4byte	.LASF29
+ 1269 01bd 01       		.byte	0x1
+ 1270 01be 65       		.byte	0x65
+ 1271 01bf 000000A8 		.4byte	0xa8
+ 1272 01c3 00       		.byte	0
+ 1273 01c4 06       		.uleb128 0x6
+ 1274 01c5 04       		.byte	0x4
+ 1275 01c6 000000B8 		.4byte	0xb8
+ 1276 01ca 0E       		.uleb128 0xe
+ 1277 01cb 00000000 		.4byte	.LASF27
+ 1278 01cf 03       		.byte	0x3
+ 1279 01d0 63       		.byte	0x63
+ 1280 01d1 01       		.byte	0x1
+ 1281 01d2 0000009D 		.4byte	0x9d
+ 1282 01d6 03       		.byte	0x3
+ 1283 01d7 000001E7 		.4byte	0x1e7
+ 1284 01db 0F       		.uleb128 0xf
+ 1285 01dc 70697200 		.string	"pir"
+ 1286 01e0 03       		.byte	0x3
+ 1287 01e1 64       		.byte	0x64
+ 1288 01e2 000000B3 		.4byte	0xb3
+ 1289 01e6 00       		.byte	0
+ 1290 01e7 0E       		.uleb128 0xe
+ 1291 01e8 00000000 		.4byte	.LASF28
+ 1292 01ec 01       		.byte	0x1
+ 1293 01ed 84       		.byte	0x84
+ 1294 01ee 01       		.byte	0x1
+ 1295 01ef 000000BD 		.4byte	0xbd
+ 1296 01f3 03       		.byte	0x3
+ 1297 01f4 00000204 		.4byte	0x204
+ 1298 01f8 13       		.uleb128 0x13
+ 1299 01f9 73656300 		.string	"sec"
+ 1300 01fd 01       		.byte	0x1
+ 1301 01fe 84       		.byte	0x84
+ 1302 01ff 000000A8 		.4byte	0xa8
+ 1303 0203 00       		.byte	0
+ 1304 0204 0E       		.uleb128 0xe
+ 1305 0205 00000000 		.4byte	.LASF30
+ 1306 0209 01       		.byte	0x1
+ 1307 020a 92       		.byte	0x92
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 24
+
+
+ 1308 020b 01       		.byte	0x1
+ 1309 020c 000000BD 		.4byte	0xbd
+ 1310 0210 03       		.byte	0x3
+ 1311 0211 00000221 		.4byte	0x221
+ 1312 0215 12       		.uleb128 0x12
+ 1313 0216 00000000 		.4byte	.LASF31
+ 1314 021a 01       		.byte	0x1
+ 1315 021b 92       		.byte	0x92
+ 1316 021c 000000A8 		.4byte	0xa8
+ 1317 0220 00       		.byte	0
+ 1318 0221 0E       		.uleb128 0xe
+ 1319 0222 00000000 		.4byte	.LASF32
+ 1320 0226 01       		.byte	0x1
+ 1321 0227 A1       		.byte	0xa1
+ 1322 0228 01       		.byte	0x1
+ 1323 0229 000000BD 		.4byte	0xbd
+ 1324 022d 03       		.byte	0x3
+ 1325 022e 0000023E 		.4byte	0x23e
+ 1326 0232 12       		.uleb128 0x12
+ 1327 0233 00000000 		.4byte	.LASF33
+ 1328 0237 01       		.byte	0x1
+ 1329 0238 A1       		.byte	0xa1
+ 1330 0239 000000A8 		.4byte	0xa8
+ 1331 023d 00       		.byte	0
+ 1332 023e 0E       		.uleb128 0xe
+ 1333 023f 00000000 		.4byte	.LASF34
+ 1334 0243 01       		.byte	0x1
+ 1335 0244 B0       		.byte	0xb0
+ 1336 0245 01       		.byte	0x1
+ 1337 0246 000000A8 		.4byte	0xa8
+ 1338 024a 03       		.byte	0x3
+ 1339 024b 0000025B 		.4byte	0x25b
+ 1340 024f 12       		.uleb128 0x12
+ 1341 0250 00000000 		.4byte	.LASF35
+ 1342 0254 01       		.byte	0x1
+ 1343 0255 B0       		.byte	0xb0
+ 1344 0256 000000BD 		.4byte	0xbd
+ 1345 025a 00       		.byte	0
+ 1346 025b 0E       		.uleb128 0xe
+ 1347 025c 00000000 		.4byte	.LASF36
+ 1348 0260 01       		.byte	0x1
+ 1349 0261 BE       		.byte	0xbe
+ 1350 0262 01       		.byte	0x1
+ 1351 0263 000000A8 		.4byte	0xa8
+ 1352 0267 03       		.byte	0x3
+ 1353 0268 00000278 		.4byte	0x278
+ 1354 026c 12       		.uleb128 0x12
+ 1355 026d 00000000 		.4byte	.LASF35
+ 1356 0271 01       		.byte	0x1
+ 1357 0272 BE       		.byte	0xbe
+ 1358 0273 000000BD 		.4byte	0xbd
+ 1359 0277 00       		.byte	0
+ 1360 0278 0E       		.uleb128 0xe
+ 1361 0279 00000000 		.4byte	.LASF37
+ 1362 027d 01       		.byte	0x1
+ 1363 027e CC       		.byte	0xcc
+ 1364 027f 01       		.byte	0x1
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 25
+
+
+ 1365 0280 000000A8 		.4byte	0xa8
+ 1366 0284 03       		.byte	0x3
+ 1367 0285 00000295 		.4byte	0x295
+ 1368 0289 12       		.uleb128 0x12
+ 1369 028a 00000000 		.4byte	.LASF35
+ 1370 028e 01       		.byte	0x1
+ 1371 028f CC       		.byte	0xcc
+ 1372 0290 000000BD 		.4byte	0xbd
+ 1373 0294 00       		.byte	0
+ 1374 0295 14       		.uleb128 0x14
+ 1375 0296 01       		.byte	0x1
+ 1376 0297 00000000 		.4byte	.LASF38
+ 1377 029b 01       		.byte	0x1
+ 1378 029c 01A1     		.2byte	0x1a1
+ 1379 029e 01       		.byte	0x1
+ 1380 029f 01       		.byte	0x1
+ 1381 02a0 14       		.uleb128 0x14
+ 1382 02a1 01       		.byte	0x1
+ 1383 02a2 00000000 		.4byte	.LASF39
+ 1384 02a6 01       		.byte	0x1
+ 1385 02a7 01AD     		.2byte	0x1ad
+ 1386 02a9 01       		.byte	0x1
+ 1387 02aa 01       		.byte	0x1
+ 1388 02ab 15       		.uleb128 0x15
+ 1389 02ac 01       		.byte	0x1
+ 1390 02ad 00000000 		.4byte	.LASF40
+ 1391 02b1 01       		.byte	0x1
+ 1392 02b2 74       		.byte	0x74
+ 1393 02b3 01       		.byte	0x1
+ 1394 02b4 01       		.byte	0x1
+ 1395 02b5 16       		.uleb128 0x16
+ 1396 02b6 00000000 		.4byte	.LASF42
+ 1397 02ba 01       		.byte	0x1
+ 1398 02bb D6       		.byte	0xd6
+ 1399 02bc 01       		.byte	0x1
+ 1400 02bd 01       		.byte	0x1
+ 1401 02be 17       		.uleb128 0x17
+ 1402 02bf 00000000 		.4byte	.LASF65
+ 1403 02c3 01       		.byte	0x1
+ 1404 02c4 E5       		.byte	0xe5
+ 1405 02c5 01       		.byte	0x1
+ 1406 02c6 00000000 		.4byte	.LFB12
+ 1407 02ca 00000000 		.4byte	.LFE12
+ 1408 02ce 02       		.byte	0x2
+ 1409 02cf 71       		.byte	0x71
+ 1410 02d0 00       		.sleb128 0
+ 1411 02d1 01       		.byte	0x1
+ 1412 02d2 000002F5 		.4byte	0x2f5
+ 1413 02d6 18       		.uleb128 0x18
+ 1414 02d7 00000000 		.4byte	.LASF35
+ 1415 02db 01       		.byte	0x1
+ 1416 02dc E5       		.byte	0xe5
+ 1417 02dd 000000BD 		.4byte	0xbd
+ 1418 02e1 00000000 		.4byte	.LLST0
+ 1419 02e5 19       		.uleb128 0x19
+ 1420 02e6 00000000 		.4byte	.LASF53
+ 1421 02ea 01       		.byte	0x1
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 26
+
+
+ 1422 02eb E7       		.byte	0xe7
+ 1423 02ec 000000BD 		.4byte	0xbd
+ 1424 02f0 00000000 		.4byte	.LLST1
+ 1425 02f4 00       		.byte	0
+ 1426 02f5 1A       		.uleb128 0x1a
+ 1427 02f6 00000000 		.4byte	.LASF66
+ 1428 02fa 01       		.byte	0x1
+ 1429 02fb F6       		.byte	0xf6
+ 1430 02fc 01       		.byte	0x1
+ 1431 02fd 000000A8 		.4byte	0xa8
+ 1432 0301 00000000 		.4byte	.LFB13
+ 1433 0305 00000000 		.4byte	.LFE13
+ 1434 0309 02       		.byte	0x2
+ 1435 030a 71       		.byte	0x71
+ 1436 030b 00       		.sleb128 0
+ 1437 030c 01       		.byte	0x1
+ 1438 030d 1B       		.uleb128 0x1b
+ 1439 030e 00000000 		.4byte	.LASF67
+ 1440 0312 01       		.byte	0x1
+ 1441 0313 0114     		.2byte	0x114
+ 1442 0315 01       		.byte	0x1
+ 1443 0316 00000000 		.4byte	.LFB15
+ 1444 031a 00000000 		.4byte	.LFE15
+ 1445 031e 02       		.byte	0x2
+ 1446 031f 71       		.byte	0x71
+ 1447 0320 00       		.sleb128 0
+ 1448 0321 01       		.byte	0x1
+ 1449 0322 1C       		.uleb128 0x1c
+ 1450 0323 0000019C 		.4byte	0x19c
+ 1451 0327 00000000 		.4byte	.LFB14
+ 1452 032b 00000000 		.4byte	.LFE14
+ 1453 032f 02       		.byte	0x2
+ 1454 0330 71       		.byte	0x71
+ 1455 0331 00       		.sleb128 0
+ 1456 0332 01       		.byte	0x1
+ 1457 0333 00000377 		.4byte	0x377
+ 1458 0337 1D       		.uleb128 0x1d
+ 1459 0338 0000017F 		.4byte	0x17f
+ 1460 033c 00000000 		.4byte	.LBB59
+ 1461 0340 00000000 		.4byte	.Ldebug_ranges0+0
+ 1462 0344 01       		.byte	0x1
+ 1463 0345 0108     		.2byte	0x108
+ 1464 0347 1E       		.uleb128 0x1e
+ 1465 0348 00000000 		.4byte	.Ldebug_ranges0+0
+ 1466 034c 1F       		.uleb128 0x1f
+ 1467 034d 00000190 		.4byte	0x190
+ 1468 0351 20       		.uleb128 0x20
+ 1469 0352 00000162 		.4byte	0x162
+ 1470 0356 00000000 		.4byte	.LBB61
+ 1471 035a 00000000 		.4byte	.LBE61
+ 1472 035e 02       		.byte	0x2
+ 1473 035f 66       		.byte	0x66
+ 1474 0360 21       		.uleb128 0x21
+ 1475 0361 00000000 		.4byte	.LBB62
+ 1476 0365 00000000 		.4byte	.LBE62
+ 1477 0369 22       		.uleb128 0x22
+ 1478 036a 00000173 		.4byte	0x173
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 27
+
+
+ 1479 036e 00000000 		.4byte	.LLST2
+ 1480 0372 00       		.byte	0
+ 1481 0373 00       		.byte	0
+ 1482 0374 00       		.byte	0
+ 1483 0375 00       		.byte	0
+ 1484 0376 00       		.byte	0
+ 1485 0377 23       		.uleb128 0x23
+ 1486 0378 000001A6 		.4byte	0x1a6
+ 1487 037c 00000000 		.4byte	.LFB3
+ 1488 0380 00000000 		.4byte	.LFE3
+ 1489 0384 00000000 		.4byte	.LLST3
+ 1490 0388 01       		.byte	0x1
+ 1491 0389 000003A8 		.4byte	0x3a8
+ 1492 038d 24       		.uleb128 0x24
+ 1493 038e 000001B8 		.4byte	0x1b8
+ 1494 0392 00000000 		.4byte	.LLST4
+ 1495 0396 25       		.uleb128 0x25
+ 1496 0397 00000000 		.4byte	.LVL7
+ 1497 039b 000007C7 		.4byte	0x7c7
+ 1498 039f 26       		.uleb128 0x26
+ 1499 03a0 01       		.byte	0x1
+ 1500 03a1 53       		.byte	0x53
+ 1501 03a2 03       		.byte	0x3
+ 1502 03a3 F3       		.byte	0xf3
+ 1503 03a4 01       		.uleb128 0x1
+ 1504 03a5 53       		.byte	0x53
+ 1505 03a6 00       		.byte	0
+ 1506 03a7 00       		.byte	0
+ 1507 03a8 1C       		.uleb128 0x1c
+ 1508 03a9 000002AB 		.4byte	0x2ab
+ 1509 03ad 00000000 		.4byte	.LFB4
+ 1510 03b1 00000000 		.4byte	.LFE4
+ 1511 03b5 02       		.byte	0x2
+ 1512 03b6 71       		.byte	0x71
+ 1513 03b7 00       		.sleb128 0
+ 1514 03b8 01       		.byte	0x1
+ 1515 03b9 000003C8 		.4byte	0x3c8
+ 1516 03bd 27       		.uleb128 0x27
+ 1517 03be 00000000 		.4byte	.LVL8
+ 1518 03c2 01       		.byte	0x1
+ 1519 03c3 000007DB 		.4byte	0x7db
+ 1520 03c7 00       		.byte	0
+ 1521 03c8 28       		.uleb128 0x28
+ 1522 03c9 01       		.byte	0x1
+ 1523 03ca 00000000 		.4byte	.LASF43
+ 1524 03ce 01       		.byte	0x1
+ 1525 03cf 0128     		.2byte	0x128
+ 1526 03d1 01       		.byte	0x1
+ 1527 03d2 00000000 		.4byte	.LFB16
+ 1528 03d6 00000000 		.4byte	.LFE16
+ 1529 03da 02       		.byte	0x2
+ 1530 03db 71       		.byte	0x71
+ 1531 03dc 00       		.sleb128 0
+ 1532 03dd 01       		.byte	0x1
+ 1533 03de 000003FE 		.4byte	0x3fe
+ 1534 03e2 29       		.uleb128 0x29
+ 1535 03e3 000002AB 		.4byte	0x2ab
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 28
+
+
+ 1536 03e7 00000000 		.4byte	.LBB65
+ 1537 03eb 00000000 		.4byte	.LBE65
+ 1538 03ef 01       		.byte	0x1
+ 1539 03f0 0132     		.2byte	0x132
+ 1540 03f2 27       		.uleb128 0x27
+ 1541 03f3 00000000 		.4byte	.LVL9
+ 1542 03f7 01       		.byte	0x1
+ 1543 03f8 000007DB 		.4byte	0x7db
+ 1544 03fc 00       		.byte	0
+ 1545 03fd 00       		.byte	0
+ 1546 03fe 2A       		.uleb128 0x2a
+ 1547 03ff 01       		.byte	0x1
+ 1548 0400 00000000 		.4byte	.LASF44
+ 1549 0404 01       		.byte	0x1
+ 1550 0405 0148     		.2byte	0x148
+ 1551 0407 01       		.byte	0x1
+ 1552 0408 00000000 		.4byte	.LFB17
+ 1553 040c 00000000 		.4byte	.LFE17
+ 1554 0410 00000000 		.4byte	.LLST5
+ 1555 0414 01       		.byte	0x1
+ 1556 0415 00000467 		.4byte	0x467
+ 1557 0419 2B       		.uleb128 0x2b
+ 1558 041a 73656300 		.string	"sec"
+ 1559 041e 01       		.byte	0x1
+ 1560 041f 0148     		.2byte	0x148
+ 1561 0421 000000A8 		.4byte	0xa8
+ 1562 0425 00000000 		.4byte	.LLST6
+ 1563 0429 2C       		.uleb128 0x2c
+ 1564 042a 000001CA 		.4byte	0x1ca
+ 1565 042e 00000000 		.4byte	.LBB67
+ 1566 0432 00000000 		.4byte	.Ldebug_ranges0+0x18
+ 1567 0436 01       		.byte	0x1
+ 1568 0437 0149     		.2byte	0x149
+ 1569 0439 0000044C 		.4byte	0x44c
+ 1570 043d 1E       		.uleb128 0x1e
+ 1571 043e 00000000 		.4byte	.Ldebug_ranges0+0x18
+ 1572 0442 2D       		.uleb128 0x2d
+ 1573 0443 000001DB 		.4byte	0x1db
+ 1574 0447 02       		.byte	0x2
+ 1575 0448 91       		.byte	0x91
+ 1576 0449 70       		.sleb128 -16
+ 1577 044a 00       		.byte	0
+ 1578 044b 00       		.byte	0
+ 1579 044c 1D       		.uleb128 0x1d
+ 1580 044d 000001E7 		.4byte	0x1e7
+ 1581 0451 00000000 		.4byte	.LBB71
+ 1582 0455 00000000 		.4byte	.Ldebug_ranges0+0x30
+ 1583 0459 01       		.byte	0x1
+ 1584 045a 0149     		.2byte	0x149
+ 1585 045c 24       		.uleb128 0x24
+ 1586 045d 000001F8 		.4byte	0x1f8
+ 1587 0461 00000000 		.4byte	.LLST7
+ 1588 0465 00       		.byte	0
+ 1589 0466 00       		.byte	0
+ 1590 0467 2A       		.uleb128 0x2a
+ 1591 0468 01       		.byte	0x1
+ 1592 0469 00000000 		.4byte	.LASF45
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 29
+
+
+ 1593 046d 01       		.byte	0x1
+ 1594 046e 0156     		.2byte	0x156
+ 1595 0470 01       		.byte	0x1
+ 1596 0471 00000000 		.4byte	.LFB18
+ 1597 0475 00000000 		.4byte	.LFE18
+ 1598 0479 00000000 		.4byte	.LLST8
+ 1599 047d 01       		.byte	0x1
+ 1600 047e 000004D0 		.4byte	0x4d0
+ 1601 0482 2E       		.uleb128 0x2e
+ 1602 0483 00000000 		.4byte	.LASF31
+ 1603 0487 01       		.byte	0x1
+ 1604 0488 0156     		.2byte	0x156
+ 1605 048a 000000A8 		.4byte	0xa8
+ 1606 048e 00000000 		.4byte	.LLST9
+ 1607 0492 2C       		.uleb128 0x2c
+ 1608 0493 000001CA 		.4byte	0x1ca
+ 1609 0497 00000000 		.4byte	.LBB75
+ 1610 049b 00000000 		.4byte	.Ldebug_ranges0+0x48
+ 1611 049f 01       		.byte	0x1
+ 1612 04a0 0157     		.2byte	0x157
+ 1613 04a2 000004B5 		.4byte	0x4b5
+ 1614 04a6 1E       		.uleb128 0x1e
+ 1615 04a7 00000000 		.4byte	.Ldebug_ranges0+0x48
+ 1616 04ab 2D       		.uleb128 0x2d
+ 1617 04ac 000001DB 		.4byte	0x1db
+ 1618 04b0 02       		.byte	0x2
+ 1619 04b1 91       		.byte	0x91
+ 1620 04b2 70       		.sleb128 -16
+ 1621 04b3 00       		.byte	0
+ 1622 04b4 00       		.byte	0
+ 1623 04b5 1D       		.uleb128 0x1d
+ 1624 04b6 00000204 		.4byte	0x204
+ 1625 04ba 00000000 		.4byte	.LBB79
+ 1626 04be 00000000 		.4byte	.Ldebug_ranges0+0x60
+ 1627 04c2 01       		.byte	0x1
+ 1628 04c3 0157     		.2byte	0x157
+ 1629 04c5 24       		.uleb128 0x24
+ 1630 04c6 00000215 		.4byte	0x215
+ 1631 04ca 00000000 		.4byte	.LLST10
+ 1632 04ce 00       		.byte	0
+ 1633 04cf 00       		.byte	0
+ 1634 04d0 2A       		.uleb128 0x2a
+ 1635 04d1 01       		.byte	0x1
+ 1636 04d2 00000000 		.4byte	.LASF46
+ 1637 04d6 01       		.byte	0x1
+ 1638 04d7 0164     		.2byte	0x164
+ 1639 04d9 01       		.byte	0x1
+ 1640 04da 00000000 		.4byte	.LFB19
+ 1641 04de 00000000 		.4byte	.LFE19
+ 1642 04e2 00000000 		.4byte	.LLST11
+ 1643 04e6 01       		.byte	0x1
+ 1644 04e7 00000539 		.4byte	0x539
+ 1645 04eb 2E       		.uleb128 0x2e
+ 1646 04ec 00000000 		.4byte	.LASF33
+ 1647 04f0 01       		.byte	0x1
+ 1648 04f1 0164     		.2byte	0x164
+ 1649 04f3 000000A8 		.4byte	0xa8
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 30
+
+
+ 1650 04f7 00000000 		.4byte	.LLST12
+ 1651 04fb 2C       		.uleb128 0x2c
+ 1652 04fc 000001CA 		.4byte	0x1ca
+ 1653 0500 00000000 		.4byte	.LBB85
+ 1654 0504 00000000 		.4byte	.Ldebug_ranges0+0x80
+ 1655 0508 01       		.byte	0x1
+ 1656 0509 0165     		.2byte	0x165
+ 1657 050b 0000051E 		.4byte	0x51e
+ 1658 050f 1E       		.uleb128 0x1e
+ 1659 0510 00000000 		.4byte	.Ldebug_ranges0+0x80
+ 1660 0514 2D       		.uleb128 0x2d
+ 1661 0515 000001DB 		.4byte	0x1db
+ 1662 0519 02       		.byte	0x2
+ 1663 051a 91       		.byte	0x91
+ 1664 051b 70       		.sleb128 -16
+ 1665 051c 00       		.byte	0
+ 1666 051d 00       		.byte	0
+ 1667 051e 1D       		.uleb128 0x1d
+ 1668 051f 00000221 		.4byte	0x221
+ 1669 0523 00000000 		.4byte	.LBB89
+ 1670 0527 00000000 		.4byte	.Ldebug_ranges0+0x98
+ 1671 052b 01       		.byte	0x1
+ 1672 052c 0165     		.2byte	0x165
+ 1673 052e 24       		.uleb128 0x24
+ 1674 052f 00000232 		.4byte	0x232
+ 1675 0533 00000000 		.4byte	.LLST13
+ 1676 0537 00       		.byte	0
+ 1677 0538 00       		.byte	0
+ 1678 0539 2F       		.uleb128 0x2f
+ 1679 053a 01       		.byte	0x1
+ 1680 053b 00000000 		.4byte	.LASF47
+ 1681 053f 01       		.byte	0x1
+ 1682 0540 016F     		.2byte	0x16f
+ 1683 0542 01       		.byte	0x1
+ 1684 0543 000000A8 		.4byte	0xa8
+ 1685 0547 00000000 		.4byte	.LFB20
+ 1686 054b 00000000 		.4byte	.LFE20
+ 1687 054f 00000000 		.4byte	.LLST14
+ 1688 0553 01       		.byte	0x1
+ 1689 0554 00000596 		.4byte	0x596
+ 1690 0558 2C       		.uleb128 0x2c
+ 1691 0559 000001CA 		.4byte	0x1ca
+ 1692 055d 00000000 		.4byte	.LBB95
+ 1693 0561 00000000 		.4byte	.Ldebug_ranges0+0xb8
+ 1694 0565 01       		.byte	0x1
+ 1695 0566 0170     		.2byte	0x170
+ 1696 0568 0000057B 		.4byte	0x57b
+ 1697 056c 1E       		.uleb128 0x1e
+ 1698 056d 00000000 		.4byte	.Ldebug_ranges0+0xb8
+ 1699 0571 2D       		.uleb128 0x2d
+ 1700 0572 000001DB 		.4byte	0x1db
+ 1701 0576 02       		.byte	0x2
+ 1702 0577 91       		.byte	0x91
+ 1703 0578 70       		.sleb128 -16
+ 1704 0579 00       		.byte	0
+ 1705 057a 00       		.byte	0
+ 1706 057b 1D       		.uleb128 0x1d
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 31
+
+
+ 1707 057c 0000023E 		.4byte	0x23e
+ 1708 0580 00000000 		.4byte	.LBB99
+ 1709 0584 00000000 		.4byte	.Ldebug_ranges0+0xd0
+ 1710 0588 01       		.byte	0x1
+ 1711 0589 0170     		.2byte	0x170
+ 1712 058b 24       		.uleb128 0x24
+ 1713 058c 0000024F 		.4byte	0x24f
+ 1714 0590 00000000 		.4byte	.LLST15
+ 1715 0594 00       		.byte	0
+ 1716 0595 00       		.byte	0
+ 1717 0596 2F       		.uleb128 0x2f
+ 1718 0597 01       		.byte	0x1
+ 1719 0598 00000000 		.4byte	.LASF48
+ 1720 059c 01       		.byte	0x1
+ 1721 059d 017A     		.2byte	0x17a
+ 1722 059f 01       		.byte	0x1
+ 1723 05a0 000000A8 		.4byte	0xa8
+ 1724 05a4 00000000 		.4byte	.LFB21
+ 1725 05a8 00000000 		.4byte	.LFE21
+ 1726 05ac 00000000 		.4byte	.LLST16
+ 1727 05b0 01       		.byte	0x1
+ 1728 05b1 000005F3 		.4byte	0x5f3
+ 1729 05b5 2C       		.uleb128 0x2c
+ 1730 05b6 000001CA 		.4byte	0x1ca
+ 1731 05ba 00000000 		.4byte	.LBB103
+ 1732 05be 00000000 		.4byte	.Ldebug_ranges0+0xe8
+ 1733 05c2 01       		.byte	0x1
+ 1734 05c3 017B     		.2byte	0x17b
+ 1735 05c5 000005D8 		.4byte	0x5d8
+ 1736 05c9 1E       		.uleb128 0x1e
+ 1737 05ca 00000000 		.4byte	.Ldebug_ranges0+0xe8
+ 1738 05ce 2D       		.uleb128 0x2d
+ 1739 05cf 000001DB 		.4byte	0x1db
+ 1740 05d3 02       		.byte	0x2
+ 1741 05d4 91       		.byte	0x91
+ 1742 05d5 70       		.sleb128 -16
+ 1743 05d6 00       		.byte	0
+ 1744 05d7 00       		.byte	0
+ 1745 05d8 1D       		.uleb128 0x1d
+ 1746 05d9 0000025B 		.4byte	0x25b
+ 1747 05dd 00000000 		.4byte	.LBB107
+ 1748 05e1 00000000 		.4byte	.Ldebug_ranges0+0x100
+ 1749 05e5 01       		.byte	0x1
+ 1750 05e6 017B     		.2byte	0x17b
+ 1751 05e8 24       		.uleb128 0x24
+ 1752 05e9 0000026C 		.4byte	0x26c
+ 1753 05ed 00000000 		.4byte	.LLST17
+ 1754 05f1 00       		.byte	0
+ 1755 05f2 00       		.byte	0
+ 1756 05f3 2F       		.uleb128 0x2f
+ 1757 05f4 01       		.byte	0x1
+ 1758 05f5 00000000 		.4byte	.LASF49
+ 1759 05f9 01       		.byte	0x1
+ 1760 05fa 0185     		.2byte	0x185
+ 1761 05fc 01       		.byte	0x1
+ 1762 05fd 000000A8 		.4byte	0xa8
+ 1763 0601 00000000 		.4byte	.LFB22
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 32
+
+
+ 1764 0605 00000000 		.4byte	.LFE22
+ 1765 0609 00000000 		.4byte	.LLST18
+ 1766 060d 01       		.byte	0x1
+ 1767 060e 00000650 		.4byte	0x650
+ 1768 0612 2C       		.uleb128 0x2c
+ 1769 0613 000001CA 		.4byte	0x1ca
+ 1770 0617 00000000 		.4byte	.LBB111
+ 1771 061b 00000000 		.4byte	.Ldebug_ranges0+0x118
+ 1772 061f 01       		.byte	0x1
+ 1773 0620 0186     		.2byte	0x186
+ 1774 0622 00000635 		.4byte	0x635
+ 1775 0626 1E       		.uleb128 0x1e
+ 1776 0627 00000000 		.4byte	.Ldebug_ranges0+0x118
+ 1777 062b 2D       		.uleb128 0x2d
+ 1778 062c 000001DB 		.4byte	0x1db
+ 1779 0630 02       		.byte	0x2
+ 1780 0631 91       		.byte	0x91
+ 1781 0632 70       		.sleb128 -16
+ 1782 0633 00       		.byte	0
+ 1783 0634 00       		.byte	0
+ 1784 0635 1D       		.uleb128 0x1d
+ 1785 0636 00000278 		.4byte	0x278
+ 1786 063a 00000000 		.4byte	.LBB115
+ 1787 063e 00000000 		.4byte	.Ldebug_ranges0+0x130
+ 1788 0642 01       		.byte	0x1
+ 1789 0643 0186     		.2byte	0x186
+ 1790 0645 24       		.uleb128 0x24
+ 1791 0646 00000289 		.4byte	0x289
+ 1792 064a 00000000 		.4byte	.LLST19
+ 1793 064e 00       		.byte	0
+ 1794 064f 00       		.byte	0
+ 1795 0650 2A       		.uleb128 0x2a
+ 1796 0651 01       		.byte	0x1
+ 1797 0652 00000000 		.4byte	.LASF50
+ 1798 0656 01       		.byte	0x1
+ 1799 0657 018F     		.2byte	0x18f
+ 1800 0659 01       		.byte	0x1
+ 1801 065a 00000000 		.4byte	.LFB23
+ 1802 065e 00000000 		.4byte	.LFE23
+ 1803 0662 00000000 		.4byte	.LLST20
+ 1804 0666 01       		.byte	0x1
+ 1805 0667 0000068B 		.4byte	0x68b
+ 1806 066b 1D       		.uleb128 0x1d
+ 1807 066c 000001CA 		.4byte	0x1ca
+ 1808 0670 00000000 		.4byte	.LBB121
+ 1809 0674 00000000 		.4byte	.Ldebug_ranges0+0x150
+ 1810 0678 01       		.byte	0x1
+ 1811 0679 0190     		.2byte	0x190
+ 1812 067b 1E       		.uleb128 0x1e
+ 1813 067c 00000000 		.4byte	.Ldebug_ranges0+0x150
+ 1814 0680 2D       		.uleb128 0x2d
+ 1815 0681 000001DB 		.4byte	0x1db
+ 1816 0685 02       		.byte	0x2
+ 1817 0686 91       		.byte	0x91
+ 1818 0687 70       		.sleb128 -16
+ 1819 0688 00       		.byte	0
+ 1820 0689 00       		.byte	0
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 33
+
+
+ 1821 068a 00       		.byte	0
+ 1822 068b 2A       		.uleb128 0x2a
+ 1823 068c 01       		.byte	0x1
+ 1824 068d 00000000 		.4byte	.LASF51
+ 1825 0691 01       		.byte	0x1
+ 1826 0692 0198     		.2byte	0x198
+ 1827 0694 01       		.byte	0x1
+ 1828 0695 00000000 		.4byte	.LFB24
+ 1829 0699 00000000 		.4byte	.LFE24
+ 1830 069d 00000000 		.4byte	.LLST21
+ 1831 06a1 01       		.byte	0x1
+ 1832 06a2 000006C6 		.4byte	0x6c6
+ 1833 06a6 1D       		.uleb128 0x1d
+ 1834 06a7 000001CA 		.4byte	0x1ca
+ 1835 06ab 00000000 		.4byte	.LBB125
+ 1836 06af 00000000 		.4byte	.Ldebug_ranges0+0x168
+ 1837 06b3 01       		.byte	0x1
+ 1838 06b4 0199     		.2byte	0x199
+ 1839 06b6 1E       		.uleb128 0x1e
+ 1840 06b7 00000000 		.4byte	.Ldebug_ranges0+0x168
+ 1841 06bb 2D       		.uleb128 0x2d
+ 1842 06bc 000001DB 		.4byte	0x1db
+ 1843 06c0 02       		.byte	0x2
+ 1844 06c1 91       		.byte	0x91
+ 1845 06c2 70       		.sleb128 -16
+ 1846 06c3 00       		.byte	0
+ 1847 06c4 00       		.byte	0
+ 1848 06c5 00       		.byte	0
+ 1849 06c6 30       		.uleb128 0x30
+ 1850 06c7 00000295 		.4byte	0x295
+ 1851 06cb 00000000 		.4byte	.LFB25
+ 1852 06cf 00000000 		.4byte	.LFE25
+ 1853 06d3 02       		.byte	0x2
+ 1854 06d4 71       		.byte	0x71
+ 1855 06d5 00       		.sleb128 0
+ 1856 06d6 01       		.byte	0x1
+ 1857 06d7 30       		.uleb128 0x30
+ 1858 06d8 000002A0 		.4byte	0x2a0
+ 1859 06dc 00000000 		.4byte	.LFB26
+ 1860 06e0 00000000 		.4byte	.LFE26
+ 1861 06e4 02       		.byte	0x2
+ 1862 06e5 71       		.byte	0x71
+ 1863 06e6 00       		.sleb128 0
+ 1864 06e7 01       		.byte	0x1
+ 1865 06e8 31       		.uleb128 0x31
+ 1866 06e9 01       		.byte	0x1
+ 1867 06ea 00000000 		.4byte	.LASF52
+ 1868 06ee 01       		.byte	0x1
+ 1869 06ef 01BA     		.2byte	0x1ba
+ 1870 06f1 01       		.byte	0x1
+ 1871 06f2 00000000 		.4byte	.LFB27
+ 1872 06f6 00000000 		.4byte	.LFE27
+ 1873 06fa 00000000 		.4byte	.LLST22
+ 1874 06fe 01       		.byte	0x1
+ 1875 06ff 0000075D 		.4byte	0x75d
+ 1876 0703 2C       		.uleb128 0x2c
+ 1877 0704 000002B5 		.4byte	0x2b5
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 34
+
+
+ 1878 0708 00000000 		.4byte	.LBB129
+ 1879 070c 00000000 		.4byte	.Ldebug_ranges0+0x180
+ 1880 0710 01       		.byte	0x1
+ 1881 0711 0243     		.2byte	0x243
+ 1882 0713 00000741 		.4byte	0x741
+ 1883 0717 32       		.uleb128 0x32
+ 1884 0718 000001A6 		.4byte	0x1a6
+ 1885 071c 00000000 		.4byte	.LBB131
+ 1886 0720 00000000 		.4byte	.Ldebug_ranges0+0x1b8
+ 1887 0724 01       		.byte	0x1
+ 1888 0725 DB       		.byte	0xdb
+ 1889 0726 33       		.uleb128 0x33
+ 1890 0727 000001B8 		.4byte	0x1b8
+ 1891 072b 03E8     		.2byte	0x3e8
+ 1892 072d 34       		.uleb128 0x34
+ 1893 072e 00000000 		.4byte	.LVL32
+ 1894 0732 01       		.byte	0x1
+ 1895 0733 000007C7 		.4byte	0x7c7
+ 1896 0737 26       		.uleb128 0x26
+ 1897 0738 01       		.byte	0x1
+ 1898 0739 53       		.byte	0x53
+ 1899 073a 03       		.byte	0x3
+ 1900 073b 0A       		.byte	0xa
+ 1901 073c 03E8     		.2byte	0x3e8
+ 1902 073e 00       		.byte	0
+ 1903 073f 00       		.byte	0
+ 1904 0740 00       		.byte	0
+ 1905 0741 25       		.uleb128 0x25
+ 1906 0742 00000000 		.4byte	.LVL30
+ 1907 0746 000007E5 		.4byte	0x7e5
+ 1908 074a 26       		.uleb128 0x26
+ 1909 074b 01       		.byte	0x1
+ 1910 074c 55       		.byte	0x55
+ 1911 074d 02       		.byte	0x2
+ 1912 074e 08       		.byte	0x8
+ 1913 074f 30       		.byte	0x30
+ 1914 0750 26       		.uleb128 0x26
+ 1915 0751 01       		.byte	0x1
+ 1916 0752 54       		.byte	0x54
+ 1917 0753 01       		.byte	0x1
+ 1918 0754 30       		.byte	0x30
+ 1919 0755 26       		.uleb128 0x26
+ 1920 0756 01       		.byte	0x1
+ 1921 0757 53       		.byte	0x53
+ 1922 0758 02       		.byte	0x2
+ 1923 0759 8F       		.byte	0x8f
+ 1924 075a 00       		.sleb128 0
+ 1925 075b 00       		.byte	0
+ 1926 075c 00       		.byte	0
+ 1927 075d 35       		.uleb128 0x35
+ 1928 075e 00000157 		.4byte	0x157
+ 1929 0762 0000076D 		.4byte	0x76d
+ 1930 0766 36       		.uleb128 0x36
+ 1931 0767 00000085 		.4byte	0x85
+ 1932 076b 02       		.byte	0x2
+ 1933 076c 00       		.byte	0
+ 1934 076d 37       		.uleb128 0x37
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 35
+
+
+ 1935 076e 00000000 		.4byte	.LASF54
+ 1936 0772 01       		.byte	0x1
+ 1937 0773 3B       		.byte	0x3b
+ 1938 0774 0000075D 		.4byte	0x75d
+ 1939 0778 05       		.byte	0x5
+ 1940 0779 03       		.byte	0x3
+ 1941 077a 00000000 		.4byte	osalTimeOps
+ 1942 077e 37       		.uleb128 0x37
+ 1943 077f 00000000 		.4byte	.LASF55
+ 1944 0783 01       		.byte	0x1
+ 1945 0784 41       		.byte	0x41
+ 1946 0785 000000A8 		.4byte	0xa8
+ 1947 0789 05       		.byte	0x5
+ 1948 078a 03       		.byte	0x3
+ 1949 078b 00000000 		.4byte	osal_ticks_per_sec
+ 1950 078f 37       		.uleb128 0x37
+ 1951 0790 00000000 		.4byte	.LASF56
+ 1952 0794 01       		.byte	0x1
+ 1953 0795 47       		.byte	0x47
+ 1954 0796 000007A0 		.4byte	0x7a0
+ 1955 079a 05       		.byte	0x5
+ 1956 079b 03       		.byte	0x3
+ 1957 079c 00000000 		.4byte	osalsystime
+ 1958 07a0 08       		.uleb128 0x8
+ 1959 07a1 000000BD 		.4byte	0xbd
+ 1960 07a5 37       		.uleb128 0x37
+ 1961 07a6 00000000 		.4byte	.LASF57
+ 1962 07aa 01       		.byte	0x1
+ 1963 07ab 4F       		.byte	0x4f
+ 1964 07ac 000000A8 		.4byte	0xa8
+ 1965 07b0 05       		.byte	0x5
+ 1966 07b1 03       		.byte	0x3
+ 1967 07b2 00000000 		.4byte	osalIsrCnt
+ 1968 07b6 37       		.uleb128 0x37
+ 1969 07b7 00000000 		.4byte	.LASF58
+ 1970 07bb 01       		.byte	0x1
+ 1971 07bc 54       		.byte	0x54
+ 1972 07bd 000000A8 		.4byte	0xa8
+ 1973 07c1 05       		.byte	0x5
+ 1974 07c2 03       		.byte	0x3
+ 1975 07c3 00000000 		.4byte	osalIsExtIntEnable
+ 1976 07c7 38       		.uleb128 0x38
+ 1977 07c8 01       		.byte	0x1
+ 1978 07c9 00000000 		.4byte	.LASF68
+ 1979 07cd 07       		.byte	0x7
+ 1980 07ce 47       		.byte	0x47
+ 1981 07cf 01       		.byte	0x1
+ 1982 07d0 01       		.byte	0x1
+ 1983 07d1 000007DB 		.4byte	0x7db
+ 1984 07d5 0A       		.uleb128 0xa
+ 1985 07d6 000000A8 		.4byte	0xa8
+ 1986 07da 00       		.byte	0
+ 1987 07db 39       		.uleb128 0x39
+ 1988 07dc 01       		.byte	0x1
+ 1989 07dd 00000000 		.4byte	.LASF59
+ 1990 07e1 07       		.byte	0x7
+ 1991 07e2 48       		.byte	0x48
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 36
+
+
+ 1992 07e3 01       		.byte	0x1
+ 1993 07e4 01       		.byte	0x1
+ 1994 07e5 3A       		.uleb128 0x3a
+ 1995 07e6 01       		.byte	0x1
+ 1996 07e7 00000000 		.4byte	.LASF69
+ 1997 07eb 01       		.byte	0x1
+ 1998 07ec 0000008C 		.4byte	0x8c
+ 1999 07f0 01       		.byte	0x1
+ 2000 07f1 01       		.byte	0x1
+ 2001 07f2 0A       		.uleb128 0xa
+ 2002 07f3 0000008C 		.4byte	0x8c
+ 2003 07f7 0A       		.uleb128 0xa
+ 2004 07f8 00000029 		.4byte	0x29
+ 2005 07fc 0A       		.uleb128 0xa
+ 2006 07fd 00000085 		.4byte	0x85
+ 2007 0801 00       		.byte	0
+ 2008 0802 00       		.byte	0
+ 2009              		.section	.debug_abbrev,"",@progbits
+ 2010              	.Ldebug_abbrev0:
+ 2011 0000 01       		.uleb128 0x1
+ 2012 0001 11       		.uleb128 0x11
+ 2013 0002 01       		.byte	0x1
+ 2014 0003 25       		.uleb128 0x25
+ 2015 0004 0E       		.uleb128 0xe
+ 2016 0005 13       		.uleb128 0x13
+ 2017 0006 0B       		.uleb128 0xb
+ 2018 0007 03       		.uleb128 0x3
+ 2019 0008 0E       		.uleb128 0xe
+ 2020 0009 1B       		.uleb128 0x1b
+ 2021 000a 0E       		.uleb128 0xe
+ 2022 000b 55       		.uleb128 0x55
+ 2023 000c 06       		.uleb128 0x6
+ 2024 000d 11       		.uleb128 0x11
+ 2025 000e 01       		.uleb128 0x1
+ 2026 000f 52       		.uleb128 0x52
+ 2027 0010 01       		.uleb128 0x1
+ 2028 0011 10       		.uleb128 0x10
+ 2029 0012 06       		.uleb128 0x6
+ 2030 0013 00       		.byte	0
+ 2031 0014 00       		.byte	0
+ 2032 0015 02       		.uleb128 0x2
+ 2033 0016 24       		.uleb128 0x24
+ 2034 0017 00       		.byte	0
+ 2035 0018 0B       		.uleb128 0xb
+ 2036 0019 0B       		.uleb128 0xb
+ 2037 001a 3E       		.uleb128 0x3e
+ 2038 001b 0B       		.uleb128 0xb
+ 2039 001c 03       		.uleb128 0x3
+ 2040 001d 08       		.uleb128 0x8
+ 2041 001e 00       		.byte	0
+ 2042 001f 00       		.byte	0
+ 2043 0020 03       		.uleb128 0x3
+ 2044 0021 24       		.uleb128 0x24
+ 2045 0022 00       		.byte	0
+ 2046 0023 0B       		.uleb128 0xb
+ 2047 0024 0B       		.uleb128 0xb
+ 2048 0025 3E       		.uleb128 0x3e
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 37
+
+
+ 2049 0026 0B       		.uleb128 0xb
+ 2050 0027 03       		.uleb128 0x3
+ 2051 0028 0E       		.uleb128 0xe
+ 2052 0029 00       		.byte	0
+ 2053 002a 00       		.byte	0
+ 2054 002b 04       		.uleb128 0x4
+ 2055 002c 16       		.uleb128 0x16
+ 2056 002d 00       		.byte	0
+ 2057 002e 03       		.uleb128 0x3
+ 2058 002f 0E       		.uleb128 0xe
+ 2059 0030 3A       		.uleb128 0x3a
+ 2060 0031 0B       		.uleb128 0xb
+ 2061 0032 3B       		.uleb128 0x3b
+ 2062 0033 0B       		.uleb128 0xb
+ 2063 0034 49       		.uleb128 0x49
+ 2064 0035 13       		.uleb128 0x13
+ 2065 0036 00       		.byte	0
+ 2066 0037 00       		.byte	0
+ 2067 0038 05       		.uleb128 0x5
+ 2068 0039 0F       		.uleb128 0xf
+ 2069 003a 00       		.byte	0
+ 2070 003b 0B       		.uleb128 0xb
+ 2071 003c 0B       		.uleb128 0xb
+ 2072 003d 00       		.byte	0
+ 2073 003e 00       		.byte	0
+ 2074 003f 06       		.uleb128 0x6
+ 2075 0040 0F       		.uleb128 0xf
+ 2076 0041 00       		.byte	0
+ 2077 0042 0B       		.uleb128 0xb
+ 2078 0043 0B       		.uleb128 0xb
+ 2079 0044 49       		.uleb128 0x49
+ 2080 0045 13       		.uleb128 0x13
+ 2081 0046 00       		.byte	0
+ 2082 0047 00       		.byte	0
+ 2083 0048 07       		.uleb128 0x7
+ 2084 0049 15       		.uleb128 0x15
+ 2085 004a 00       		.byte	0
+ 2086 004b 27       		.uleb128 0x27
+ 2087 004c 0C       		.uleb128 0xc
+ 2088 004d 00       		.byte	0
+ 2089 004e 00       		.byte	0
+ 2090 004f 08       		.uleb128 0x8
+ 2091 0050 35       		.uleb128 0x35
+ 2092 0051 00       		.byte	0
+ 2093 0052 49       		.uleb128 0x49
+ 2094 0053 13       		.uleb128 0x13
+ 2095 0054 00       		.byte	0
+ 2096 0055 00       		.byte	0
+ 2097 0056 09       		.uleb128 0x9
+ 2098 0057 15       		.uleb128 0x15
+ 2099 0058 01       		.byte	0x1
+ 2100 0059 27       		.uleb128 0x27
+ 2101 005a 0C       		.uleb128 0xc
+ 2102 005b 01       		.uleb128 0x1
+ 2103 005c 13       		.uleb128 0x13
+ 2104 005d 00       		.byte	0
+ 2105 005e 00       		.byte	0
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 38
+
+
+ 2106 005f 0A       		.uleb128 0xa
+ 2107 0060 05       		.uleb128 0x5
+ 2108 0061 00       		.byte	0
+ 2109 0062 49       		.uleb128 0x49
+ 2110 0063 13       		.uleb128 0x13
+ 2111 0064 00       		.byte	0
+ 2112 0065 00       		.byte	0
+ 2113 0066 0B       		.uleb128 0xb
+ 2114 0067 15       		.uleb128 0x15
+ 2115 0068 00       		.byte	0
+ 2116 0069 27       		.uleb128 0x27
+ 2117 006a 0C       		.uleb128 0xc
+ 2118 006b 49       		.uleb128 0x49
+ 2119 006c 13       		.uleb128 0x13
+ 2120 006d 00       		.byte	0
+ 2121 006e 00       		.byte	0
+ 2122 006f 0C       		.uleb128 0xc
+ 2123 0070 13       		.uleb128 0x13
+ 2124 0071 01       		.byte	0x1
+ 2125 0072 03       		.uleb128 0x3
+ 2126 0073 0E       		.uleb128 0xe
+ 2127 0074 0B       		.uleb128 0xb
+ 2128 0075 0B       		.uleb128 0xb
+ 2129 0076 3A       		.uleb128 0x3a
+ 2130 0077 0B       		.uleb128 0xb
+ 2131 0078 3B       		.uleb128 0x3b
+ 2132 0079 0B       		.uleb128 0xb
+ 2133 007a 01       		.uleb128 0x1
+ 2134 007b 13       		.uleb128 0x13
+ 2135 007c 00       		.byte	0
+ 2136 007d 00       		.byte	0
+ 2137 007e 0D       		.uleb128 0xd
+ 2138 007f 0D       		.uleb128 0xd
+ 2139 0080 00       		.byte	0
+ 2140 0081 03       		.uleb128 0x3
+ 2141 0082 0E       		.uleb128 0xe
+ 2142 0083 3A       		.uleb128 0x3a
+ 2143 0084 0B       		.uleb128 0xb
+ 2144 0085 3B       		.uleb128 0x3b
+ 2145 0086 0B       		.uleb128 0xb
+ 2146 0087 49       		.uleb128 0x49
+ 2147 0088 13       		.uleb128 0x13
+ 2148 0089 38       		.uleb128 0x38
+ 2149 008a 0A       		.uleb128 0xa
+ 2150 008b 00       		.byte	0
+ 2151 008c 00       		.byte	0
+ 2152 008d 0E       		.uleb128 0xe
+ 2153 008e 2E       		.uleb128 0x2e
+ 2154 008f 01       		.byte	0x1
+ 2155 0090 03       		.uleb128 0x3
+ 2156 0091 0E       		.uleb128 0xe
+ 2157 0092 3A       		.uleb128 0x3a
+ 2158 0093 0B       		.uleb128 0xb
+ 2159 0094 3B       		.uleb128 0x3b
+ 2160 0095 0B       		.uleb128 0xb
+ 2161 0096 27       		.uleb128 0x27
+ 2162 0097 0C       		.uleb128 0xc
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 39
+
+
+ 2163 0098 49       		.uleb128 0x49
+ 2164 0099 13       		.uleb128 0x13
+ 2165 009a 20       		.uleb128 0x20
+ 2166 009b 0B       		.uleb128 0xb
+ 2167 009c 01       		.uleb128 0x1
+ 2168 009d 13       		.uleb128 0x13
+ 2169 009e 00       		.byte	0
+ 2170 009f 00       		.byte	0
+ 2171 00a0 0F       		.uleb128 0xf
+ 2172 00a1 34       		.uleb128 0x34
+ 2173 00a2 00       		.byte	0
+ 2174 00a3 03       		.uleb128 0x3
+ 2175 00a4 08       		.uleb128 0x8
+ 2176 00a5 3A       		.uleb128 0x3a
+ 2177 00a6 0B       		.uleb128 0xb
+ 2178 00a7 3B       		.uleb128 0x3b
+ 2179 00a8 0B       		.uleb128 0xb
+ 2180 00a9 49       		.uleb128 0x49
+ 2181 00aa 13       		.uleb128 0x13
+ 2182 00ab 00       		.byte	0
+ 2183 00ac 00       		.byte	0
+ 2184 00ad 10       		.uleb128 0x10
+ 2185 00ae 2E       		.uleb128 0x2e
+ 2186 00af 00       		.byte	0
+ 2187 00b0 03       		.uleb128 0x3
+ 2188 00b1 0E       		.uleb128 0xe
+ 2189 00b2 3A       		.uleb128 0x3a
+ 2190 00b3 0B       		.uleb128 0xb
+ 2191 00b4 3B       		.uleb128 0x3b
+ 2192 00b5 05       		.uleb128 0x5
+ 2193 00b6 27       		.uleb128 0x27
+ 2194 00b7 0C       		.uleb128 0xc
+ 2195 00b8 20       		.uleb128 0x20
+ 2196 00b9 0B       		.uleb128 0xb
+ 2197 00ba 00       		.byte	0
+ 2198 00bb 00       		.byte	0
+ 2199 00bc 11       		.uleb128 0x11
+ 2200 00bd 2E       		.uleb128 0x2e
+ 2201 00be 01       		.byte	0x1
+ 2202 00bf 3F       		.uleb128 0x3f
+ 2203 00c0 0C       		.uleb128 0xc
+ 2204 00c1 03       		.uleb128 0x3
+ 2205 00c2 0E       		.uleb128 0xe
+ 2206 00c3 3A       		.uleb128 0x3a
+ 2207 00c4 0B       		.uleb128 0xb
+ 2208 00c5 3B       		.uleb128 0x3b
+ 2209 00c6 0B       		.uleb128 0xb
+ 2210 00c7 27       		.uleb128 0x27
+ 2211 00c8 0C       		.uleb128 0xc
+ 2212 00c9 49       		.uleb128 0x49
+ 2213 00ca 13       		.uleb128 0x13
+ 2214 00cb 20       		.uleb128 0x20
+ 2215 00cc 0B       		.uleb128 0xb
+ 2216 00cd 01       		.uleb128 0x1
+ 2217 00ce 13       		.uleb128 0x13
+ 2218 00cf 00       		.byte	0
+ 2219 00d0 00       		.byte	0
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 40
+
+
+ 2220 00d1 12       		.uleb128 0x12
+ 2221 00d2 05       		.uleb128 0x5
+ 2222 00d3 00       		.byte	0
+ 2223 00d4 03       		.uleb128 0x3
+ 2224 00d5 0E       		.uleb128 0xe
+ 2225 00d6 3A       		.uleb128 0x3a
+ 2226 00d7 0B       		.uleb128 0xb
+ 2227 00d8 3B       		.uleb128 0x3b
+ 2228 00d9 0B       		.uleb128 0xb
+ 2229 00da 49       		.uleb128 0x49
+ 2230 00db 13       		.uleb128 0x13
+ 2231 00dc 00       		.byte	0
+ 2232 00dd 00       		.byte	0
+ 2233 00de 13       		.uleb128 0x13
+ 2234 00df 05       		.uleb128 0x5
+ 2235 00e0 00       		.byte	0
+ 2236 00e1 03       		.uleb128 0x3
+ 2237 00e2 08       		.uleb128 0x8
+ 2238 00e3 3A       		.uleb128 0x3a
+ 2239 00e4 0B       		.uleb128 0xb
+ 2240 00e5 3B       		.uleb128 0x3b
+ 2241 00e6 0B       		.uleb128 0xb
+ 2242 00e7 49       		.uleb128 0x49
+ 2243 00e8 13       		.uleb128 0x13
+ 2244 00e9 00       		.byte	0
+ 2245 00ea 00       		.byte	0
+ 2246 00eb 14       		.uleb128 0x14
+ 2247 00ec 2E       		.uleb128 0x2e
+ 2248 00ed 00       		.byte	0
+ 2249 00ee 3F       		.uleb128 0x3f
+ 2250 00ef 0C       		.uleb128 0xc
+ 2251 00f0 03       		.uleb128 0x3
+ 2252 00f1 0E       		.uleb128 0xe
+ 2253 00f2 3A       		.uleb128 0x3a
+ 2254 00f3 0B       		.uleb128 0xb
+ 2255 00f4 3B       		.uleb128 0x3b
+ 2256 00f5 05       		.uleb128 0x5
+ 2257 00f6 27       		.uleb128 0x27
+ 2258 00f7 0C       		.uleb128 0xc
+ 2259 00f8 20       		.uleb128 0x20
+ 2260 00f9 0B       		.uleb128 0xb
+ 2261 00fa 00       		.byte	0
+ 2262 00fb 00       		.byte	0
+ 2263 00fc 15       		.uleb128 0x15
+ 2264 00fd 2E       		.uleb128 0x2e
+ 2265 00fe 00       		.byte	0
+ 2266 00ff 3F       		.uleb128 0x3f
+ 2267 0100 0C       		.uleb128 0xc
+ 2268 0101 03       		.uleb128 0x3
+ 2269 0102 0E       		.uleb128 0xe
+ 2270 0103 3A       		.uleb128 0x3a
+ 2271 0104 0B       		.uleb128 0xb
+ 2272 0105 3B       		.uleb128 0x3b
+ 2273 0106 0B       		.uleb128 0xb
+ 2274 0107 27       		.uleb128 0x27
+ 2275 0108 0C       		.uleb128 0xc
+ 2276 0109 20       		.uleb128 0x20
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 41
+
+
+ 2277 010a 0B       		.uleb128 0xb
+ 2278 010b 00       		.byte	0
+ 2279 010c 00       		.byte	0
+ 2280 010d 16       		.uleb128 0x16
+ 2281 010e 2E       		.uleb128 0x2e
+ 2282 010f 00       		.byte	0
+ 2283 0110 03       		.uleb128 0x3
+ 2284 0111 0E       		.uleb128 0xe
+ 2285 0112 3A       		.uleb128 0x3a
+ 2286 0113 0B       		.uleb128 0xb
+ 2287 0114 3B       		.uleb128 0x3b
+ 2288 0115 0B       		.uleb128 0xb
+ 2289 0116 27       		.uleb128 0x27
+ 2290 0117 0C       		.uleb128 0xc
+ 2291 0118 20       		.uleb128 0x20
+ 2292 0119 0B       		.uleb128 0xb
+ 2293 011a 00       		.byte	0
+ 2294 011b 00       		.byte	0
+ 2295 011c 17       		.uleb128 0x17
+ 2296 011d 2E       		.uleb128 0x2e
+ 2297 011e 01       		.byte	0x1
+ 2298 011f 03       		.uleb128 0x3
+ 2299 0120 0E       		.uleb128 0xe
+ 2300 0121 3A       		.uleb128 0x3a
+ 2301 0122 0B       		.uleb128 0xb
+ 2302 0123 3B       		.uleb128 0x3b
+ 2303 0124 0B       		.uleb128 0xb
+ 2304 0125 27       		.uleb128 0x27
+ 2305 0126 0C       		.uleb128 0xc
+ 2306 0127 11       		.uleb128 0x11
+ 2307 0128 01       		.uleb128 0x1
+ 2308 0129 12       		.uleb128 0x12
+ 2309 012a 01       		.uleb128 0x1
+ 2310 012b 40       		.uleb128 0x40
+ 2311 012c 0A       		.uleb128 0xa
+ 2312 012d 9742     		.uleb128 0x2117
+ 2313 012f 0C       		.uleb128 0xc
+ 2314 0130 01       		.uleb128 0x1
+ 2315 0131 13       		.uleb128 0x13
+ 2316 0132 00       		.byte	0
+ 2317 0133 00       		.byte	0
+ 2318 0134 18       		.uleb128 0x18
+ 2319 0135 05       		.uleb128 0x5
+ 2320 0136 00       		.byte	0
+ 2321 0137 03       		.uleb128 0x3
+ 2322 0138 0E       		.uleb128 0xe
+ 2323 0139 3A       		.uleb128 0x3a
+ 2324 013a 0B       		.uleb128 0xb
+ 2325 013b 3B       		.uleb128 0x3b
+ 2326 013c 0B       		.uleb128 0xb
+ 2327 013d 49       		.uleb128 0x49
+ 2328 013e 13       		.uleb128 0x13
+ 2329 013f 02       		.uleb128 0x2
+ 2330 0140 06       		.uleb128 0x6
+ 2331 0141 00       		.byte	0
+ 2332 0142 00       		.byte	0
+ 2333 0143 19       		.uleb128 0x19
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 42
+
+
+ 2334 0144 34       		.uleb128 0x34
+ 2335 0145 00       		.byte	0
+ 2336 0146 03       		.uleb128 0x3
+ 2337 0147 0E       		.uleb128 0xe
+ 2338 0148 3A       		.uleb128 0x3a
+ 2339 0149 0B       		.uleb128 0xb
+ 2340 014a 3B       		.uleb128 0x3b
+ 2341 014b 0B       		.uleb128 0xb
+ 2342 014c 49       		.uleb128 0x49
+ 2343 014d 13       		.uleb128 0x13
+ 2344 014e 02       		.uleb128 0x2
+ 2345 014f 06       		.uleb128 0x6
+ 2346 0150 00       		.byte	0
+ 2347 0151 00       		.byte	0
+ 2348 0152 1A       		.uleb128 0x1a
+ 2349 0153 2E       		.uleb128 0x2e
+ 2350 0154 00       		.byte	0
+ 2351 0155 03       		.uleb128 0x3
+ 2352 0156 0E       		.uleb128 0xe
+ 2353 0157 3A       		.uleb128 0x3a
+ 2354 0158 0B       		.uleb128 0xb
+ 2355 0159 3B       		.uleb128 0x3b
+ 2356 015a 0B       		.uleb128 0xb
+ 2357 015b 27       		.uleb128 0x27
+ 2358 015c 0C       		.uleb128 0xc
+ 2359 015d 49       		.uleb128 0x49
+ 2360 015e 13       		.uleb128 0x13
+ 2361 015f 11       		.uleb128 0x11
+ 2362 0160 01       		.uleb128 0x1
+ 2363 0161 12       		.uleb128 0x12
+ 2364 0162 01       		.uleb128 0x1
+ 2365 0163 40       		.uleb128 0x40
+ 2366 0164 0A       		.uleb128 0xa
+ 2367 0165 9742     		.uleb128 0x2117
+ 2368 0167 0C       		.uleb128 0xc
+ 2369 0168 00       		.byte	0
+ 2370 0169 00       		.byte	0
+ 2371 016a 1B       		.uleb128 0x1b
+ 2372 016b 2E       		.uleb128 0x2e
+ 2373 016c 00       		.byte	0
+ 2374 016d 03       		.uleb128 0x3
+ 2375 016e 0E       		.uleb128 0xe
+ 2376 016f 3A       		.uleb128 0x3a
+ 2377 0170 0B       		.uleb128 0xb
+ 2378 0171 3B       		.uleb128 0x3b
+ 2379 0172 05       		.uleb128 0x5
+ 2380 0173 27       		.uleb128 0x27
+ 2381 0174 0C       		.uleb128 0xc
+ 2382 0175 11       		.uleb128 0x11
+ 2383 0176 01       		.uleb128 0x1
+ 2384 0177 12       		.uleb128 0x12
+ 2385 0178 01       		.uleb128 0x1
+ 2386 0179 40       		.uleb128 0x40
+ 2387 017a 0A       		.uleb128 0xa
+ 2388 017b 9742     		.uleb128 0x2117
+ 2389 017d 0C       		.uleb128 0xc
+ 2390 017e 00       		.byte	0
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 43
+
+
+ 2391 017f 00       		.byte	0
+ 2392 0180 1C       		.uleb128 0x1c
+ 2393 0181 2E       		.uleb128 0x2e
+ 2394 0182 01       		.byte	0x1
+ 2395 0183 31       		.uleb128 0x31
+ 2396 0184 13       		.uleb128 0x13
+ 2397 0185 11       		.uleb128 0x11
+ 2398 0186 01       		.uleb128 0x1
+ 2399 0187 12       		.uleb128 0x12
+ 2400 0188 01       		.uleb128 0x1
+ 2401 0189 40       		.uleb128 0x40
+ 2402 018a 0A       		.uleb128 0xa
+ 2403 018b 9742     		.uleb128 0x2117
+ 2404 018d 0C       		.uleb128 0xc
+ 2405 018e 01       		.uleb128 0x1
+ 2406 018f 13       		.uleb128 0x13
+ 2407 0190 00       		.byte	0
+ 2408 0191 00       		.byte	0
+ 2409 0192 1D       		.uleb128 0x1d
+ 2410 0193 1D       		.uleb128 0x1d
+ 2411 0194 01       		.byte	0x1
+ 2412 0195 31       		.uleb128 0x31
+ 2413 0196 13       		.uleb128 0x13
+ 2414 0197 52       		.uleb128 0x52
+ 2415 0198 01       		.uleb128 0x1
+ 2416 0199 55       		.uleb128 0x55
+ 2417 019a 06       		.uleb128 0x6
+ 2418 019b 58       		.uleb128 0x58
+ 2419 019c 0B       		.uleb128 0xb
+ 2420 019d 59       		.uleb128 0x59
+ 2421 019e 05       		.uleb128 0x5
+ 2422 019f 00       		.byte	0
+ 2423 01a0 00       		.byte	0
+ 2424 01a1 1E       		.uleb128 0x1e
+ 2425 01a2 0B       		.uleb128 0xb
+ 2426 01a3 01       		.byte	0x1
+ 2427 01a4 55       		.uleb128 0x55
+ 2428 01a5 06       		.uleb128 0x6
+ 2429 01a6 00       		.byte	0
+ 2430 01a7 00       		.byte	0
+ 2431 01a8 1F       		.uleb128 0x1f
+ 2432 01a9 34       		.uleb128 0x34
+ 2433 01aa 00       		.byte	0
+ 2434 01ab 31       		.uleb128 0x31
+ 2435 01ac 13       		.uleb128 0x13
+ 2436 01ad 00       		.byte	0
+ 2437 01ae 00       		.byte	0
+ 2438 01af 20       		.uleb128 0x20
+ 2439 01b0 1D       		.uleb128 0x1d
+ 2440 01b1 01       		.byte	0x1
+ 2441 01b2 31       		.uleb128 0x31
+ 2442 01b3 13       		.uleb128 0x13
+ 2443 01b4 11       		.uleb128 0x11
+ 2444 01b5 01       		.uleb128 0x1
+ 2445 01b6 12       		.uleb128 0x12
+ 2446 01b7 01       		.uleb128 0x1
+ 2447 01b8 58       		.uleb128 0x58
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 44
+
+
+ 2448 01b9 0B       		.uleb128 0xb
+ 2449 01ba 59       		.uleb128 0x59
+ 2450 01bb 0B       		.uleb128 0xb
+ 2451 01bc 00       		.byte	0
+ 2452 01bd 00       		.byte	0
+ 2453 01be 21       		.uleb128 0x21
+ 2454 01bf 0B       		.uleb128 0xb
+ 2455 01c0 01       		.byte	0x1
+ 2456 01c1 11       		.uleb128 0x11
+ 2457 01c2 01       		.uleb128 0x1
+ 2458 01c3 12       		.uleb128 0x12
+ 2459 01c4 01       		.uleb128 0x1
+ 2460 01c5 00       		.byte	0
+ 2461 01c6 00       		.byte	0
+ 2462 01c7 22       		.uleb128 0x22
+ 2463 01c8 34       		.uleb128 0x34
+ 2464 01c9 00       		.byte	0
+ 2465 01ca 31       		.uleb128 0x31
+ 2466 01cb 13       		.uleb128 0x13
+ 2467 01cc 02       		.uleb128 0x2
+ 2468 01cd 06       		.uleb128 0x6
+ 2469 01ce 00       		.byte	0
+ 2470 01cf 00       		.byte	0
+ 2471 01d0 23       		.uleb128 0x23
+ 2472 01d1 2E       		.uleb128 0x2e
+ 2473 01d2 01       		.byte	0x1
+ 2474 01d3 31       		.uleb128 0x31
+ 2475 01d4 13       		.uleb128 0x13
+ 2476 01d5 11       		.uleb128 0x11
+ 2477 01d6 01       		.uleb128 0x1
+ 2478 01d7 12       		.uleb128 0x12
+ 2479 01d8 01       		.uleb128 0x1
+ 2480 01d9 40       		.uleb128 0x40
+ 2481 01da 06       		.uleb128 0x6
+ 2482 01db 9742     		.uleb128 0x2117
+ 2483 01dd 0C       		.uleb128 0xc
+ 2484 01de 01       		.uleb128 0x1
+ 2485 01df 13       		.uleb128 0x13
+ 2486 01e0 00       		.byte	0
+ 2487 01e1 00       		.byte	0
+ 2488 01e2 24       		.uleb128 0x24
+ 2489 01e3 05       		.uleb128 0x5
+ 2490 01e4 00       		.byte	0
+ 2491 01e5 31       		.uleb128 0x31
+ 2492 01e6 13       		.uleb128 0x13
+ 2493 01e7 02       		.uleb128 0x2
+ 2494 01e8 06       		.uleb128 0x6
+ 2495 01e9 00       		.byte	0
+ 2496 01ea 00       		.byte	0
+ 2497 01eb 25       		.uleb128 0x25
+ 2498 01ec 898201   		.uleb128 0x4109
+ 2499 01ef 01       		.byte	0x1
+ 2500 01f0 11       		.uleb128 0x11
+ 2501 01f1 01       		.uleb128 0x1
+ 2502 01f2 31       		.uleb128 0x31
+ 2503 01f3 13       		.uleb128 0x13
+ 2504 01f4 00       		.byte	0
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 45
+
+
+ 2505 01f5 00       		.byte	0
+ 2506 01f6 26       		.uleb128 0x26
+ 2507 01f7 8A8201   		.uleb128 0x410a
+ 2508 01fa 00       		.byte	0
+ 2509 01fb 02       		.uleb128 0x2
+ 2510 01fc 0A       		.uleb128 0xa
+ 2511 01fd 9142     		.uleb128 0x2111
+ 2512 01ff 0A       		.uleb128 0xa
+ 2513 0200 00       		.byte	0
+ 2514 0201 00       		.byte	0
+ 2515 0202 27       		.uleb128 0x27
+ 2516 0203 898201   		.uleb128 0x4109
+ 2517 0206 00       		.byte	0
+ 2518 0207 11       		.uleb128 0x11
+ 2519 0208 01       		.uleb128 0x1
+ 2520 0209 9542     		.uleb128 0x2115
+ 2521 020b 0C       		.uleb128 0xc
+ 2522 020c 31       		.uleb128 0x31
+ 2523 020d 13       		.uleb128 0x13
+ 2524 020e 00       		.byte	0
+ 2525 020f 00       		.byte	0
+ 2526 0210 28       		.uleb128 0x28
+ 2527 0211 2E       		.uleb128 0x2e
+ 2528 0212 01       		.byte	0x1
+ 2529 0213 3F       		.uleb128 0x3f
+ 2530 0214 0C       		.uleb128 0xc
+ 2531 0215 03       		.uleb128 0x3
+ 2532 0216 0E       		.uleb128 0xe
+ 2533 0217 3A       		.uleb128 0x3a
+ 2534 0218 0B       		.uleb128 0xb
+ 2535 0219 3B       		.uleb128 0x3b
+ 2536 021a 05       		.uleb128 0x5
+ 2537 021b 27       		.uleb128 0x27
+ 2538 021c 0C       		.uleb128 0xc
+ 2539 021d 11       		.uleb128 0x11
+ 2540 021e 01       		.uleb128 0x1
+ 2541 021f 12       		.uleb128 0x12
+ 2542 0220 01       		.uleb128 0x1
+ 2543 0221 40       		.uleb128 0x40
+ 2544 0222 0A       		.uleb128 0xa
+ 2545 0223 9742     		.uleb128 0x2117
+ 2546 0225 0C       		.uleb128 0xc
+ 2547 0226 01       		.uleb128 0x1
+ 2548 0227 13       		.uleb128 0x13
+ 2549 0228 00       		.byte	0
+ 2550 0229 00       		.byte	0
+ 2551 022a 29       		.uleb128 0x29
+ 2552 022b 1D       		.uleb128 0x1d
+ 2553 022c 01       		.byte	0x1
+ 2554 022d 31       		.uleb128 0x31
+ 2555 022e 13       		.uleb128 0x13
+ 2556 022f 11       		.uleb128 0x11
+ 2557 0230 01       		.uleb128 0x1
+ 2558 0231 12       		.uleb128 0x12
+ 2559 0232 01       		.uleb128 0x1
+ 2560 0233 58       		.uleb128 0x58
+ 2561 0234 0B       		.uleb128 0xb
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 46
+
+
+ 2562 0235 59       		.uleb128 0x59
+ 2563 0236 05       		.uleb128 0x5
+ 2564 0237 00       		.byte	0
+ 2565 0238 00       		.byte	0
+ 2566 0239 2A       		.uleb128 0x2a
+ 2567 023a 2E       		.uleb128 0x2e
+ 2568 023b 01       		.byte	0x1
+ 2569 023c 3F       		.uleb128 0x3f
+ 2570 023d 0C       		.uleb128 0xc
+ 2571 023e 03       		.uleb128 0x3
+ 2572 023f 0E       		.uleb128 0xe
+ 2573 0240 3A       		.uleb128 0x3a
+ 2574 0241 0B       		.uleb128 0xb
+ 2575 0242 3B       		.uleb128 0x3b
+ 2576 0243 05       		.uleb128 0x5
+ 2577 0244 27       		.uleb128 0x27
+ 2578 0245 0C       		.uleb128 0xc
+ 2579 0246 11       		.uleb128 0x11
+ 2580 0247 01       		.uleb128 0x1
+ 2581 0248 12       		.uleb128 0x12
+ 2582 0249 01       		.uleb128 0x1
+ 2583 024a 40       		.uleb128 0x40
+ 2584 024b 06       		.uleb128 0x6
+ 2585 024c 9642     		.uleb128 0x2116
+ 2586 024e 0C       		.uleb128 0xc
+ 2587 024f 01       		.uleb128 0x1
+ 2588 0250 13       		.uleb128 0x13
+ 2589 0251 00       		.byte	0
+ 2590 0252 00       		.byte	0
+ 2591 0253 2B       		.uleb128 0x2b
+ 2592 0254 05       		.uleb128 0x5
+ 2593 0255 00       		.byte	0
+ 2594 0256 03       		.uleb128 0x3
+ 2595 0257 08       		.uleb128 0x8
+ 2596 0258 3A       		.uleb128 0x3a
+ 2597 0259 0B       		.uleb128 0xb
+ 2598 025a 3B       		.uleb128 0x3b
+ 2599 025b 05       		.uleb128 0x5
+ 2600 025c 49       		.uleb128 0x49
+ 2601 025d 13       		.uleb128 0x13
+ 2602 025e 02       		.uleb128 0x2
+ 2603 025f 06       		.uleb128 0x6
+ 2604 0260 00       		.byte	0
+ 2605 0261 00       		.byte	0
+ 2606 0262 2C       		.uleb128 0x2c
+ 2607 0263 1D       		.uleb128 0x1d
+ 2608 0264 01       		.byte	0x1
+ 2609 0265 31       		.uleb128 0x31
+ 2610 0266 13       		.uleb128 0x13
+ 2611 0267 52       		.uleb128 0x52
+ 2612 0268 01       		.uleb128 0x1
+ 2613 0269 55       		.uleb128 0x55
+ 2614 026a 06       		.uleb128 0x6
+ 2615 026b 58       		.uleb128 0x58
+ 2616 026c 0B       		.uleb128 0xb
+ 2617 026d 59       		.uleb128 0x59
+ 2618 026e 05       		.uleb128 0x5
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 47
+
+
+ 2619 026f 01       		.uleb128 0x1
+ 2620 0270 13       		.uleb128 0x13
+ 2621 0271 00       		.byte	0
+ 2622 0272 00       		.byte	0
+ 2623 0273 2D       		.uleb128 0x2d
+ 2624 0274 34       		.uleb128 0x34
+ 2625 0275 00       		.byte	0
+ 2626 0276 31       		.uleb128 0x31
+ 2627 0277 13       		.uleb128 0x13
+ 2628 0278 02       		.uleb128 0x2
+ 2629 0279 0A       		.uleb128 0xa
+ 2630 027a 00       		.byte	0
+ 2631 027b 00       		.byte	0
+ 2632 027c 2E       		.uleb128 0x2e
+ 2633 027d 05       		.uleb128 0x5
+ 2634 027e 00       		.byte	0
+ 2635 027f 03       		.uleb128 0x3
+ 2636 0280 0E       		.uleb128 0xe
+ 2637 0281 3A       		.uleb128 0x3a
+ 2638 0282 0B       		.uleb128 0xb
+ 2639 0283 3B       		.uleb128 0x3b
+ 2640 0284 05       		.uleb128 0x5
+ 2641 0285 49       		.uleb128 0x49
+ 2642 0286 13       		.uleb128 0x13
+ 2643 0287 02       		.uleb128 0x2
+ 2644 0288 06       		.uleb128 0x6
+ 2645 0289 00       		.byte	0
+ 2646 028a 00       		.byte	0
+ 2647 028b 2F       		.uleb128 0x2f
+ 2648 028c 2E       		.uleb128 0x2e
+ 2649 028d 01       		.byte	0x1
+ 2650 028e 3F       		.uleb128 0x3f
+ 2651 028f 0C       		.uleb128 0xc
+ 2652 0290 03       		.uleb128 0x3
+ 2653 0291 0E       		.uleb128 0xe
+ 2654 0292 3A       		.uleb128 0x3a
+ 2655 0293 0B       		.uleb128 0xb
+ 2656 0294 3B       		.uleb128 0x3b
+ 2657 0295 05       		.uleb128 0x5
+ 2658 0296 27       		.uleb128 0x27
+ 2659 0297 0C       		.uleb128 0xc
+ 2660 0298 49       		.uleb128 0x49
+ 2661 0299 13       		.uleb128 0x13
+ 2662 029a 11       		.uleb128 0x11
+ 2663 029b 01       		.uleb128 0x1
+ 2664 029c 12       		.uleb128 0x12
+ 2665 029d 01       		.uleb128 0x1
+ 2666 029e 40       		.uleb128 0x40
+ 2667 029f 06       		.uleb128 0x6
+ 2668 02a0 9642     		.uleb128 0x2116
+ 2669 02a2 0C       		.uleb128 0xc
+ 2670 02a3 01       		.uleb128 0x1
+ 2671 02a4 13       		.uleb128 0x13
+ 2672 02a5 00       		.byte	0
+ 2673 02a6 00       		.byte	0
+ 2674 02a7 30       		.uleb128 0x30
+ 2675 02a8 2E       		.uleb128 0x2e
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 48
+
+
+ 2676 02a9 00       		.byte	0
+ 2677 02aa 31       		.uleb128 0x31
+ 2678 02ab 13       		.uleb128 0x13
+ 2679 02ac 11       		.uleb128 0x11
+ 2680 02ad 01       		.uleb128 0x1
+ 2681 02ae 12       		.uleb128 0x12
+ 2682 02af 01       		.uleb128 0x1
+ 2683 02b0 40       		.uleb128 0x40
+ 2684 02b1 0A       		.uleb128 0xa
+ 2685 02b2 9742     		.uleb128 0x2117
+ 2686 02b4 0C       		.uleb128 0xc
+ 2687 02b5 00       		.byte	0
+ 2688 02b6 00       		.byte	0
+ 2689 02b7 31       		.uleb128 0x31
+ 2690 02b8 2E       		.uleb128 0x2e
+ 2691 02b9 01       		.byte	0x1
+ 2692 02ba 3F       		.uleb128 0x3f
+ 2693 02bb 0C       		.uleb128 0xc
+ 2694 02bc 03       		.uleb128 0x3
+ 2695 02bd 0E       		.uleb128 0xe
+ 2696 02be 3A       		.uleb128 0x3a
+ 2697 02bf 0B       		.uleb128 0xb
+ 2698 02c0 3B       		.uleb128 0x3b
+ 2699 02c1 05       		.uleb128 0x5
+ 2700 02c2 27       		.uleb128 0x27
+ 2701 02c3 0C       		.uleb128 0xc
+ 2702 02c4 11       		.uleb128 0x11
+ 2703 02c5 01       		.uleb128 0x1
+ 2704 02c6 12       		.uleb128 0x12
+ 2705 02c7 01       		.uleb128 0x1
+ 2706 02c8 40       		.uleb128 0x40
+ 2707 02c9 06       		.uleb128 0x6
+ 2708 02ca 9742     		.uleb128 0x2117
+ 2709 02cc 0C       		.uleb128 0xc
+ 2710 02cd 01       		.uleb128 0x1
+ 2711 02ce 13       		.uleb128 0x13
+ 2712 02cf 00       		.byte	0
+ 2713 02d0 00       		.byte	0
+ 2714 02d1 32       		.uleb128 0x32
+ 2715 02d2 1D       		.uleb128 0x1d
+ 2716 02d3 01       		.byte	0x1
+ 2717 02d4 31       		.uleb128 0x31
+ 2718 02d5 13       		.uleb128 0x13
+ 2719 02d6 52       		.uleb128 0x52
+ 2720 02d7 01       		.uleb128 0x1
+ 2721 02d8 55       		.uleb128 0x55
+ 2722 02d9 06       		.uleb128 0x6
+ 2723 02da 58       		.uleb128 0x58
+ 2724 02db 0B       		.uleb128 0xb
+ 2725 02dc 59       		.uleb128 0x59
+ 2726 02dd 0B       		.uleb128 0xb
+ 2727 02de 00       		.byte	0
+ 2728 02df 00       		.byte	0
+ 2729 02e0 33       		.uleb128 0x33
+ 2730 02e1 05       		.uleb128 0x5
+ 2731 02e2 00       		.byte	0
+ 2732 02e3 31       		.uleb128 0x31
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 49
+
+
+ 2733 02e4 13       		.uleb128 0x13
+ 2734 02e5 1C       		.uleb128 0x1c
+ 2735 02e6 05       		.uleb128 0x5
+ 2736 02e7 00       		.byte	0
+ 2737 02e8 00       		.byte	0
+ 2738 02e9 34       		.uleb128 0x34
+ 2739 02ea 898201   		.uleb128 0x4109
+ 2740 02ed 01       		.byte	0x1
+ 2741 02ee 11       		.uleb128 0x11
+ 2742 02ef 01       		.uleb128 0x1
+ 2743 02f0 9542     		.uleb128 0x2115
+ 2744 02f2 0C       		.uleb128 0xc
+ 2745 02f3 31       		.uleb128 0x31
+ 2746 02f4 13       		.uleb128 0x13
+ 2747 02f5 00       		.byte	0
+ 2748 02f6 00       		.byte	0
+ 2749 02f7 35       		.uleb128 0x35
+ 2750 02f8 01       		.uleb128 0x1
+ 2751 02f9 01       		.byte	0x1
+ 2752 02fa 49       		.uleb128 0x49
+ 2753 02fb 13       		.uleb128 0x13
+ 2754 02fc 01       		.uleb128 0x1
+ 2755 02fd 13       		.uleb128 0x13
+ 2756 02fe 00       		.byte	0
+ 2757 02ff 00       		.byte	0
+ 2758 0300 36       		.uleb128 0x36
+ 2759 0301 21       		.uleb128 0x21
+ 2760 0302 00       		.byte	0
+ 2761 0303 49       		.uleb128 0x49
+ 2762 0304 13       		.uleb128 0x13
+ 2763 0305 2F       		.uleb128 0x2f
+ 2764 0306 0B       		.uleb128 0xb
+ 2765 0307 00       		.byte	0
+ 2766 0308 00       		.byte	0
+ 2767 0309 37       		.uleb128 0x37
+ 2768 030a 34       		.uleb128 0x34
+ 2769 030b 00       		.byte	0
+ 2770 030c 03       		.uleb128 0x3
+ 2771 030d 0E       		.uleb128 0xe
+ 2772 030e 3A       		.uleb128 0x3a
+ 2773 030f 0B       		.uleb128 0xb
+ 2774 0310 3B       		.uleb128 0x3b
+ 2775 0311 0B       		.uleb128 0xb
+ 2776 0312 49       		.uleb128 0x49
+ 2777 0313 13       		.uleb128 0x13
+ 2778 0314 02       		.uleb128 0x2
+ 2779 0315 0A       		.uleb128 0xa
+ 2780 0316 00       		.byte	0
+ 2781 0317 00       		.byte	0
+ 2782 0318 38       		.uleb128 0x38
+ 2783 0319 2E       		.uleb128 0x2e
+ 2784 031a 01       		.byte	0x1
+ 2785 031b 3F       		.uleb128 0x3f
+ 2786 031c 0C       		.uleb128 0xc
+ 2787 031d 03       		.uleb128 0x3
+ 2788 031e 0E       		.uleb128 0xe
+ 2789 031f 3A       		.uleb128 0x3a
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 50
+
+
+ 2790 0320 0B       		.uleb128 0xb
+ 2791 0321 3B       		.uleb128 0x3b
+ 2792 0322 0B       		.uleb128 0xb
+ 2793 0323 27       		.uleb128 0x27
+ 2794 0324 0C       		.uleb128 0xc
+ 2795 0325 3C       		.uleb128 0x3c
+ 2796 0326 0C       		.uleb128 0xc
+ 2797 0327 01       		.uleb128 0x1
+ 2798 0328 13       		.uleb128 0x13
+ 2799 0329 00       		.byte	0
+ 2800 032a 00       		.byte	0
+ 2801 032b 39       		.uleb128 0x39
+ 2802 032c 2E       		.uleb128 0x2e
+ 2803 032d 00       		.byte	0
+ 2804 032e 3F       		.uleb128 0x3f
+ 2805 032f 0C       		.uleb128 0xc
+ 2806 0330 03       		.uleb128 0x3
+ 2807 0331 0E       		.uleb128 0xe
+ 2808 0332 3A       		.uleb128 0x3a
+ 2809 0333 0B       		.uleb128 0xb
+ 2810 0334 3B       		.uleb128 0x3b
+ 2811 0335 0B       		.uleb128 0xb
+ 2812 0336 27       		.uleb128 0x27
+ 2813 0337 0C       		.uleb128 0xc
+ 2814 0338 3C       		.uleb128 0x3c
+ 2815 0339 0C       		.uleb128 0xc
+ 2816 033a 00       		.byte	0
+ 2817 033b 00       		.byte	0
+ 2818 033c 3A       		.uleb128 0x3a
+ 2819 033d 2E       		.uleb128 0x2e
+ 2820 033e 01       		.byte	0x1
+ 2821 033f 3F       		.uleb128 0x3f
+ 2822 0340 0C       		.uleb128 0xc
+ 2823 0341 03       		.uleb128 0x3
+ 2824 0342 0E       		.uleb128 0xe
+ 2825 0343 27       		.uleb128 0x27
+ 2826 0344 0C       		.uleb128 0xc
+ 2827 0345 49       		.uleb128 0x49
+ 2828 0346 13       		.uleb128 0x13
+ 2829 0347 34       		.uleb128 0x34
+ 2830 0348 0C       		.uleb128 0xc
+ 2831 0349 3C       		.uleb128 0x3c
+ 2832 034a 0C       		.uleb128 0xc
+ 2833 034b 00       		.byte	0
+ 2834 034c 00       		.byte	0
+ 2835 034d 00       		.byte	0
+ 2836              		.section	.debug_loc,"",@progbits
+ 2837              	.Ldebug_loc0:
+ 2838              	.LLST0:
+ 2839 0000 00000000 		.4byte	.LVL0
+ 2840 0004 00000000 		.4byte	.LVL2
+ 2841 0008 0001     		.2byte	0x1
+ 2842 000a 53       		.byte	0x53
+ 2843 000b 00000000 		.4byte	.LVL2
+ 2844 000f 00000000 		.4byte	.LFE12
+ 2845 0013 0004     		.2byte	0x4
+ 2846 0015 F3       		.byte	0xf3
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 51
+
+
+ 2847 0016 01       		.uleb128 0x1
+ 2848 0017 53       		.byte	0x53
+ 2849 0018 9F       		.byte	0x9f
+ 2850 0019 00000000 		.4byte	0
+ 2851 001d 00000000 		.4byte	0
+ 2852              	.LLST1:
+ 2853 0021 00000000 		.4byte	.LVL1
+ 2854 0025 00000000 		.4byte	.LVL2
+ 2855 0029 0001     		.2byte	0x1
+ 2856 002b 57       		.byte	0x57
+ 2857 002c 00000000 		.4byte	0
+ 2858 0030 00000000 		.4byte	0
+ 2859              	.LLST2:
+ 2860 0034 00000000 		.4byte	.LVL3
+ 2861 0038 00000000 		.4byte	.LVL4
+ 2862 003c 0002     		.2byte	0x2
+ 2863 003e 30       		.byte	0x30
+ 2864 003f 9F       		.byte	0x9f
+ 2865 0040 00000000 		.4byte	.LVL4
+ 2866 0044 00000000 		.4byte	.LVL5
+ 2867 0048 0001     		.2byte	0x1
+ 2868 004a 57       		.byte	0x57
+ 2869 004b 00000000 		.4byte	0
+ 2870 004f 00000000 		.4byte	0
+ 2871              	.LLST3:
+ 2872 0053 00000000 		.4byte	.LFB3
+ 2873 0057 00000000 		.4byte	.LCFI0
+ 2874 005b 0002     		.2byte	0x2
+ 2875 005d 71       		.byte	0x71
+ 2876 005e 00       		.sleb128 0
+ 2877 005f 00000000 		.4byte	.LCFI0
+ 2878 0063 00000000 		.4byte	.LCFI1
+ 2879 0067 0002     		.2byte	0x2
+ 2880 0069 71       		.byte	0x71
+ 2881 006a 08       		.sleb128 8
+ 2882 006b 00000000 		.4byte	.LCFI1
+ 2883 006f 00000000 		.4byte	.LFE3
+ 2884 0073 0002     		.2byte	0x2
+ 2885 0075 71       		.byte	0x71
+ 2886 0076 00       		.sleb128 0
+ 2887 0077 00000000 		.4byte	0
+ 2888 007b 00000000 		.4byte	0
+ 2889              	.LLST4:
+ 2890 007f 00000000 		.4byte	.LVL6
+ 2891 0083 00000000 		.4byte	.LVL7-1
+ 2892 0087 0001     		.2byte	0x1
+ 2893 0089 53       		.byte	0x53
+ 2894 008a 00000000 		.4byte	.LVL7-1
+ 2895 008e 00000000 		.4byte	.LFE3
+ 2896 0092 0004     		.2byte	0x4
+ 2897 0094 F3       		.byte	0xf3
+ 2898 0095 01       		.uleb128 0x1
+ 2899 0096 53       		.byte	0x53
+ 2900 0097 9F       		.byte	0x9f
+ 2901 0098 00000000 		.4byte	0
+ 2902 009c 00000000 		.4byte	0
+ 2903              	.LLST5:
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 52
+
+
+ 2904 00a0 00000000 		.4byte	.LFB17
+ 2905 00a4 00000000 		.4byte	.LCFI2
+ 2906 00a8 0002     		.2byte	0x2
+ 2907 00aa 71       		.byte	0x71
+ 2908 00ab 00       		.sleb128 0
+ 2909 00ac 00000000 		.4byte	.LCFI2
+ 2910 00b0 00000000 		.4byte	.LCFI3
+ 2911 00b4 0002     		.2byte	0x2
+ 2912 00b6 71       		.byte	0x71
+ 2913 00b7 18       		.sleb128 24
+ 2914 00b8 00000000 		.4byte	.LCFI3
+ 2915 00bc 00000000 		.4byte	.LFE17
+ 2916 00c0 0002     		.2byte	0x2
+ 2917 00c2 71       		.byte	0x71
+ 2918 00c3 00       		.sleb128 0
+ 2919 00c4 00000000 		.4byte	0
+ 2920 00c8 00000000 		.4byte	0
+ 2921              	.LLST6:
+ 2922 00cc 00000000 		.4byte	.LVL10
+ 2923 00d0 00000000 		.4byte	.LVL12
+ 2924 00d4 0001     		.2byte	0x1
+ 2925 00d6 53       		.byte	0x53
+ 2926 00d7 00000000 		.4byte	.LVL12
+ 2927 00db 00000000 		.4byte	.LFE17
+ 2928 00df 0004     		.2byte	0x4
+ 2929 00e1 F3       		.byte	0xf3
+ 2930 00e2 01       		.uleb128 0x1
+ 2931 00e3 53       		.byte	0x53
+ 2932 00e4 9F       		.byte	0x9f
+ 2933 00e5 00000000 		.4byte	0
+ 2934 00e9 00000000 		.4byte	0
+ 2935              	.LLST7:
+ 2936 00ed 00000000 		.4byte	.LVL11
+ 2937 00f1 00000000 		.4byte	.LVL12
+ 2938 00f5 0001     		.2byte	0x1
+ 2939 00f7 53       		.byte	0x53
+ 2940 00f8 00000000 		.4byte	.LVL12
+ 2941 00fc 00000000 		.4byte	.LFE17
+ 2942 0100 0004     		.2byte	0x4
+ 2943 0102 F3       		.byte	0xf3
+ 2944 0103 01       		.uleb128 0x1
+ 2945 0104 53       		.byte	0x53
+ 2946 0105 9F       		.byte	0x9f
+ 2947 0106 00000000 		.4byte	0
+ 2948 010a 00000000 		.4byte	0
+ 2949              	.LLST8:
+ 2950 010e 00000000 		.4byte	.LFB18
+ 2951 0112 00000000 		.4byte	.LCFI4
+ 2952 0116 0002     		.2byte	0x2
+ 2953 0118 71       		.byte	0x71
+ 2954 0119 00       		.sleb128 0
+ 2955 011a 00000000 		.4byte	.LCFI4
+ 2956 011e 00000000 		.4byte	.LCFI5
+ 2957 0122 0002     		.2byte	0x2
+ 2958 0124 71       		.byte	0x71
+ 2959 0125 18       		.sleb128 24
+ 2960 0126 00000000 		.4byte	.LCFI5
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 53
+
+
+ 2961 012a 00000000 		.4byte	.LFE18
+ 2962 012e 0002     		.2byte	0x2
+ 2963 0130 71       		.byte	0x71
+ 2964 0131 00       		.sleb128 0
+ 2965 0132 00000000 		.4byte	0
+ 2966 0136 00000000 		.4byte	0
+ 2967              	.LLST9:
+ 2968 013a 00000000 		.4byte	.LVL14
+ 2969 013e 00000000 		.4byte	.LVL16
+ 2970 0142 0001     		.2byte	0x1
+ 2971 0144 53       		.byte	0x53
+ 2972 0145 00000000 		.4byte	.LVL16
+ 2973 0149 00000000 		.4byte	.LFE18
+ 2974 014d 0004     		.2byte	0x4
+ 2975 014f F3       		.byte	0xf3
+ 2976 0150 01       		.uleb128 0x1
+ 2977 0151 53       		.byte	0x53
+ 2978 0152 9F       		.byte	0x9f
+ 2979 0153 00000000 		.4byte	0
+ 2980 0157 00000000 		.4byte	0
+ 2981              	.LLST10:
+ 2982 015b 00000000 		.4byte	.LVL15
+ 2983 015f 00000000 		.4byte	.LVL16
+ 2984 0163 0001     		.2byte	0x1
+ 2985 0165 53       		.byte	0x53
+ 2986 0166 00000000 		.4byte	.LVL16
+ 2987 016a 00000000 		.4byte	.LFE18
+ 2988 016e 0004     		.2byte	0x4
+ 2989 0170 F3       		.byte	0xf3
+ 2990 0171 01       		.uleb128 0x1
+ 2991 0172 53       		.byte	0x53
+ 2992 0173 9F       		.byte	0x9f
+ 2993 0174 00000000 		.4byte	0
+ 2994 0178 00000000 		.4byte	0
+ 2995              	.LLST11:
+ 2996 017c 00000000 		.4byte	.LFB19
+ 2997 0180 00000000 		.4byte	.LCFI6
+ 2998 0184 0002     		.2byte	0x2
+ 2999 0186 71       		.byte	0x71
+ 3000 0187 00       		.sleb128 0
+ 3001 0188 00000000 		.4byte	.LCFI6
+ 3002 018c 00000000 		.4byte	.LCFI7
+ 3003 0190 0002     		.2byte	0x2
+ 3004 0192 71       		.byte	0x71
+ 3005 0193 18       		.sleb128 24
+ 3006 0194 00000000 		.4byte	.LCFI7
+ 3007 0198 00000000 		.4byte	.LFE19
+ 3008 019c 0002     		.2byte	0x2
+ 3009 019e 71       		.byte	0x71
+ 3010 019f 00       		.sleb128 0
+ 3011 01a0 00000000 		.4byte	0
+ 3012 01a4 00000000 		.4byte	0
+ 3013              	.LLST12:
+ 3014 01a8 00000000 		.4byte	.LVL18
+ 3015 01ac 00000000 		.4byte	.LVL20
+ 3016 01b0 0001     		.2byte	0x1
+ 3017 01b2 53       		.byte	0x53
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 54
+
+
+ 3018 01b3 00000000 		.4byte	.LVL20
+ 3019 01b7 00000000 		.4byte	.LFE19
+ 3020 01bb 0004     		.2byte	0x4
+ 3021 01bd F3       		.byte	0xf3
+ 3022 01be 01       		.uleb128 0x1
+ 3023 01bf 53       		.byte	0x53
+ 3024 01c0 9F       		.byte	0x9f
+ 3025 01c1 00000000 		.4byte	0
+ 3026 01c5 00000000 		.4byte	0
+ 3027              	.LLST13:
+ 3028 01c9 00000000 		.4byte	.LVL19
+ 3029 01cd 00000000 		.4byte	.LVL20
+ 3030 01d1 0001     		.2byte	0x1
+ 3031 01d3 53       		.byte	0x53
+ 3032 01d4 00000000 		.4byte	.LVL20
+ 3033 01d8 00000000 		.4byte	.LFE19
+ 3034 01dc 0004     		.2byte	0x4
+ 3035 01de F3       		.byte	0xf3
+ 3036 01df 01       		.uleb128 0x1
+ 3037 01e0 53       		.byte	0x53
+ 3038 01e1 9F       		.byte	0x9f
+ 3039 01e2 00000000 		.4byte	0
+ 3040 01e6 00000000 		.4byte	0
+ 3041              	.LLST14:
+ 3042 01ea 00000000 		.4byte	.LFB20
+ 3043 01ee 00000000 		.4byte	.LCFI8
+ 3044 01f2 0002     		.2byte	0x2
+ 3045 01f4 71       		.byte	0x71
+ 3046 01f5 00       		.sleb128 0
+ 3047 01f6 00000000 		.4byte	.LCFI8
+ 3048 01fa 00000000 		.4byte	.LCFI9
+ 3049 01fe 0002     		.2byte	0x2
+ 3050 0200 71       		.byte	0x71
+ 3051 0201 18       		.sleb128 24
+ 3052 0202 00000000 		.4byte	.LCFI9
+ 3053 0206 00000000 		.4byte	.LFE20
+ 3054 020a 0002     		.2byte	0x2
+ 3055 020c 71       		.byte	0x71
+ 3056 020d 00       		.sleb128 0
+ 3057 020e 00000000 		.4byte	0
+ 3058 0212 00000000 		.4byte	0
+ 3059              	.LLST15:
+ 3060 0216 00000000 		.4byte	.LVL22
+ 3061 021a 00000000 		.4byte	.LVL23
+ 3062 021e 0001     		.2byte	0x1
+ 3063 0220 53       		.byte	0x53
+ 3064 0221 00000000 		.4byte	0
+ 3065 0225 00000000 		.4byte	0
+ 3066              	.LLST16:
+ 3067 0229 00000000 		.4byte	.LFB21
+ 3068 022d 00000000 		.4byte	.LCFI10
+ 3069 0231 0002     		.2byte	0x2
+ 3070 0233 71       		.byte	0x71
+ 3071 0234 00       		.sleb128 0
+ 3072 0235 00000000 		.4byte	.LCFI10
+ 3073 0239 00000000 		.4byte	.LCFI11
+ 3074 023d 0002     		.2byte	0x2
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 55
+
+
+ 3075 023f 71       		.byte	0x71
+ 3076 0240 18       		.sleb128 24
+ 3077 0241 00000000 		.4byte	.LCFI11
+ 3078 0245 00000000 		.4byte	.LFE21
+ 3079 0249 0002     		.2byte	0x2
+ 3080 024b 71       		.byte	0x71
+ 3081 024c 00       		.sleb128 0
+ 3082 024d 00000000 		.4byte	0
+ 3083 0251 00000000 		.4byte	0
+ 3084              	.LLST17:
+ 3085 0255 00000000 		.4byte	.LVL24
+ 3086 0259 00000000 		.4byte	.LVL25
+ 3087 025d 0001     		.2byte	0x1
+ 3088 025f 53       		.byte	0x53
+ 3089 0260 00000000 		.4byte	0
+ 3090 0264 00000000 		.4byte	0
+ 3091              	.LLST18:
+ 3092 0268 00000000 		.4byte	.LFB22
+ 3093 026c 00000000 		.4byte	.LCFI12
+ 3094 0270 0002     		.2byte	0x2
+ 3095 0272 71       		.byte	0x71
+ 3096 0273 00       		.sleb128 0
+ 3097 0274 00000000 		.4byte	.LCFI12
+ 3098 0278 00000000 		.4byte	.LCFI13
+ 3099 027c 0002     		.2byte	0x2
+ 3100 027e 71       		.byte	0x71
+ 3101 027f 18       		.sleb128 24
+ 3102 0280 00000000 		.4byte	.LCFI13
+ 3103 0284 00000000 		.4byte	.LFE22
+ 3104 0288 0002     		.2byte	0x2
+ 3105 028a 71       		.byte	0x71
+ 3106 028b 00       		.sleb128 0
+ 3107 028c 00000000 		.4byte	0
+ 3108 0290 00000000 		.4byte	0
+ 3109              	.LLST19:
+ 3110 0294 00000000 		.4byte	.LVL26
+ 3111 0298 00000000 		.4byte	.LVL27
+ 3112 029c 0001     		.2byte	0x1
+ 3113 029e 53       		.byte	0x53
+ 3114 029f 00000000 		.4byte	0
+ 3115 02a3 00000000 		.4byte	0
+ 3116              	.LLST20:
+ 3117 02a7 00000000 		.4byte	.LFB23
+ 3118 02ab 00000000 		.4byte	.LCFI14
+ 3119 02af 0002     		.2byte	0x2
+ 3120 02b1 71       		.byte	0x71
+ 3121 02b2 00       		.sleb128 0
+ 3122 02b3 00000000 		.4byte	.LCFI14
+ 3123 02b7 00000000 		.4byte	.LCFI15
+ 3124 02bb 0002     		.2byte	0x2
+ 3125 02bd 71       		.byte	0x71
+ 3126 02be 18       		.sleb128 24
+ 3127 02bf 00000000 		.4byte	.LCFI15
+ 3128 02c3 00000000 		.4byte	.LFE23
+ 3129 02c7 0002     		.2byte	0x2
+ 3130 02c9 71       		.byte	0x71
+ 3131 02ca 00       		.sleb128 0
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 56
+
+
+ 3132 02cb 00000000 		.4byte	0
+ 3133 02cf 00000000 		.4byte	0
+ 3134              	.LLST21:
+ 3135 02d3 00000000 		.4byte	.LFB24
+ 3136 02d7 00000000 		.4byte	.LCFI16
+ 3137 02db 0002     		.2byte	0x2
+ 3138 02dd 71       		.byte	0x71
+ 3139 02de 00       		.sleb128 0
+ 3140 02df 00000000 		.4byte	.LCFI16
+ 3141 02e3 00000000 		.4byte	.LCFI17
+ 3142 02e7 0002     		.2byte	0x2
+ 3143 02e9 71       		.byte	0x71
+ 3144 02ea 18       		.sleb128 24
+ 3145 02eb 00000000 		.4byte	.LCFI17
+ 3146 02ef 00000000 		.4byte	.LFE24
+ 3147 02f3 0002     		.2byte	0x2
+ 3148 02f5 71       		.byte	0x71
+ 3149 02f6 00       		.sleb128 0
+ 3150 02f7 00000000 		.4byte	0
+ 3151 02fb 00000000 		.4byte	0
+ 3152              	.LLST22:
+ 3153 02ff 00000000 		.4byte	.LFB27
+ 3154 0303 00000000 		.4byte	.LCFI18
+ 3155 0307 0002     		.2byte	0x2
+ 3156 0309 71       		.byte	0x71
+ 3157 030a 00       		.sleb128 0
+ 3158 030b 00000000 		.4byte	.LCFI18
+ 3159 030f 00000000 		.4byte	.LCFI19
+ 3160 0313 0002     		.2byte	0x2
+ 3161 0315 71       		.byte	0x71
+ 3162 0316 10       		.sleb128 16
+ 3163 0317 00000000 		.4byte	.LCFI19
+ 3164 031b 00000000 		.4byte	.LFE27
+ 3165 031f 0002     		.2byte	0x2
+ 3166 0321 71       		.byte	0x71
+ 3167 0322 00       		.sleb128 0
+ 3168 0323 00000000 		.4byte	0
+ 3169 0327 00000000 		.4byte	0
+ 3170              		.section	.debug_aranges,"",@progbits
+ 3171 0000 000000A4 		.4byte	0xa4
+ 3172 0004 0002     		.2byte	0x2
+ 3173 0006 00000000 		.4byte	.Ldebug_info0
+ 3174 000a 04       		.byte	0x4
+ 3175 000b 00       		.byte	0
+ 3176 000c 0000     		.2byte	0
+ 3177 000e 0000     		.2byte	0
+ 3178 0010 00000000 		.4byte	.LFB12
+ 3179 0014 00000018 		.4byte	.LFE12-.LFB12
+ 3180 0018 00000000 		.4byte	.LFB13
+ 3181 001c 0000000A 		.4byte	.LFE13-.LFB13
+ 3182 0020 00000000 		.4byte	.LFB15
+ 3183 0024 0000002A 		.4byte	.LFE15-.LFB15
+ 3184 0028 00000000 		.4byte	.LFB14
+ 3185 002c 00000032 		.4byte	.LFE14-.LFB14
+ 3186 0030 00000000 		.4byte	.LFB3
+ 3187 0034 00000024 		.4byte	.LFE3-.LFB3
+ 3188 0038 00000000 		.4byte	.LFB4
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 57
+
+
+ 3189 003c 00000004 		.4byte	.LFE4-.LFB4
+ 3190 0040 00000000 		.4byte	.LFB16
+ 3191 0044 00000012 		.4byte	.LFE16-.LFB16
+ 3192 0048 00000000 		.4byte	.LFB17
+ 3193 004c 00000042 		.4byte	.LFE17-.LFB17
+ 3194 0050 00000000 		.4byte	.LFB18
+ 3195 0054 00000060 		.4byte	.LFE18-.LFB18
+ 3196 0058 00000000 		.4byte	.LFB19
+ 3197 005c 00000060 		.4byte	.LFE19-.LFB19
+ 3198 0060 00000000 		.4byte	.LFB20
+ 3199 0064 00000046 		.4byte	.LFE20-.LFB20
+ 3200 0068 00000000 		.4byte	.LFB21
+ 3201 006c 0000004A 		.4byte	.LFE21-.LFB21
+ 3202 0070 00000000 		.4byte	.LFB22
+ 3203 0074 00000050 		.4byte	.LFE22-.LFB22
+ 3204 0078 00000000 		.4byte	.LFB23
+ 3205 007c 0000003A 		.4byte	.LFE23-.LFB23
+ 3206 0080 00000000 		.4byte	.LFB24
+ 3207 0084 0000003A 		.4byte	.LFE24-.LFB24
+ 3208 0088 00000000 		.4byte	.LFB25
+ 3209 008c 00000002 		.4byte	.LFE25-.LFB25
+ 3210 0090 00000000 		.4byte	.LFB26
+ 3211 0094 00000002 		.4byte	.LFE26-.LFB26
+ 3212 0098 00000000 		.4byte	.LFB27
+ 3213 009c 00000066 		.4byte	.LFE27-.LFB27
+ 3214 00a0 00000000 		.4byte	0
+ 3215 00a4 00000000 		.4byte	0
+ 3216              		.section	.debug_ranges,"",@progbits
+ 3217              	.Ldebug_ranges0:
+ 3218 0000 00000000 		.4byte	.LBB59
+ 3219 0004 00000000 		.4byte	.LBE59
+ 3220 0008 00000000 		.4byte	.LBB64
+ 3221 000c 00000000 		.4byte	.LBE64
+ 3222 0010 00000000 		.4byte	0
+ 3223 0014 00000000 		.4byte	0
+ 3224 0018 00000000 		.4byte	.LBB67
+ 3225 001c 00000000 		.4byte	.LBE67
+ 3226 0020 00000000 		.4byte	.LBB70
+ 3227 0024 00000000 		.4byte	.LBE70
+ 3228 0028 00000000 		.4byte	0
+ 3229 002c 00000000 		.4byte	0
+ 3230 0030 00000000 		.4byte	.LBB71
+ 3231 0034 00000000 		.4byte	.LBE71
+ 3232 0038 00000000 		.4byte	.LBB74
+ 3233 003c 00000000 		.4byte	.LBE74
+ 3234 0040 00000000 		.4byte	0
+ 3235 0044 00000000 		.4byte	0
+ 3236 0048 00000000 		.4byte	.LBB75
+ 3237 004c 00000000 		.4byte	.LBE75
+ 3238 0050 00000000 		.4byte	.LBB78
+ 3239 0054 00000000 		.4byte	.LBE78
+ 3240 0058 00000000 		.4byte	0
+ 3241 005c 00000000 		.4byte	0
+ 3242 0060 00000000 		.4byte	.LBB79
+ 3243 0064 00000000 		.4byte	.LBE79
+ 3244 0068 00000000 		.4byte	.LBB83
+ 3245 006c 00000000 		.4byte	.LBE83
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 58
+
+
+ 3246 0070 00000000 		.4byte	.LBB84
+ 3247 0074 00000000 		.4byte	.LBE84
+ 3248 0078 00000000 		.4byte	0
+ 3249 007c 00000000 		.4byte	0
+ 3250 0080 00000000 		.4byte	.LBB85
+ 3251 0084 00000000 		.4byte	.LBE85
+ 3252 0088 00000000 		.4byte	.LBB88
+ 3253 008c 00000000 		.4byte	.LBE88
+ 3254 0090 00000000 		.4byte	0
+ 3255 0094 00000000 		.4byte	0
+ 3256 0098 00000000 		.4byte	.LBB89
+ 3257 009c 00000000 		.4byte	.LBE89
+ 3258 00a0 00000000 		.4byte	.LBB93
+ 3259 00a4 00000000 		.4byte	.LBE93
+ 3260 00a8 00000000 		.4byte	.LBB94
+ 3261 00ac 00000000 		.4byte	.LBE94
+ 3262 00b0 00000000 		.4byte	0
+ 3263 00b4 00000000 		.4byte	0
+ 3264 00b8 00000000 		.4byte	.LBB95
+ 3265 00bc 00000000 		.4byte	.LBE95
+ 3266 00c0 00000000 		.4byte	.LBB98
+ 3267 00c4 00000000 		.4byte	.LBE98
+ 3268 00c8 00000000 		.4byte	0
+ 3269 00cc 00000000 		.4byte	0
+ 3270 00d0 00000000 		.4byte	.LBB99
+ 3271 00d4 00000000 		.4byte	.LBE99
+ 3272 00d8 00000000 		.4byte	.LBB102
+ 3273 00dc 00000000 		.4byte	.LBE102
+ 3274 00e0 00000000 		.4byte	0
+ 3275 00e4 00000000 		.4byte	0
+ 3276 00e8 00000000 		.4byte	.LBB103
+ 3277 00ec 00000000 		.4byte	.LBE103
+ 3278 00f0 00000000 		.4byte	.LBB106
+ 3279 00f4 00000000 		.4byte	.LBE106
+ 3280 00f8 00000000 		.4byte	0
+ 3281 00fc 00000000 		.4byte	0
+ 3282 0100 00000000 		.4byte	.LBB107
+ 3283 0104 00000000 		.4byte	.LBE107
+ 3284 0108 00000000 		.4byte	.LBB110
+ 3285 010c 00000000 		.4byte	.LBE110
+ 3286 0110 00000000 		.4byte	0
+ 3287 0114 00000000 		.4byte	0
+ 3288 0118 00000000 		.4byte	.LBB111
+ 3289 011c 00000000 		.4byte	.LBE111
+ 3290 0120 00000000 		.4byte	.LBB114
+ 3291 0124 00000000 		.4byte	.LBE114
+ 3292 0128 00000000 		.4byte	0
+ 3293 012c 00000000 		.4byte	0
+ 3294 0130 00000000 		.4byte	.LBB115
+ 3295 0134 00000000 		.4byte	.LBE115
+ 3296 0138 00000000 		.4byte	.LBB119
+ 3297 013c 00000000 		.4byte	.LBE119
+ 3298 0140 00000000 		.4byte	.LBB120
+ 3299 0144 00000000 		.4byte	.LBE120
+ 3300 0148 00000000 		.4byte	0
+ 3301 014c 00000000 		.4byte	0
+ 3302 0150 00000000 		.4byte	.LBB121
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 59
+
+
+ 3303 0154 00000000 		.4byte	.LBE121
+ 3304 0158 00000000 		.4byte	.LBB124
+ 3305 015c 00000000 		.4byte	.LBE124
+ 3306 0160 00000000 		.4byte	0
+ 3307 0164 00000000 		.4byte	0
+ 3308 0168 00000000 		.4byte	.LBB125
+ 3309 016c 00000000 		.4byte	.LBE125
+ 3310 0170 00000000 		.4byte	.LBB128
+ 3311 0174 00000000 		.4byte	.LBE128
+ 3312 0178 00000000 		.4byte	0
+ 3313 017c 00000000 		.4byte	0
+ 3314 0180 00000000 		.4byte	.LBB129
+ 3315 0184 00000000 		.4byte	.LBE129
+ 3316 0188 00000000 		.4byte	.LBB142
+ 3317 018c 00000000 		.4byte	.LBE142
+ 3318 0190 00000000 		.4byte	.LBB143
+ 3319 0194 00000000 		.4byte	.LBE143
+ 3320 0198 00000000 		.4byte	.LBB144
+ 3321 019c 00000000 		.4byte	.LBE144
+ 3322 01a0 00000000 		.4byte	.LBB145
+ 3323 01a4 00000000 		.4byte	.LBE145
+ 3324 01a8 00000000 		.4byte	.LBB146
+ 3325 01ac 00000000 		.4byte	.LBE146
+ 3326 01b0 00000000 		.4byte	0
+ 3327 01b4 00000000 		.4byte	0
+ 3328 01b8 00000000 		.4byte	.LBB131
+ 3329 01bc 00000000 		.4byte	.LBE131
+ 3330 01c0 00000000 		.4byte	.LBB135
+ 3331 01c4 00000000 		.4byte	.LBE135
+ 3332 01c8 00000000 		.4byte	.LBB136
+ 3333 01cc 00000000 		.4byte	.LBE136
+ 3334 01d0 00000000 		.4byte	0
+ 3335 01d4 00000000 		.4byte	0
+ 3336 01d8 00000000 		.4byte	.LFB12
+ 3337 01dc 00000000 		.4byte	.LFE12
+ 3338 01e0 00000000 		.4byte	.LFB13
+ 3339 01e4 00000000 		.4byte	.LFE13
+ 3340 01e8 00000000 		.4byte	.LFB15
+ 3341 01ec 00000000 		.4byte	.LFE15
+ 3342 01f0 00000000 		.4byte	.LFB14
+ 3343 01f4 00000000 		.4byte	.LFE14
+ 3344 01f8 00000000 		.4byte	.LFB3
+ 3345 01fc 00000000 		.4byte	.LFE3
+ 3346 0200 00000000 		.4byte	.LFB4
+ 3347 0204 00000000 		.4byte	.LFE4
+ 3348 0208 00000000 		.4byte	.LFB16
+ 3349 020c 00000000 		.4byte	.LFE16
+ 3350 0210 00000000 		.4byte	.LFB17
+ 3351 0214 00000000 		.4byte	.LFE17
+ 3352 0218 00000000 		.4byte	.LFB18
+ 3353 021c 00000000 		.4byte	.LFE18
+ 3354 0220 00000000 		.4byte	.LFB19
+ 3355 0224 00000000 		.4byte	.LFE19
+ 3356 0228 00000000 		.4byte	.LFB20
+ 3357 022c 00000000 		.4byte	.LFE20
+ 3358 0230 00000000 		.4byte	.LFB21
+ 3359 0234 00000000 		.4byte	.LFE21
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 60
+
+
+ 3360 0238 00000000 		.4byte	.LFB22
+ 3361 023c 00000000 		.4byte	.LFE22
+ 3362 0240 00000000 		.4byte	.LFB23
+ 3363 0244 00000000 		.4byte	.LFE23
+ 3364 0248 00000000 		.4byte	.LFB24
+ 3365 024c 00000000 		.4byte	.LFE24
+ 3366 0250 00000000 		.4byte	.LFB25
+ 3367 0254 00000000 		.4byte	.LFE25
+ 3368 0258 00000000 		.4byte	.LFB26
+ 3369 025c 00000000 		.4byte	.LFE26
+ 3370 0260 00000000 		.4byte	.LFB27
+ 3371 0264 00000000 		.4byte	.LFE27
+ 3372 0268 00000000 		.4byte	0
+ 3373 026c 00000000 		.4byte	0
+ 3374              		.section	.debug_line,"",@progbits
+ 3375              	.Ldebug_line0:
+ 3376 0000 00000558 		.section	.debug_str,"MS",@progbits,1
+ 3376      00020000 
+ 3376      024B0201 
+ 3376      FB0E0D00 
+ 3376      01010101 
+ 3377              	.LASF35:
+ 3378 0000 7469636B 		.string	"ticks"
+ 3378      7300
+ 3379              	.LASF45:
+ 3380 0006 6F73616C 		.string	"osalThreadDelayMilliseconds"
+ 3380      54687265 
+ 3380      61644465 
+ 3380      6C61794D 
+ 3380      696C6C69 
+ 3381              	.LASF40:
+ 3382 0022 6F73616C 		.string	"osalSysTimeReset"
+ 3382      53797354 
+ 3382      696D6552 
+ 3382      65736574 
+ 3382      00
+ 3383              	.LASF29:
+ 3384 0033 7469636B 		.string	"ticks_per_sec"
+ 3384      735F7065 
+ 3384      725F7365 
+ 3384      6300
+ 3385              	.LASF62:
+ 3386 0041 433A5C55 		.string	"C:\\Users\\amsb9\\Documents\\GitHub\\vcu\\SPC58ECxx_RLA SERIAL Test Application for Disco
+ 3386      73657273 
+ 3386      5C616D73 
+ 3386      62395C44 
+ 3386      6F63756D 
+ 3387              	.LASF4:
+ 3388 009d 73686F72 		.string	"short int"
+ 3388      7420696E 
+ 3388      7400
+ 3389              	.LASF11:
+ 3390 00a7 73697A65 		.string	"sizetype"
+ 3390      74797065 
+ 3390      00
+ 3391              	.LASF39:
+ 3392 00b0 6F73616C 		.string	"osalExitCriticalFromISR"
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 61
+
+
+ 3392      45786974 
+ 3392      43726974 
+ 3392      6963616C 
+ 3392      46726F6D 
+ 3393              	.LASF36:
+ 3394 00c8 6F73616C 		.string	"osalSysTime_ST2MS"
+ 3394      53797354 
+ 3394      696D655F 
+ 3394      5354324D 
+ 3394      5300
+ 3395              	.LASF7:
+ 3396 00da 5F5F7569 		.string	"__uint32_t"
+ 3396      6E743332 
+ 3396      5F7400
+ 3397              	.LASF20:
+ 3398 00e5 64656C61 		.string	"delayTicks"
+ 3398      79546963 
+ 3398      6B7300
+ 3399              	.LASF54:
+ 3400 00f0 6F73616C 		.string	"osalTimeOps"
+ 3400      54696D65 
+ 3400      4F707300 
+ 3401              	.LASF32:
+ 3402 00fc 6F73616C 		.string	"osalSysTime_US2ST"
+ 3402      53797354 
+ 3402      696D655F 
+ 3402      55533253 
+ 3402      5400
+ 3403              	.LASF15:
+ 3404 010e 6F73616C 		.string	"osalsystime_t"
+ 3404      73797374 
+ 3404      696D655F 
+ 3404      7400
+ 3405              	.LASF16:
+ 3406 011c 64656C61 		.string	"delayTicks_t"
+ 3406      79546963 
+ 3406      6B735F74 
+ 3406      00
+ 3407              	.LASF44:
+ 3408 0129 6F73616C 		.string	"osalThreadDelaySeconds"
+ 3408      54687265 
+ 3408      61644465 
+ 3408      6C617953 
+ 3408      65636F6E 
+ 3409              	.LASF13:
+ 3410 0140 75696E74 		.string	"uint8_t"
+ 3410      385F7400 
+ 3411              	.LASF37:
+ 3412 0148 6F73616C 		.string	"osalSysTime_ST2US"
+ 3412      53797354 
+ 3412      696D655F 
+ 3412      53543255 
+ 3412      5300
+ 3413              	.LASF19:
+ 3414 015a 65786974 		.string	"exitCritical_t"
+ 3414      43726974 
+ 3414      6963616C 
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 62
+
+
+ 3414      5F7400
+ 3415              	.LASF68:
+ 3416 0169 73797354 		.string	"sysTimeSetup"
+ 3416      696D6553 
+ 3416      65747570 
+ 3416      00
+ 3417              	.LASF21:
+ 3418 0176 67657454 		.string	"getTicks"
+ 3418      69636B73 
+ 3418      00
+ 3419              	.LASF57:
+ 3420 017f 6F73616C 		.string	"osalIsrCnt"
+ 3420      49737243 
+ 3420      6E7400
+ 3421              	.LASF67:
+ 3422 018a 6F73616C 		.string	"osalIsrEnable"
+ 3422      49737245 
+ 3422      6E61626C 
+ 3422      6500
+ 3423              	.LASF9:
+ 3424 0198 6C6F6E67 		.string	"long long int"
+ 3424      206C6F6E 
+ 3424      6720696E 
+ 3424      7400
+ 3425              	.LASF69:
+ 3426 01a6 6D656D73 		.string	"memset"
+ 3426      657400
+ 3427              	.LASF1:
+ 3428 01ad 6C6F6E67 		.string	"long int"
+ 3428      20696E74 
+ 3428      00
+ 3429              	.LASF30:
+ 3430 01b6 6F73616C 		.string	"osalSysTime_MS2ST"
+ 3430      53797354 
+ 3430      696D655F 
+ 3430      4D533253 
+ 3430      5400
+ 3431              	.LASF23:
+ 3432 01c8 65786974 		.string	"exitCritical"
+ 3432      43726974 
+ 3432      6963616C 
+ 3432      00
+ 3433              	.LASF6:
+ 3434 01d5 5F5F7569 		.string	"__uint8_t"
+ 3434      6E74385F 
+ 3434      7400
+ 3435              	.LASF17:
+ 3436 01df 67657454 		.string	"getTicks_t"
+ 3436      69636B73 
+ 3436      5F7400
+ 3437              	.LASF47:
+ 3438 01ea 6F73616C 		.string	"osalThreadGetSeconds"
+ 3438      54687265 
+ 3438      61644765 
+ 3438      74536563 
+ 3438      6F6E6473 
+ 3439              	.LASF50:
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 63
+
+
+ 3440 01ff 6F73616C 		.string	"osalEnterCritical"
+ 3440      456E7465 
+ 3440      72437269 
+ 3440      74696361 
+ 3440      6C00
+ 3441              	.LASF60:
+ 3442 0211 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
+ 3442      4320342E 
+ 3442      392E3420 
+ 3442      32303136 
+ 3442      30373236 
+ 3443 024d 75696C64 		.ascii	"uild.sh"
+ 3443      2E7368
+ 3444 0254 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
+ 3444      3D676438 
+ 3444      62366332 
+ 3444      3020733D 
+ 3444      46343934 
+ 3445              	.LASF52:
+ 3446 0355 6F73616C 		.string	"osalInit"
+ 3446      496E6974 
+ 3446      00
+ 3447              	.LASF58:
+ 3448 035e 6F73616C 		.string	"osalIsExtIntEnable"
+ 3448      49734578 
+ 3448      74496E74 
+ 3448      456E6162 
+ 3448      6C6500
+ 3449              	.LASF3:
+ 3450 0371 756E7369 		.string	"unsigned char"
+ 3450      676E6564 
+ 3450      20636861 
+ 3450      7200
+ 3451              	.LASF63:
+ 3452 037f 6F73616C 		.string	"osalTime_s"
+ 3452      54696D65 
+ 3452      5F7300
+ 3453              	.LASF24:
+ 3454 038a 6F73616C 		.string	"osalTime_t"
+ 3454      54696D65 
+ 3454      5F7400
+ 3455              	.LASF56:
+ 3456 0395 6F73616C 		.string	"osalsystime"
+ 3456      73797374 
+ 3456      696D6500 
+ 3457              	.LASF2:
+ 3458 03a1 7369676E 		.string	"signed char"
+ 3458      65642063 
+ 3458      68617200 
+ 3459              	.LASF10:
+ 3460 03ad 6C6F6E67 		.string	"long long unsigned int"
+ 3460      206C6F6E 
+ 3460      6720756E 
+ 3460      7369676E 
+ 3460      65642069 
+ 3461              	.LASF14:
+ 3462 03c4 75696E74 		.string	"uint32_t"
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 64
+
+
+ 3462      33325F74 
+ 3462      00
+ 3463              	.LASF64:
+ 3464 03cd 6F73616C 		.string	"osalSysTimeSetup"
+ 3464      53797354 
+ 3464      696D6553 
+ 3464      65747570 
+ 3464      00
+ 3465              	.LASF0:
+ 3466 03de 756E7369 		.string	"unsigned int"
+ 3466      676E6564 
+ 3466      20696E74 
+ 3466      00
+ 3467              	.LASF27:
+ 3468 03eb 6F73616C 		.string	"osal_getpir"
+ 3468      5F676574 
+ 3468      70697200 
+ 3469              	.LASF53:
+ 3470 03f7 63757272 		.string	"current"
+ 3470      656E7400 
+ 3471              	.LASF25:
+ 3472 03ff 69727147 		.string	"irqGetMsr"
+ 3472      65744D73 
+ 3472      7200
+ 3473              	.LASF38:
+ 3474 0409 6F73616C 		.string	"osalEnterCriticalFromISR"
+ 3474      456E7465 
+ 3474      72437269 
+ 3474      74696361 
+ 3474      6C46726F 
+ 3475              	.LASF5:
+ 3476 0422 73686F72 		.string	"short unsigned int"
+ 3476      7420756E 
+ 3476      7369676E 
+ 3476      65642069 
+ 3476      6E7400
+ 3477              	.LASF12:
+ 3478 0435 63686172 		.string	"char"
+ 3478      00
+ 3479              	.LASF51:
+ 3480 043a 6F73616C 		.string	"osalExitCritical"
+ 3480      45786974 
+ 3480      43726974 
+ 3480      6963616C 
+ 3480      00
+ 3481              	.LASF55:
+ 3482 044b 6F73616C 		.string	"osal_ticks_per_sec"
+ 3482      5F746963 
+ 3482      6B735F70 
+ 3482      65725F73 
+ 3482      656300
+ 3483              	.LASF48:
+ 3484 045e 6F73616C 		.string	"osalThreadGetMilliseconds"
+ 3484      54687265 
+ 3484      61644765 
+ 3484      744D696C 
+ 3484      6C697365 
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 65
+
+
+ 3485              	.LASF28:
+ 3486 0478 6F73616C 		.string	"osalSysTime_S2ST"
+ 3486      53797354 
+ 3486      696D655F 
+ 3486      53325354 
+ 3486      00
+ 3487              	.LASF46:
+ 3488 0489 6F73616C 		.string	"osalThreadDelayMicroseconds"
+ 3488      54687265 
+ 3488      61644465 
+ 3488      6C61794D 
+ 3488      6963726F 
+ 3489              	.LASF22:
+ 3490 04a5 656E7465 		.string	"enterCritical"
+ 3490      72437269 
+ 3490      74696361 
+ 3490      6C00
+ 3491              	.LASF43:
+ 3492 04b3 76656374 		.string	"vector226"
+ 3492      6F723232 
+ 3492      3600
+ 3493              	.LASF8:
+ 3494 04bd 6C6F6E67 		.string	"long unsigned int"
+ 3494      20756E73 
+ 3494      69676E65 
+ 3494      6420696E 
+ 3494      7400
+ 3495              	.LASF61:
+ 3496 04cf 2E2F636F 		.string	"./components/spc58ecxx_osal_component_rla/lib/src/osal.c"
+ 3496      6D706F6E 
+ 3496      656E7473 
+ 3496      2F737063 
+ 3496      35386563 
+ 3497              	.LASF65:
+ 3498 0508 6F73616C 		.string	"osalSysTimeDelayTicks"
+ 3498      53797354 
+ 3498      696D6544 
+ 3498      656C6179 
+ 3498      5469636B 
+ 3499              	.LASF42:
+ 3500 051e 6F73616C 		.string	"osalSysTimeInit"
+ 3500      53797354 
+ 3500      696D6549 
+ 3500      6E697400 
+ 3501              	.LASF34:
+ 3502 052e 6F73616C 		.string	"osalSysTime_ST2S"
+ 3502      53797354 
+ 3502      696D655F 
+ 3502      53543253 
+ 3502      00
+ 3503              	.LASF66:
+ 3504 053f 6F73616C 		.string	"osalSysTimeGetTicks"
+ 3504      53797354 
+ 3504      696D6547 
+ 3504      65745469 
+ 3504      636B7300 
+ 3505              	.LASF59:
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 66
+
+
+ 3506 0553 73797354 		.string	"sysTimeReset"
+ 3506      696D6552 
+ 3506      65736574 
+ 3506      00
+ 3507              	.LASF49:
+ 3508 0560 6F73616C 		.string	"osalThreadGetMicroseconds"
+ 3508      54687265 
+ 3508      61644765 
+ 3508      744D6963 
+ 3508      726F7365 
+ 3509              	.LASF33:
+ 3510 057a 75736563 		.string	"usec"
+ 3510      00
+ 3511              	.LASF18:
+ 3512 057f 656E7465 		.string	"enterCritical_t"
+ 3512      72437269 
+ 3512      74696361 
+ 3512      6C5F7400 
+ 3513              	.LASF26:
+ 3514 058f 69727147 		.string	"irqGetExtIntEnable"
+ 3514      65744578 
+ 3514      74496E74 
+ 3514      456E6162 
+ 3514      6C6500
+ 3515              	.LASF31:
+ 3516 05a2 6D736563 		.string	"msec"
+ 3516      00
+ 3517              	.LASF41:
+ 3518 05a7 6F73616C 		.string	"osalIsrDisable"
+ 3518      49737244 
+ 3518      69736162 
+ 3518      6C6500
+ 3519              		.ident	"GCC: (GNU) 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         build.sh rev=gd8b6c20 s=F4
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s 			page 67
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 osal.c
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:9      .text.osalSysTimeDelayTicks:00000000 osalSysTimeDelayTicks
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:37     .text.osalSysTimeGetTicks:00000000 osalSysTimeGetTicks
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:53     .text.osalIsrEnable:00000000 osalIsrEnable
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:89     .text.osalIsrDisable:00000000 osalIsrDisable
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:148    .text.osalSysTimeSetup:00000000 osalSysTimeSetup
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:187    .text.osalSysTimeReset:00000000 osalSysTimeReset
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:203    .text.vector226:00000000 vector226
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:229    .text.osalThreadDelaySeconds:00000000 osalThreadDelaySeconds
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:308    .text.osalThreadDelayMilliseconds:00000000 osalThreadDelayMilliseconds
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:406    .text.osalThreadDelayMicroseconds:00000000 osalThreadDelayMicroseconds
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:504    .text.osalThreadGetSeconds:00000000 osalThreadGetSeconds
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:582    .text.osalThreadGetMilliseconds:00000000 osalThreadGetMilliseconds
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:661    .text.osalThreadGetMicroseconds:00000000 osalThreadGetMicroseconds
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:748    .text.osalEnterCritical:00000000 osalEnterCritical
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:810    .text.osalExitCritical:00000000 osalExitCritical
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:872    .text.osalEnterCriticalFromISR:00000000 osalEnterCriticalFromISR
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:885    .text.osalExitCriticalFromISR:00000000 osalExitCriticalFromISR
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:898    .text.osalInit:00000000 osalInit
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:1010   .bss.osalIsExtIntEnable:00000000 osalIsExtIntEnable
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:1017   .bss.osalsystime:00000000 osalsystime
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:1024   .bss.osal_ticks_per_sec:00000000 osal_ticks_per_sec
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:1031   .bss.osalTimeOps:00000000 osalTimeOps
+C:\Users\amsb9\AppData\Local\Temp\ccY4suSd.s:1038   .bss.osalIsrCnt:00000000 osalIsrCnt
+
+UNDEFINED SYMBOLS
+sysTimeSetup
+sysTimeReset
+memset

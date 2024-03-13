@@ -1,0 +1,479 @@
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccdIv1pe.s 			page 1
+
+
+   1              		.file	"eirq_cfg.c"
+   2              		.section	".text","axv"
+   3              	.Ltext0:
+   4              		.cfi_sections	.debug_frame
+   5              		.globl eirqconf
+   6              		.section	.data.eirqconf,"aw",@progbits
+   7              		.align 2
+   8              		.type	eirqconf, @object
+   9              		.size	eirqconf, 8
+  10              	eirqconf:
+  11 0000 FF       		.byte	-1
+  12 0001 00       		.byte	0
+  13 0002 00       		.byte	0
+  14 0003 00       		.byte	0
+  15 0004 00000000 		.long	0
+  16              		.section	".text","axv"
+  17              	.Letext0:
+  18              		.file 1 "c:\\spc5studio-6.0\\eclipse\\plugins\\com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.
+  19              		.file 2 "c:\\spc5studio-6.0\\eclipse\\plugins\\com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.
+  20              		.file 3 "./components/spc58ecxx_irq_component_rla/lib/include/eirq.h"
+  21              		.file 4 "./components/spc58ecxx_irq_component_rla/cfg/eirq_cfg.c"
+  22              		.section	.debug_info,"",@progbits
+  23              	.Ldebug_info0:
+  24 0000 00000122 		.4byte	0x122
+  25 0004 0002     		.2byte	0x2
+  26 0006 00000000 		.4byte	.Ldebug_abbrev0
+  27 000a 04       		.byte	0x4
+  28 000b 01       		.uleb128 0x1
+  29 000c 00000000 		.4byte	.LASF21
+  30 0010 01       		.byte	0x1
+  31 0011 00000000 		.4byte	.LASF22
+  32 0015 00000000 		.4byte	.LASF23
+  33 0019 00000000 		.4byte	.Ldebug_line0
+  34 001d 02       		.uleb128 0x2
+  35 001e 04       		.byte	0x4
+  36 001f 05       		.byte	0x5
+  37 0020 696E7400 		.string	"int"
+  38 0024 03       		.uleb128 0x3
+  39 0025 04       		.byte	0x4
+  40 0026 07       		.byte	0x7
+  41 0027 00000000 		.4byte	.LASF0
+  42 002b 03       		.uleb128 0x3
+  43 002c 04       		.byte	0x4
+  44 002d 05       		.byte	0x5
+  45 002e 00000000 		.4byte	.LASF1
+  46 0032 04       		.uleb128 0x4
+  47 0033 00000000 		.4byte	.LASF3
+  48 0037 01       		.byte	0x1
+  49 0038 1B       		.byte	0x1b
+  50 0039 0000003D 		.4byte	0x3d
+  51 003d 03       		.uleb128 0x3
+  52 003e 01       		.byte	0x1
+  53 003f 06       		.byte	0x6
+  54 0040 00000000 		.4byte	.LASF2
+  55 0044 04       		.uleb128 0x4
+  56 0045 00000000 		.4byte	.LASF4
+  57 0049 01       		.byte	0x1
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccdIv1pe.s 			page 2
+
+
+  58 004a 1D       		.byte	0x1d
+  59 004b 0000004F 		.4byte	0x4f
+  60 004f 03       		.uleb128 0x3
+  61 0050 01       		.byte	0x1
+  62 0051 08       		.byte	0x8
+  63 0052 00000000 		.4byte	.LASF5
+  64 0056 03       		.uleb128 0x3
+  65 0057 02       		.byte	0x2
+  66 0058 05       		.byte	0x5
+  67 0059 00000000 		.4byte	.LASF6
+  68 005d 03       		.uleb128 0x3
+  69 005e 02       		.byte	0x2
+  70 005f 07       		.byte	0x7
+  71 0060 00000000 		.4byte	.LASF7
+  72 0064 03       		.uleb128 0x3
+  73 0065 04       		.byte	0x4
+  74 0066 07       		.byte	0x7
+  75 0067 00000000 		.4byte	.LASF8
+  76 006b 03       		.uleb128 0x3
+  77 006c 08       		.byte	0x8
+  78 006d 05       		.byte	0x5
+  79 006e 00000000 		.4byte	.LASF9
+  80 0072 03       		.uleb128 0x3
+  81 0073 08       		.byte	0x8
+  82 0074 07       		.byte	0x7
+  83 0075 00000000 		.4byte	.LASF10
+  84 0079 04       		.uleb128 0x4
+  85 007a 00000000 		.4byte	.LASF11
+  86 007e 02       		.byte	0x2
+  87 007f 14       		.byte	0x14
+  88 0080 00000032 		.4byte	0x32
+  89 0084 04       		.uleb128 0x4
+  90 0085 00000000 		.4byte	.LASF12
+  91 0089 02       		.byte	0x2
+  92 008a 15       		.byte	0x15
+  93 008b 00000044 		.4byte	0x44
+  94 008f 03       		.uleb128 0x3
+  95 0090 04       		.byte	0x4
+  96 0091 07       		.byte	0x7
+  97 0092 00000000 		.4byte	.LASF13
+  98 0096 04       		.uleb128 0x4
+  99 0097 00000000 		.4byte	.LASF14
+ 100 009b 03       		.byte	0x3
+ 101 009c 32       		.byte	0x32
+ 102 009d 000000A1 		.4byte	0xa1
+ 103 00a1 05       		.uleb128 0x5
+ 104 00a2 04       		.byte	0x4
+ 105 00a3 000000A7 		.4byte	0xa7
+ 106 00a7 06       		.uleb128 0x6
+ 107 00a8 01       		.byte	0x1
+ 108 00a9 07       		.uleb128 0x7
+ 109 00aa 08       		.byte	0x8
+ 110 00ab 03       		.byte	0x3
+ 111 00ac 37       		.byte	0x37
+ 112 00ad 000000F8 		.4byte	0xf8
+ 113 00b1 08       		.uleb128 0x8
+ 114 00b2 00000000 		.4byte	.LASF15
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccdIv1pe.s 			page 3
+
+
+ 115 00b6 03       		.byte	0x3
+ 116 00b7 3B       		.byte	0x3b
+ 117 00b8 00000079 		.4byte	0x79
+ 118 00bc 02       		.byte	0x2
+ 119 00bd 23       		.byte	0x23
+ 120 00be 00       		.uleb128 0
+ 121 00bf 08       		.uleb128 0x8
+ 122 00c0 00000000 		.4byte	.LASF16
+ 123 00c4 03       		.byte	0x3
+ 124 00c5 3F       		.byte	0x3f
+ 125 00c6 00000084 		.4byte	0x84
+ 126 00ca 02       		.byte	0x2
+ 127 00cb 23       		.byte	0x23
+ 128 00cc 01       		.uleb128 0x1
+ 129 00cd 08       		.uleb128 0x8
+ 130 00ce 00000000 		.4byte	.LASF17
+ 131 00d2 03       		.byte	0x3
+ 132 00d3 43       		.byte	0x43
+ 133 00d4 00000084 		.4byte	0x84
+ 134 00d8 02       		.byte	0x2
+ 135 00d9 23       		.byte	0x23
+ 136 00da 02       		.uleb128 0x2
+ 137 00db 08       		.uleb128 0x8
+ 138 00dc 00000000 		.4byte	.LASF18
+ 139 00e0 03       		.byte	0x3
+ 140 00e1 47       		.byte	0x47
+ 141 00e2 00000084 		.4byte	0x84
+ 142 00e6 02       		.byte	0x2
+ 143 00e7 23       		.byte	0x23
+ 144 00e8 03       		.uleb128 0x3
+ 145 00e9 08       		.uleb128 0x8
+ 146 00ea 00000000 		.4byte	.LASF19
+ 147 00ee 03       		.byte	0x3
+ 148 00ef 4B       		.byte	0x4b
+ 149 00f0 00000096 		.4byte	0x96
+ 150 00f4 02       		.byte	0x2
+ 151 00f5 23       		.byte	0x23
+ 152 00f6 04       		.uleb128 0x4
+ 153 00f7 00       		.byte	0
+ 154 00f8 04       		.uleb128 0x4
+ 155 00f9 00000000 		.4byte	.LASF20
+ 156 00fd 03       		.byte	0x3
+ 157 00fe 4C       		.byte	0x4c
+ 158 00ff 000000A9 		.4byte	0xa9
+ 159 0103 09       		.uleb128 0x9
+ 160 0104 000000F8 		.4byte	0xf8
+ 161 0108 00000113 		.4byte	0x113
+ 162 010c 0A       		.uleb128 0xa
+ 163 010d 0000008F 		.4byte	0x8f
+ 164 0111 00       		.byte	0
+ 165 0112 00       		.byte	0
+ 166 0113 0B       		.uleb128 0xb
+ 167 0114 00000000 		.4byte	.LASF24
+ 168 0118 04       		.byte	0x4
+ 169 0119 1D       		.byte	0x1d
+ 170 011a 00000103 		.4byte	0x103
+ 171 011e 01       		.byte	0x1
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccdIv1pe.s 			page 4
+
+
+ 172 011f 05       		.byte	0x5
+ 173 0120 03       		.byte	0x3
+ 174 0121 00000000 		.4byte	eirqconf
+ 175 0125 00       		.byte	0
+ 176              		.section	.debug_abbrev,"",@progbits
+ 177              	.Ldebug_abbrev0:
+ 178 0000 01       		.uleb128 0x1
+ 179 0001 11       		.uleb128 0x11
+ 180 0002 01       		.byte	0x1
+ 181 0003 25       		.uleb128 0x25
+ 182 0004 0E       		.uleb128 0xe
+ 183 0005 13       		.uleb128 0x13
+ 184 0006 0B       		.uleb128 0xb
+ 185 0007 03       		.uleb128 0x3
+ 186 0008 0E       		.uleb128 0xe
+ 187 0009 1B       		.uleb128 0x1b
+ 188 000a 0E       		.uleb128 0xe
+ 189 000b 10       		.uleb128 0x10
+ 190 000c 06       		.uleb128 0x6
+ 191 000d 00       		.byte	0
+ 192 000e 00       		.byte	0
+ 193 000f 02       		.uleb128 0x2
+ 194 0010 24       		.uleb128 0x24
+ 195 0011 00       		.byte	0
+ 196 0012 0B       		.uleb128 0xb
+ 197 0013 0B       		.uleb128 0xb
+ 198 0014 3E       		.uleb128 0x3e
+ 199 0015 0B       		.uleb128 0xb
+ 200 0016 03       		.uleb128 0x3
+ 201 0017 08       		.uleb128 0x8
+ 202 0018 00       		.byte	0
+ 203 0019 00       		.byte	0
+ 204 001a 03       		.uleb128 0x3
+ 205 001b 24       		.uleb128 0x24
+ 206 001c 00       		.byte	0
+ 207 001d 0B       		.uleb128 0xb
+ 208 001e 0B       		.uleb128 0xb
+ 209 001f 3E       		.uleb128 0x3e
+ 210 0020 0B       		.uleb128 0xb
+ 211 0021 03       		.uleb128 0x3
+ 212 0022 0E       		.uleb128 0xe
+ 213 0023 00       		.byte	0
+ 214 0024 00       		.byte	0
+ 215 0025 04       		.uleb128 0x4
+ 216 0026 16       		.uleb128 0x16
+ 217 0027 00       		.byte	0
+ 218 0028 03       		.uleb128 0x3
+ 219 0029 0E       		.uleb128 0xe
+ 220 002a 3A       		.uleb128 0x3a
+ 221 002b 0B       		.uleb128 0xb
+ 222 002c 3B       		.uleb128 0x3b
+ 223 002d 0B       		.uleb128 0xb
+ 224 002e 49       		.uleb128 0x49
+ 225 002f 13       		.uleb128 0x13
+ 226 0030 00       		.byte	0
+ 227 0031 00       		.byte	0
+ 228 0032 05       		.uleb128 0x5
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccdIv1pe.s 			page 5
+
+
+ 229 0033 0F       		.uleb128 0xf
+ 230 0034 00       		.byte	0
+ 231 0035 0B       		.uleb128 0xb
+ 232 0036 0B       		.uleb128 0xb
+ 233 0037 49       		.uleb128 0x49
+ 234 0038 13       		.uleb128 0x13
+ 235 0039 00       		.byte	0
+ 236 003a 00       		.byte	0
+ 237 003b 06       		.uleb128 0x6
+ 238 003c 15       		.uleb128 0x15
+ 239 003d 00       		.byte	0
+ 240 003e 27       		.uleb128 0x27
+ 241 003f 0C       		.uleb128 0xc
+ 242 0040 00       		.byte	0
+ 243 0041 00       		.byte	0
+ 244 0042 07       		.uleb128 0x7
+ 245 0043 13       		.uleb128 0x13
+ 246 0044 01       		.byte	0x1
+ 247 0045 0B       		.uleb128 0xb
+ 248 0046 0B       		.uleb128 0xb
+ 249 0047 3A       		.uleb128 0x3a
+ 250 0048 0B       		.uleb128 0xb
+ 251 0049 3B       		.uleb128 0x3b
+ 252 004a 0B       		.uleb128 0xb
+ 253 004b 01       		.uleb128 0x1
+ 254 004c 13       		.uleb128 0x13
+ 255 004d 00       		.byte	0
+ 256 004e 00       		.byte	0
+ 257 004f 08       		.uleb128 0x8
+ 258 0050 0D       		.uleb128 0xd
+ 259 0051 00       		.byte	0
+ 260 0052 03       		.uleb128 0x3
+ 261 0053 0E       		.uleb128 0xe
+ 262 0054 3A       		.uleb128 0x3a
+ 263 0055 0B       		.uleb128 0xb
+ 264 0056 3B       		.uleb128 0x3b
+ 265 0057 0B       		.uleb128 0xb
+ 266 0058 49       		.uleb128 0x49
+ 267 0059 13       		.uleb128 0x13
+ 268 005a 38       		.uleb128 0x38
+ 269 005b 0A       		.uleb128 0xa
+ 270 005c 00       		.byte	0
+ 271 005d 00       		.byte	0
+ 272 005e 09       		.uleb128 0x9
+ 273 005f 01       		.uleb128 0x1
+ 274 0060 01       		.byte	0x1
+ 275 0061 49       		.uleb128 0x49
+ 276 0062 13       		.uleb128 0x13
+ 277 0063 01       		.uleb128 0x1
+ 278 0064 13       		.uleb128 0x13
+ 279 0065 00       		.byte	0
+ 280 0066 00       		.byte	0
+ 281 0067 0A       		.uleb128 0xa
+ 282 0068 21       		.uleb128 0x21
+ 283 0069 00       		.byte	0
+ 284 006a 49       		.uleb128 0x49
+ 285 006b 13       		.uleb128 0x13
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccdIv1pe.s 			page 6
+
+
+ 286 006c 2F       		.uleb128 0x2f
+ 287 006d 0B       		.uleb128 0xb
+ 288 006e 00       		.byte	0
+ 289 006f 00       		.byte	0
+ 290 0070 0B       		.uleb128 0xb
+ 291 0071 34       		.uleb128 0x34
+ 292 0072 00       		.byte	0
+ 293 0073 03       		.uleb128 0x3
+ 294 0074 0E       		.uleb128 0xe
+ 295 0075 3A       		.uleb128 0x3a
+ 296 0076 0B       		.uleb128 0xb
+ 297 0077 3B       		.uleb128 0x3b
+ 298 0078 0B       		.uleb128 0xb
+ 299 0079 49       		.uleb128 0x49
+ 300 007a 13       		.uleb128 0x13
+ 301 007b 3F       		.uleb128 0x3f
+ 302 007c 0C       		.uleb128 0xc
+ 303 007d 02       		.uleb128 0x2
+ 304 007e 0A       		.uleb128 0xa
+ 305 007f 00       		.byte	0
+ 306 0080 00       		.byte	0
+ 307 0081 00       		.byte	0
+ 308              		.section	.debug_aranges,"",@progbits
+ 309 0000 00000014 		.4byte	0x14
+ 310 0004 0002     		.2byte	0x2
+ 311 0006 00000000 		.4byte	.Ldebug_info0
+ 312 000a 04       		.byte	0x4
+ 313 000b 00       		.byte	0
+ 314 000c 0000     		.2byte	0
+ 315 000e 0000     		.2byte	0
+ 316 0010 00000000 		.4byte	0
+ 317 0014 00000000 		.4byte	0
+ 318              		.section	.debug_line,"",@progbits
+ 319              	.Ldebug_line0:
+ 320 0000 000001C7 		.section	.debug_str,"MS",@progbits,1
+ 320      00020000 
+ 320      01C10201 
+ 320      FB0E0D00 
+ 320      01010101 
+ 321              	.LASF9:
+ 322 0000 6C6F6E67 		.string	"long long int"
+ 322      206C6F6E 
+ 322      6720696E 
+ 322      7400
+ 323              	.LASF3:
+ 324 000e 5F5F696E 		.string	"__int8_t"
+ 324      74385F74 
+ 324      00
+ 325              	.LASF0:
+ 326 0017 756E7369 		.string	"unsigned int"
+ 326      676E6564 
+ 326      20696E74 
+ 326      00
+ 327              	.LASF18:
+ 328 0024 66696C74 		.string	"filterEnable"
+ 328      6572456E 
+ 328      61626C65 
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccdIv1pe.s 			page 7
+
+
+ 328      00
+ 329              	.LASF14:
+ 330 0031 65697271 		.string	"eirqcallback_t"
+ 330      63616C6C 
+ 330      6261636B 
+ 330      5F7400
+ 331              	.LASF17:
+ 332 0040 66616C6C 		.string	"fallingEdge"
+ 332      696E6745 
+ 332      64676500 
+ 333              	.LASF8:
+ 334 004c 6C6F6E67 		.string	"long unsigned int"
+ 334      20756E73 
+ 334      69676E65 
+ 334      6420696E 
+ 334      7400
+ 335              	.LASF15:
+ 336 005e 65697271 		.string	"eirqNumber"
+ 336      4E756D62 
+ 336      657200
+ 337              	.LASF4:
+ 338 0069 5F5F7569 		.string	"__uint8_t"
+ 338      6E74385F 
+ 338      7400
+ 339              	.LASF20:
+ 340 0073 65697271 		.string	"eirq_config"
+ 340      5F636F6E 
+ 340      66696700 
+ 341              	.LASF19:
+ 342 007f 63616C6C 		.string	"callback"
+ 342      6261636B 
+ 342      00
+ 343              	.LASF10:
+ 344 0088 6C6F6E67 		.string	"long long unsigned int"
+ 344      206C6F6E 
+ 344      6720756E 
+ 344      7369676E 
+ 344      65642069 
+ 345              	.LASF12:
+ 346 009f 75696E74 		.string	"uint8_t"
+ 346      385F7400 
+ 347              	.LASF5:
+ 348 00a7 756E7369 		.string	"unsigned char"
+ 348      676E6564 
+ 348      20636861 
+ 348      7200
+ 349              	.LASF23:
+ 350 00b5 433A5C55 		.string	"C:\\Users\\amsb9\\Documents\\GitHub\\vcu\\SPC58ECxx_RLA SERIAL Test Application for Disco
+ 350      73657273 
+ 350      5C616D73 
+ 350      62395C44 
+ 350      6F63756D 
+ 351              	.LASF11:
+ 352 0111 696E7438 		.string	"int8_t"
+ 352      5F7400
+ 353              	.LASF1:
+ 354 0118 6C6F6E67 		.string	"long int"
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccdIv1pe.s 			page 8
+
+
+ 354      20696E74 
+ 354      00
+ 355              	.LASF24:
+ 356 0121 65697271 		.string	"eirqconf"
+ 356      636F6E66 
+ 356      00
+ 357              	.LASF16:
+ 358 012a 72697369 		.string	"risingEdge"
+ 358      6E674564 
+ 358      676500
+ 359              	.LASF7:
+ 360 0135 73686F72 		.string	"short unsigned int"
+ 360      7420756E 
+ 360      7369676E 
+ 360      65642069 
+ 360      6E7400
+ 361              	.LASF2:
+ 362 0148 7369676E 		.string	"signed char"
+ 362      65642063 
+ 362      68617200 
+ 363              	.LASF22:
+ 364 0154 2E2F636F 		.string	"./components/spc58ecxx_irq_component_rla/cfg/eirq_cfg.c"
+ 364      6D706F6E 
+ 364      656E7473 
+ 364      2F737063 
+ 364      35386563 
+ 365              	.LASF13:
+ 366 018c 73697A65 		.string	"sizetype"
+ 366      74797065 
+ 366      00
+ 367              	.LASF6:
+ 368 0195 73686F72 		.string	"short int"
+ 368      7420696E 
+ 368      7400
+ 369              	.LASF21:
+ 370 019f 474E5520 		.ascii	"GNU C 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         b"
+ 370      4320342E 
+ 370      392E3420 
+ 370      32303136 
+ 370      30373236 
+ 371 01db 75696C64 		.ascii	"uild.sh"
+ 371      2E7368
+ 372 01e2 20726576 		.string	" rev=gd8b6c20 s=F494 ELe200 -V release_gd8b6c20_build_Fed_ELe200_ML0) -mcall-sysv -mcpu=e
+ 372      3D676438 
+ 372      62366332 
+ 372      3020733D 
+ 372      46343934 
+ 373              		.ident	"GCC: (GNU) 4.9.4 20160726 (Sat May 27 11:09:55 CDT 2017         build.sh rev=gd8b6c20 s=F4
+GAS LISTING C:\Users\amsb9\AppData\Local\Temp\ccdIv1pe.s 			page 9
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 eirq_cfg.c
+C:\Users\amsb9\AppData\Local\Temp\ccdIv1pe.s:10     .data.eirqconf:00000000 eirqconf
+
+NO UNDEFINED SYMBOLS

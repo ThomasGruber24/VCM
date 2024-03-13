@@ -1,0 +1,16 @@
+19:19:33 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18806	    136	   4484	  23426	   5b82	build/out.elf
+
+Done
+
+19:19:38 Build Finished. 0 errors, 0 warnings. (took 5s.637ms)
+

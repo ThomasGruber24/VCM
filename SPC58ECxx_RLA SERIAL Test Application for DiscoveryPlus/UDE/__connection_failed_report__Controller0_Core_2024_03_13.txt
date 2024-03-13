@@ -1,0 +1,1923 @@
+----------------------------------------------------------
+
+  Connection Failed Report from
+  Basic UDE Target Interface, Version: 1.19.9
+  created: 03/12/24, 18:08:18
+
+----------------------------------------------------------
+
+Windows version:
+  Win8 ()
+  Admin: yes
+
+UDE version:
+  Release:  2021.05
+  Build:    8426
+  Path:     C:\Program Files\pls\UDE Starterkit 2021
+
+Target configuration file:
+  C:\Users\amsb9\Documents\pls\UDESTK 2021\Targets\stm_spc560b_spc560b50_minimodule_debug_jtag.cfg
+
+Error messages:
+  PpcJtagTargIntf: Can't connect target !
+  PpcJtagTargIntf: Failed to open communication channel !
+  FtdiCommDev: Failed to open FTDI device driver !
+
+Settings:
+  PortType:  CommDev
+  CommDevSel:  PortType=USB,Type=FTDI
+  JtagViaPod:  n
+  TargetPort:  Default
+  JtagTapNumber:  0
+  JtagNumOfTaps:  1
+  JtagNumIrBefore:  0
+  JtagNumIrAfter:  0
+  UseExtendedCanId:  n
+  JtagOverCanIdA:  0x00000001
+  JtagOverCanIdB:  0x00000002
+  JtagOverCanIdC:  0x00000003
+  JtagOverCanIdD:  0x00000004
+  JtagOverCanIdE:  0x00000005
+  JtagmTckSel:  3
+  JtagmInterFrameTimer:  0
+  MaxJtagClk:  2500
+  AdaptiveJtagPhaseShift:  y
+  JtagMuxPort:  -1
+  JtagMuxWaitTime:  5
+  JtagIoType:  Jtag
+  EtksArbiterMode:  None
+  EtksMicroSecondTimeout:  100
+  CheckJtagId:  y
+  ConnOption:  Default
+  UseExtReset:  y
+  SetDebugEnableAb1DisablePin:  n
+  OpenDrainReset:  n
+  ResetWaitTime:  50
+  HaltAfterReset:  y
+  ChangeJtagClk:  4294967295
+  ExecInitCmds:  y
+  InvalidateCache:  n
+  ChangeMsr:  n
+  ChangeMsrValue:  0x00000000
+  ResetPulseLen:  10
+  InitScript Script:
+    // setup IVOPR
+    // points to internal memory at 0x40000000
+    SETSPR 0x3F 0x40000000 0xFFFFFFFF
+    
+    // disable watchdog
+    SET SWT_SR 0xC520
+    SET SWT_SR 0xD928
+    SET SWT_CR 0xFF00000A
+    
+    // enable peripherals in run modes
+    SET ME_RUN_PC0 0xFE
+    
+    // enable clocks
+    SET8 CGM_SC_DC0 0x80
+    SET8 CGM_SC_DC1 0x80
+    SET8 CGM_SC_DC2 0x80
+    
+    // Make DRUN configuration active
+    SET ME_MCTL 0x30005AF0
+    SET ME_MCTL 0x3000A50F
+    WAIT 0x5
+    
+    // setup SSCM error cfg for debug
+    SET16 SSCM_ERROR 0x3 0x3
+    
+  ExecOnConnectCmds:  n
+  OnConnectScript Script:
+    Script is empty
+  SimioAddr:  g_JtagSimioAccess
+  FreezeTimers:  y
+  AllowMmuSetup:  y
+  ExecOnStartCmds:  n
+  OnStartScript Script:
+    
+  ExecOnHaltCmds:  n
+  ExecOnHaltCmdsWhileHalted:  n
+  OnHaltScript Script:
+    Script is empty
+  EnableProgramTimeMeasurement:  n
+  TimerForPTM:  Default
+  DefUserStreamChannel:  0
+  DontUseCachedRegisters:  n
+  AllowBreakOnUpdateBreakpoints:  n
+  ClearDebugStatusOnHalt:  y
+  UseRestartWhileRunningHandling:  n
+  DoNotEnableSwBrk:  n
+  TargetAppHandshakeMode:  None
+  TargetAppHandshakeTimeout:  100
+  TargetAppHandshakeParameter0:  0x00000000
+  TargetAppHandshakeParameter1:  0x00000000
+  TargetAppHandshakeParameter2:  0x00000000
+  TargetAppHandshakeParameter3:  0x00000000
+  UseNexus:  y
+  DoSramInit:  y
+  ForceCacheFlush:  n
+  IgnoreLockedLines:  n
+  HandleWdtBug:  n
+  ForceEndOfReset:  n
+  UseHwResetMode:  n
+  HwResetMode:  Execute
+  WaitForEndOfBootCode:  n
+  HandleNexusAccessBug:  n
+  UseMasterNexusIfResetState:  y
+  UseLocalAddressTranslation:  y
+  Use64BitNexus:  n
+  InitSramOnlyWhenNotInitialized:  n
+  AllowHarrForUpdateDebugRegs:  n
+  HaltOnDnh:  y
+  AlwaysHaltOnDni:  y
+  EnableLowPowerDebugHandshake:  n
+  EnableLockstepDebug:  y
+  AddBranchBeforeGo:  n
+  InvalidTlbOnReset:  n
+  DoNotEnableTrapSwBrp:  n
+  AllowResetOnCheck:  n
+  BootPasswd0:  0xFEEDFACE
+  BootPasswd1:  0xCAFEBEEF
+  BootPasswd2:  0xFFFFFFFF
+  BootPasswd3:  0xFFFFFFFF
+  BootPasswd4:  0xFFFFFFFF
+  BootPasswd5:  0xFFFFFFFF
+  BootPasswd6:  0xFFFFFFFF
+  BootPasswd7:  0xFFFFFFFF
+  PasswordFile:  
+  UsePasswordForUnlockDevice:  y
+  DisableE2EECC:  n
+  UseCore0ForNexusMemoryAccessWhileRunning:  n
+  ForceDniForDebugger:  n
+  HandleOvRamInitViaNarWorkaround:  n
+  ApplySPC58NE84XoscWorkaround:  y
+  ApplyEigerEdJtagWorkaround:  n
+  IsUsedByTester:  n
+  Mpc57xxClearPeripheralDebugAtNextCheckUserAppWhenRunning:  n
+  SlaveHasHalted:  n
+
+JTAG target infos:
+  JTAG-ID:           0x00000000
+  UsedJtagClk:       0 kHz
+  ExtVoltage:        0.0 V
+  IntVoltageUsed:    n
+
+Target infos:
+  CoreName:  Core
+  FullCoreName:  Controller0.Core
+  ExtClock:  8000000
+  IntClock:  64000000
+  SysClock:  0
+  StmClock:  0
+  AccessToken:  0xA03D
+  HasNexus:  n
+  BigEndian:  n
+  CanSimio:  n
+  CanPhysicalAccess:  n
+  HasSpe:  n
+  NumOfSimioChannels:  0
+  JtagId:  0x00000000
+  IsEarlyStep:  n
+  IsMaster:  y
+  MasterCoreName:  
+  IsMasterEnabled:  y
+  IsSlave:  n
+  BuddyDeviceDetected:  n
+  EtkConnected:  n
+  Data TLB size on target:  0x00000000
+  Instruction TLB size on target:  0x00000000
+  Shared TLB size on target:  0x00000000
+  Number of data TLB entries:  0x00000000
+  Number of instruction TLB entries:  0x00000000
+  Number of shared TLB entries:  0x00000000
+  Extended E200 MMU:  n
+  E200 MPU:  n
+  Data cache size:  0x00000000
+  Data cache ways:  0x00000000
+  Data cache sets:  0x00000000
+  Data cache entry size:  0x00000000
+  Instruction cache size:  0x00000000
+  Instruction cache ways:  0x00000000
+  Instruction cache sets:  0x00000000
+  Instruction cache entry size:  0x00000000
+  Unified Cache:  n
+  MCM base address:  0xFFF40000
+  SIU base address:  0xC3F90000
+  Nexus On Slave:  n
+  Core Number:  0
+  Has Wdt bug:  n
+  Length of IR register:  0x00000005
+  Has Data Value comparators:  n
+  Reset Mode:  0x00000003
+  STM timer base address:  0xFFF3C000
+  MC_ME base address:  0xC3FDC000
+  Core in Lockstep mode:  n
+  Core in DPM mode:  n
+  Core is HSM:  n
+  Core is Master of HSM:  n
+  Name of other Master Core:  
+  HsmBootEnabled:  n
+  Target has Nexus access bug:  n
+  Target has unlock JTAG capability:  y
+  Unlock JTAG password len:  0x00000040
+  Has JTAG unlock enable bit:  y
+  ExecuteOpcodeAddr:  0xFFFFC000
+  IMEMBaseAddr:  0xFFFFFFFF
+  IMEMSize:  0x00000000
+  DMEMBaseAddr:  0xFFFFFFFF
+  DMEMSize:  0x00000000
+  BootCodeStartAddr:  0xFFFFFFFF
+  HasCJtag:  n
+  HasLfast:  n
+  HasJtagOverCan:  n
+  HasNpcLowPowerHandshake:  y
+  HasLockstepDebug:  n
+  TargetIsForSpc5UdeStk:  n
+  PllCalc:  UDE.SPC560BPllCalc
+  JtagIdWhiteList:  
+  JtagIdBlackList:  
+  DciPinControl:  
+  DciControl:  
+  ChipJtagTapNumber:  0x00000000
+  ChipJtagTapNumber:  0x00000001
+  ChipJtagTapNumber:  0x00000000
+  ChipJtagTapNumber:  0x00000000
+  JtagChainType:  UNKNOWN
+  JtagChainNumber:  0x00000000
+  PowerPc system type:  MPC56XX
+  PowerPc synchonized GO type:  NONE
+  InactiveAfterReset:  n
+  UseTrueInactiveState:  y
+  NumOfActiveCores:  1
+
+Communication device:
+  Type/Firmware:  
+  Serial Number:  0
+
+Communication protocol handler:
+  LastCmd:      0x0000
+  LastResult:   0x0000
+  ExpBytes:     0 (0x0000)
+  RetBytes:     0 (0x0000)
+  LastTimeout:  0
+
+Protocol diagnostic output:
+  Diagnostic output invalid !
+
+
+----------------------------------------------------------
+
+  Connection Failed Report from
+  Basic UDE Target Interface, Version: 1.19.9
+  created: 03/12/24, 18:08:24
+
+----------------------------------------------------------
+
+Windows version:
+  Win8 ()
+  Admin: yes
+
+UDE version:
+  Release:  2021.05
+  Build:    8426
+  Path:     C:\Program Files\pls\UDE Starterkit 2021
+
+Target configuration file:
+  C:\Users\amsb9\Documents\pls\UDESTK 2021\Targets\stm_spc560b_spc560b50_minimodule_debug_jtag.cfg
+
+Error messages:
+  PpcJtagTargIntf: Can't connect target !
+  PpcJtagTargIntf: Failed to open communication channel !
+  FtdiCommDev: Failed to open FTDI device driver !
+
+Settings:
+  PortType:  CommDev
+  CommDevSel:  PortType=USB,Type=FTDI
+  JtagViaPod:  n
+  TargetPort:  Default
+  JtagTapNumber:  0
+  JtagNumOfTaps:  1
+  JtagNumIrBefore:  0
+  JtagNumIrAfter:  0
+  UseExtendedCanId:  n
+  JtagOverCanIdA:  0x00000001
+  JtagOverCanIdB:  0x00000002
+  JtagOverCanIdC:  0x00000003
+  JtagOverCanIdD:  0x00000004
+  JtagOverCanIdE:  0x00000005
+  JtagmTckSel:  3
+  JtagmInterFrameTimer:  0
+  MaxJtagClk:  2500
+  AdaptiveJtagPhaseShift:  y
+  JtagMuxPort:  -1
+  JtagMuxWaitTime:  5
+  JtagIoType:  Jtag
+  EtksArbiterMode:  None
+  EtksMicroSecondTimeout:  100
+  CheckJtagId:  y
+  ConnOption:  Default
+  UseExtReset:  y
+  SetDebugEnableAb1DisablePin:  n
+  OpenDrainReset:  n
+  ResetWaitTime:  50
+  HaltAfterReset:  y
+  ChangeJtagClk:  4294967295
+  ExecInitCmds:  y
+  InvalidateCache:  n
+  ChangeMsr:  n
+  ChangeMsrValue:  0x00000000
+  ResetPulseLen:  10
+  InitScript Script:
+    // setup IVOPR
+    // points to internal memory at 0x40000000
+    SETSPR 0x3F 0x40000000 0xFFFFFFFF
+    
+    // disable watchdog
+    SET SWT_SR 0xC520
+    SET SWT_SR 0xD928
+    SET SWT_CR 0xFF00000A
+    
+    // enable peripherals in run modes
+    SET ME_RUN_PC0 0xFE
+    
+    // enable clocks
+    SET8 CGM_SC_DC0 0x80
+    SET8 CGM_SC_DC1 0x80
+    SET8 CGM_SC_DC2 0x80
+    
+    // Make DRUN configuration active
+    SET ME_MCTL 0x30005AF0
+    SET ME_MCTL 0x3000A50F
+    WAIT 0x5
+    
+    // setup SSCM error cfg for debug
+    SET16 SSCM_ERROR 0x3 0x3
+    
+  ExecOnConnectCmds:  n
+  OnConnectScript Script:
+    Script is empty
+  SimioAddr:  g_JtagSimioAccess
+  FreezeTimers:  y
+  AllowMmuSetup:  y
+  ExecOnStartCmds:  n
+  OnStartScript Script:
+    
+  ExecOnHaltCmds:  n
+  ExecOnHaltCmdsWhileHalted:  n
+  OnHaltScript Script:
+    Script is empty
+  EnableProgramTimeMeasurement:  n
+  TimerForPTM:  Default
+  DefUserStreamChannel:  0
+  DontUseCachedRegisters:  n
+  AllowBreakOnUpdateBreakpoints:  n
+  ClearDebugStatusOnHalt:  y
+  UseRestartWhileRunningHandling:  n
+  DoNotEnableSwBrk:  n
+  TargetAppHandshakeMode:  None
+  TargetAppHandshakeTimeout:  100
+  TargetAppHandshakeParameter0:  0x00000000
+  TargetAppHandshakeParameter1:  0x00000000
+  TargetAppHandshakeParameter2:  0x00000000
+  TargetAppHandshakeParameter3:  0x00000000
+  UseNexus:  y
+  DoSramInit:  y
+  ForceCacheFlush:  n
+  IgnoreLockedLines:  n
+  HandleWdtBug:  n
+  ForceEndOfReset:  n
+  UseHwResetMode:  n
+  HwResetMode:  Execute
+  WaitForEndOfBootCode:  n
+  HandleNexusAccessBug:  n
+  UseMasterNexusIfResetState:  y
+  UseLocalAddressTranslation:  y
+  Use64BitNexus:  n
+  InitSramOnlyWhenNotInitialized:  n
+  AllowHarrForUpdateDebugRegs:  n
+  HaltOnDnh:  y
+  AlwaysHaltOnDni:  y
+  EnableLowPowerDebugHandshake:  n
+  EnableLockstepDebug:  y
+  AddBranchBeforeGo:  n
+  InvalidTlbOnReset:  n
+  DoNotEnableTrapSwBrp:  n
+  AllowResetOnCheck:  n
+  BootPasswd0:  0xFEEDFACE
+  BootPasswd1:  0xCAFEBEEF
+  BootPasswd2:  0xFFFFFFFF
+  BootPasswd3:  0xFFFFFFFF
+  BootPasswd4:  0xFFFFFFFF
+  BootPasswd5:  0xFFFFFFFF
+  BootPasswd6:  0xFFFFFFFF
+  BootPasswd7:  0xFFFFFFFF
+  PasswordFile:  
+  UsePasswordForUnlockDevice:  y
+  DisableE2EECC:  n
+  UseCore0ForNexusMemoryAccessWhileRunning:  n
+  ForceDniForDebugger:  n
+  HandleOvRamInitViaNarWorkaround:  n
+  ApplySPC58NE84XoscWorkaround:  y
+  ApplyEigerEdJtagWorkaround:  n
+  IsUsedByTester:  n
+  Mpc57xxClearPeripheralDebugAtNextCheckUserAppWhenRunning:  n
+  SlaveHasHalted:  n
+
+JTAG target infos:
+  JTAG-ID:           0x00000000
+  UsedJtagClk:       0 kHz
+  ExtVoltage:        0.0 V
+  IntVoltageUsed:    n
+
+Target infos:
+  CoreName:  Core
+  FullCoreName:  Controller0.Core
+  ExtClock:  8000000
+  IntClock:  64000000
+  SysClock:  0
+  StmClock:  0
+  AccessToken:  0xB721
+  HasNexus:  n
+  BigEndian:  n
+  CanSimio:  n
+  CanPhysicalAccess:  n
+  HasSpe:  n
+  NumOfSimioChannels:  0
+  JtagId:  0x00000000
+  IsEarlyStep:  n
+  IsMaster:  y
+  MasterCoreName:  
+  IsMasterEnabled:  y
+  IsSlave:  n
+  BuddyDeviceDetected:  n
+  EtkConnected:  n
+  Data TLB size on target:  0x00000000
+  Instruction TLB size on target:  0x00000000
+  Shared TLB size on target:  0x00000000
+  Number of data TLB entries:  0x00000000
+  Number of instruction TLB entries:  0x00000000
+  Number of shared TLB entries:  0x00000000
+  Extended E200 MMU:  n
+  E200 MPU:  n
+  Data cache size:  0x00000000
+  Data cache ways:  0x00000000
+  Data cache sets:  0x00000000
+  Data cache entry size:  0x00000000
+  Instruction cache size:  0x00000000
+  Instruction cache ways:  0x00000000
+  Instruction cache sets:  0x00000000
+  Instruction cache entry size:  0x00000000
+  Unified Cache:  n
+  MCM base address:  0xFFF40000
+  SIU base address:  0xC3F90000
+  Nexus On Slave:  n
+  Core Number:  0
+  Has Wdt bug:  n
+  Length of IR register:  0x00000005
+  Has Data Value comparators:  n
+  Reset Mode:  0x00000003
+  STM timer base address:  0xFFF3C000
+  MC_ME base address:  0xC3FDC000
+  Core in Lockstep mode:  n
+  Core in DPM mode:  n
+  Core is HSM:  n
+  Core is Master of HSM:  n
+  Name of other Master Core:  
+  HsmBootEnabled:  n
+  Target has Nexus access bug:  n
+  Target has unlock JTAG capability:  y
+  Unlock JTAG password len:  0x00000040
+  Has JTAG unlock enable bit:  y
+  ExecuteOpcodeAddr:  0xFFFFC000
+  IMEMBaseAddr:  0xFFFFFFFF
+  IMEMSize:  0x00000000
+  DMEMBaseAddr:  0xFFFFFFFF
+  DMEMSize:  0x00000000
+  BootCodeStartAddr:  0xFFFFFFFF
+  HasCJtag:  n
+  HasLfast:  n
+  HasJtagOverCan:  n
+  HasNpcLowPowerHandshake:  y
+  HasLockstepDebug:  n
+  TargetIsForSpc5UdeStk:  n
+  PllCalc:  UDE.SPC560BPllCalc
+  JtagIdWhiteList:  
+  JtagIdBlackList:  
+  DciPinControl:  
+  DciControl:  
+  ChipJtagTapNumber:  0x00000000
+  ChipJtagTapNumber:  0x00000001
+  ChipJtagTapNumber:  0x00000000
+  ChipJtagTapNumber:  0x00000000
+  JtagChainType:  UNKNOWN
+  JtagChainNumber:  0x00000000
+  PowerPc system type:  MPC56XX
+  PowerPc synchonized GO type:  NONE
+  InactiveAfterReset:  n
+  UseTrueInactiveState:  y
+  NumOfActiveCores:  1
+
+Communication device:
+  Type/Firmware:  
+  Serial Number:  0
+
+Communication protocol handler:
+  LastCmd:      0x0000
+  LastResult:   0x0000
+  ExpBytes:     0 (0x0000)
+  RetBytes:     0 (0x0000)
+  LastTimeout:  0
+
+Protocol diagnostic output:
+  Diagnostic output invalid !
+
+
+----------------------------------------------------------
+
+  Connection Failed Report from
+  Basic UDE Target Interface, Version: 1.19.9
+  created: 03/12/24, 18:08:33
+
+----------------------------------------------------------
+
+Windows version:
+  Win8 ()
+  Admin: yes
+
+UDE version:
+  Release:  2021.05
+  Build:    8426
+  Path:     C:\Program Files\pls\UDE Starterkit 2021
+
+Target configuration file:
+  C:\Users\amsb9\Documents\pls\UDESTK 2021\Targets\stm_spc560b_spc560b50_minimodule_debug_jtag.cfg
+
+Error messages:
+  PpcJtagTargIntf: Can't connect target !
+  PpcJtagTargIntf: Failed to open communication channel !
+  FtdiCommDev: Failed to open FTDI device driver !
+
+Settings:
+  PortType:  CommDev
+  CommDevSel:  PortType=USB,Type=FTDI
+  JtagViaPod:  n
+  TargetPort:  Default
+  JtagTapNumber:  0
+  JtagNumOfTaps:  1
+  JtagNumIrBefore:  0
+  JtagNumIrAfter:  0
+  UseExtendedCanId:  n
+  JtagOverCanIdA:  0x00000001
+  JtagOverCanIdB:  0x00000002
+  JtagOverCanIdC:  0x00000003
+  JtagOverCanIdD:  0x00000004
+  JtagOverCanIdE:  0x00000005
+  JtagmTckSel:  3
+  JtagmInterFrameTimer:  0
+  MaxJtagClk:  2500
+  AdaptiveJtagPhaseShift:  y
+  JtagMuxPort:  -1
+  JtagMuxWaitTime:  5
+  JtagIoType:  Jtag
+  EtksArbiterMode:  None
+  EtksMicroSecondTimeout:  100
+  CheckJtagId:  y
+  ConnOption:  Default
+  UseExtReset:  y
+  SetDebugEnableAb1DisablePin:  n
+  OpenDrainReset:  n
+  ResetWaitTime:  50
+  HaltAfterReset:  y
+  ChangeJtagClk:  4294967295
+  ExecInitCmds:  y
+  InvalidateCache:  n
+  ChangeMsr:  n
+  ChangeMsrValue:  0x00000000
+  ResetPulseLen:  10
+  InitScript Script:
+    // setup IVOPR
+    // points to internal memory at 0x40000000
+    SETSPR 0x3F 0x40000000 0xFFFFFFFF
+    
+    // disable watchdog
+    SET SWT_SR 0xC520
+    SET SWT_SR 0xD928
+    SET SWT_CR 0xFF00000A
+    
+    // enable peripherals in run modes
+    SET ME_RUN_PC0 0xFE
+    
+    // enable clocks
+    SET8 CGM_SC_DC0 0x80
+    SET8 CGM_SC_DC1 0x80
+    SET8 CGM_SC_DC2 0x80
+    
+    // Make DRUN configuration active
+    SET ME_MCTL 0x30005AF0
+    SET ME_MCTL 0x3000A50F
+    WAIT 0x5
+    
+    // setup SSCM error cfg for debug
+    SET16 SSCM_ERROR 0x3 0x3
+    
+  ExecOnConnectCmds:  n
+  OnConnectScript Script:
+    Script is empty
+  SimioAddr:  g_JtagSimioAccess
+  FreezeTimers:  y
+  AllowMmuSetup:  y
+  ExecOnStartCmds:  n
+  OnStartScript Script:
+    
+  ExecOnHaltCmds:  n
+  ExecOnHaltCmdsWhileHalted:  n
+  OnHaltScript Script:
+    Script is empty
+  EnableProgramTimeMeasurement:  n
+  TimerForPTM:  Default
+  DefUserStreamChannel:  0
+  DontUseCachedRegisters:  n
+  AllowBreakOnUpdateBreakpoints:  n
+  ClearDebugStatusOnHalt:  y
+  UseRestartWhileRunningHandling:  n
+  DoNotEnableSwBrk:  n
+  TargetAppHandshakeMode:  None
+  TargetAppHandshakeTimeout:  100
+  TargetAppHandshakeParameter0:  0x00000000
+  TargetAppHandshakeParameter1:  0x00000000
+  TargetAppHandshakeParameter2:  0x00000000
+  TargetAppHandshakeParameter3:  0x00000000
+  UseNexus:  y
+  DoSramInit:  y
+  ForceCacheFlush:  n
+  IgnoreLockedLines:  n
+  HandleWdtBug:  n
+  ForceEndOfReset:  n
+  UseHwResetMode:  n
+  HwResetMode:  Execute
+  WaitForEndOfBootCode:  n
+  HandleNexusAccessBug:  n
+  UseMasterNexusIfResetState:  y
+  UseLocalAddressTranslation:  y
+  Use64BitNexus:  n
+  InitSramOnlyWhenNotInitialized:  n
+  AllowHarrForUpdateDebugRegs:  n
+  HaltOnDnh:  y
+  AlwaysHaltOnDni:  y
+  EnableLowPowerDebugHandshake:  n
+  EnableLockstepDebug:  y
+  AddBranchBeforeGo:  n
+  InvalidTlbOnReset:  n
+  DoNotEnableTrapSwBrp:  n
+  AllowResetOnCheck:  n
+  BootPasswd0:  0xFEEDFACE
+  BootPasswd1:  0xCAFEBEEF
+  BootPasswd2:  0xFFFFFFFF
+  BootPasswd3:  0xFFFFFFFF
+  BootPasswd4:  0xFFFFFFFF
+  BootPasswd5:  0xFFFFFFFF
+  BootPasswd6:  0xFFFFFFFF
+  BootPasswd7:  0xFFFFFFFF
+  PasswordFile:  
+  UsePasswordForUnlockDevice:  y
+  DisableE2EECC:  n
+  UseCore0ForNexusMemoryAccessWhileRunning:  n
+  ForceDniForDebugger:  n
+  HandleOvRamInitViaNarWorkaround:  n
+  ApplySPC58NE84XoscWorkaround:  y
+  ApplyEigerEdJtagWorkaround:  n
+  IsUsedByTester:  n
+  Mpc57xxClearPeripheralDebugAtNextCheckUserAppWhenRunning:  n
+  SlaveHasHalted:  n
+
+JTAG target infos:
+  JTAG-ID:           0x00000000
+  UsedJtagClk:       0 kHz
+  ExtVoltage:        0.0 V
+  IntVoltageUsed:    n
+
+Target infos:
+  CoreName:  Core
+  FullCoreName:  Controller0.Core
+  ExtClock:  8000000
+  IntClock:  64000000
+  SysClock:  0
+  StmClock:  0
+  AccessToken:  0xDB52
+  HasNexus:  n
+  BigEndian:  n
+  CanSimio:  n
+  CanPhysicalAccess:  n
+  HasSpe:  n
+  NumOfSimioChannels:  0
+  JtagId:  0x00000000
+  IsEarlyStep:  n
+  IsMaster:  y
+  MasterCoreName:  
+  IsMasterEnabled:  y
+  IsSlave:  n
+  BuddyDeviceDetected:  n
+  EtkConnected:  n
+  Data TLB size on target:  0x00000000
+  Instruction TLB size on target:  0x00000000
+  Shared TLB size on target:  0x00000000
+  Number of data TLB entries:  0x00000000
+  Number of instruction TLB entries:  0x00000000
+  Number of shared TLB entries:  0x00000000
+  Extended E200 MMU:  n
+  E200 MPU:  n
+  Data cache size:  0x00000000
+  Data cache ways:  0x00000000
+  Data cache sets:  0x00000000
+  Data cache entry size:  0x00000000
+  Instruction cache size:  0x00000000
+  Instruction cache ways:  0x00000000
+  Instruction cache sets:  0x00000000
+  Instruction cache entry size:  0x00000000
+  Unified Cache:  n
+  MCM base address:  0xFFF40000
+  SIU base address:  0xC3F90000
+  Nexus On Slave:  n
+  Core Number:  0
+  Has Wdt bug:  n
+  Length of IR register:  0x00000005
+  Has Data Value comparators:  n
+  Reset Mode:  0x00000003
+  STM timer base address:  0xFFF3C000
+  MC_ME base address:  0xC3FDC000
+  Core in Lockstep mode:  n
+  Core in DPM mode:  n
+  Core is HSM:  n
+  Core is Master of HSM:  n
+  Name of other Master Core:  
+  HsmBootEnabled:  n
+  Target has Nexus access bug:  n
+  Target has unlock JTAG capability:  y
+  Unlock JTAG password len:  0x00000040
+  Has JTAG unlock enable bit:  y
+  ExecuteOpcodeAddr:  0xFFFFC000
+  IMEMBaseAddr:  0xFFFFFFFF
+  IMEMSize:  0x00000000
+  DMEMBaseAddr:  0xFFFFFFFF
+  DMEMSize:  0x00000000
+  BootCodeStartAddr:  0xFFFFFFFF
+  HasCJtag:  n
+  HasLfast:  n
+  HasJtagOverCan:  n
+  HasNpcLowPowerHandshake:  y
+  HasLockstepDebug:  n
+  TargetIsForSpc5UdeStk:  n
+  PllCalc:  UDE.SPC560BPllCalc
+  JtagIdWhiteList:  
+  JtagIdBlackList:  
+  DciPinControl:  
+  DciControl:  
+  ChipJtagTapNumber:  0x00000000
+  ChipJtagTapNumber:  0x00000001
+  ChipJtagTapNumber:  0x00000000
+  ChipJtagTapNumber:  0x00000000
+  JtagChainType:  UNKNOWN
+  JtagChainNumber:  0x00000000
+  PowerPc system type:  MPC56XX
+  PowerPc synchonized GO type:  NONE
+  InactiveAfterReset:  n
+  UseTrueInactiveState:  y
+  NumOfActiveCores:  1
+
+Communication device:
+  Type/Firmware:  
+  Serial Number:  0
+
+Communication protocol handler:
+  LastCmd:      0x0000
+  LastResult:   0x0000
+  ExpBytes:     0 (0x0000)
+  RetBytes:     0 (0x0000)
+  LastTimeout:  0
+
+Protocol diagnostic output:
+  Diagnostic output invalid !
+
+
+----------------------------------------------------------
+
+  Connection Failed Report from
+  Basic UDE Target Interface, Version: 1.19.9
+  created: 03/12/24, 18:08:42
+
+----------------------------------------------------------
+
+Windows version:
+  Win8 ()
+  Admin: yes
+
+UDE version:
+  Release:  2021.05
+  Build:    8426
+  Path:     C:\Program Files\pls\UDE Starterkit 2021
+
+Target configuration file:
+  C:\Users\amsb9\Documents\pls\UDESTK 2021\Targets\stm_spc560b_spc560b50_minimodule_debug_jtag.cfg
+
+Error messages:
+  PpcJtagTargIntf: Can't connect target !
+  PpcJtagTargIntf: No JTAG client found !
+Please check:
+- target power supply
+- JTAG cable connection
+- target configuration
+
+Settings:
+  PortType:  CommDev
+  CommDevSel:  PortType=USB,Type=FTDI
+  JtagViaPod:  n
+  TargetPort:  Default
+  JtagTapNumber:  0
+  JtagNumOfTaps:  1
+  JtagNumIrBefore:  0
+  JtagNumIrAfter:  0
+  UseExtendedCanId:  n
+  JtagOverCanIdA:  0x00000001
+  JtagOverCanIdB:  0x00000002
+  JtagOverCanIdC:  0x00000003
+  JtagOverCanIdD:  0x00000004
+  JtagOverCanIdE:  0x00000005
+  JtagmTckSel:  3
+  JtagmInterFrameTimer:  0
+  MaxJtagClk:  2500
+  AdaptiveJtagPhaseShift:  y
+  JtagMuxPort:  -1
+  JtagMuxWaitTime:  5
+  JtagIoType:  Jtag
+  EtksArbiterMode:  None
+  EtksMicroSecondTimeout:  100
+  CheckJtagId:  y
+  ConnOption:  Default
+  UseExtReset:  y
+  SetDebugEnableAb1DisablePin:  n
+  OpenDrainReset:  n
+  ResetWaitTime:  50
+  HaltAfterReset:  y
+  ChangeJtagClk:  4294967295
+  ExecInitCmds:  y
+  InvalidateCache:  n
+  ChangeMsr:  n
+  ChangeMsrValue:  0x00000000
+  ResetPulseLen:  10
+  InitScript Script:
+    // setup IVOPR
+    // points to internal memory at 0x40000000
+    SETSPR 0x3F 0x40000000 0xFFFFFFFF
+    
+    // disable watchdog
+    SET SWT_SR 0xC520
+    SET SWT_SR 0xD928
+    SET SWT_CR 0xFF00000A
+    
+    // enable peripherals in run modes
+    SET ME_RUN_PC0 0xFE
+    
+    // enable clocks
+    SET8 CGM_SC_DC0 0x80
+    SET8 CGM_SC_DC1 0x80
+    SET8 CGM_SC_DC2 0x80
+    
+    // Make DRUN configuration active
+    SET ME_MCTL 0x30005AF0
+    SET ME_MCTL 0x3000A50F
+    WAIT 0x5
+    
+    // setup SSCM error cfg for debug
+    SET16 SSCM_ERROR 0x3 0x3
+    
+  ExecOnConnectCmds:  n
+  OnConnectScript Script:
+    Script is empty
+  SimioAddr:  g_JtagSimioAccess
+  FreezeTimers:  y
+  AllowMmuSetup:  y
+  ExecOnStartCmds:  n
+  OnStartScript Script:
+    
+  ExecOnHaltCmds:  n
+  ExecOnHaltCmdsWhileHalted:  n
+  OnHaltScript Script:
+    Script is empty
+  EnableProgramTimeMeasurement:  n
+  TimerForPTM:  Default
+  DefUserStreamChannel:  0
+  DontUseCachedRegisters:  n
+  AllowBreakOnUpdateBreakpoints:  n
+  ClearDebugStatusOnHalt:  y
+  UseRestartWhileRunningHandling:  n
+  DoNotEnableSwBrk:  n
+  TargetAppHandshakeMode:  None
+  TargetAppHandshakeTimeout:  100
+  TargetAppHandshakeParameter0:  0x00000000
+  TargetAppHandshakeParameter1:  0x00000000
+  TargetAppHandshakeParameter2:  0x00000000
+  TargetAppHandshakeParameter3:  0x00000000
+  UseNexus:  y
+  DoSramInit:  y
+  ForceCacheFlush:  n
+  IgnoreLockedLines:  n
+  HandleWdtBug:  n
+  ForceEndOfReset:  n
+  UseHwResetMode:  n
+  HwResetMode:  Execute
+  WaitForEndOfBootCode:  n
+  HandleNexusAccessBug:  n
+  UseMasterNexusIfResetState:  y
+  UseLocalAddressTranslation:  y
+  Use64BitNexus:  n
+  InitSramOnlyWhenNotInitialized:  n
+  AllowHarrForUpdateDebugRegs:  n
+  HaltOnDnh:  y
+  AlwaysHaltOnDni:  y
+  EnableLowPowerDebugHandshake:  n
+  EnableLockstepDebug:  y
+  AddBranchBeforeGo:  n
+  InvalidTlbOnReset:  n
+  DoNotEnableTrapSwBrp:  n
+  AllowResetOnCheck:  n
+  BootPasswd0:  0xFEEDFACE
+  BootPasswd1:  0xCAFEBEEF
+  BootPasswd2:  0xFFFFFFFF
+  BootPasswd3:  0xFFFFFFFF
+  BootPasswd4:  0xFFFFFFFF
+  BootPasswd5:  0xFFFFFFFF
+  BootPasswd6:  0xFFFFFFFF
+  BootPasswd7:  0xFFFFFFFF
+  PasswordFile:  
+  UsePasswordForUnlockDevice:  y
+  DisableE2EECC:  n
+  UseCore0ForNexusMemoryAccessWhileRunning:  n
+  ForceDniForDebugger:  n
+  HandleOvRamInitViaNarWorkaround:  n
+  ApplySPC58NE84XoscWorkaround:  y
+  ApplyEigerEdJtagWorkaround:  n
+  IsUsedByTester:  n
+  Mpc57xxClearPeripheralDebugAtNextCheckUserAppWhenRunning:  n
+  SlaveHasHalted:  n
+
+JTAG target infos:
+  JTAG-ID:           0x00000000
+  UsedJtagClk:       0 kHz
+  ExtVoltage:        0.0 V
+  IntVoltageUsed:    n
+
+Target infos:
+  CoreName:  Core
+  FullCoreName:  Controller0.Core
+  ExtClock:  8000000
+  IntClock:  64000000
+  SysClock:  0
+  StmClock:  0
+  AccessToken:  0xF10D
+  HasNexus:  n
+  BigEndian:  n
+  CanSimio:  n
+  CanPhysicalAccess:  n
+  HasSpe:  n
+  NumOfSimioChannels:  0
+  JtagId:  0x00000000
+  IsEarlyStep:  n
+  IsMaster:  y
+  MasterCoreName:  
+  IsMasterEnabled:  y
+  IsSlave:  n
+  BuddyDeviceDetected:  n
+  EtkConnected:  n
+  Data TLB size on target:  0x00000000
+  Instruction TLB size on target:  0x00000000
+  Shared TLB size on target:  0x00000000
+  Number of data TLB entries:  0x00000000
+  Number of instruction TLB entries:  0x00000000
+  Number of shared TLB entries:  0x00000000
+  Extended E200 MMU:  n
+  E200 MPU:  n
+  Data cache size:  0x00000000
+  Data cache ways:  0x00000000
+  Data cache sets:  0x00000000
+  Data cache entry size:  0x00000000
+  Instruction cache size:  0x00000000
+  Instruction cache ways:  0x00000000
+  Instruction cache sets:  0x00000000
+  Instruction cache entry size:  0x00000000
+  Unified Cache:  n
+  MCM base address:  0xFFF40000
+  SIU base address:  0xC3F90000
+  Nexus On Slave:  n
+  Core Number:  0
+  Has Wdt bug:  n
+  Length of IR register:  0x00000005
+  Has Data Value comparators:  n
+  Reset Mode:  0x00000003
+  STM timer base address:  0xFFF3C000
+  MC_ME base address:  0xC3FDC000
+  Core in Lockstep mode:  n
+  Core in DPM mode:  n
+  Core is HSM:  n
+  Core is Master of HSM:  n
+  Name of other Master Core:  
+  HsmBootEnabled:  n
+  Target has Nexus access bug:  n
+  Target has unlock JTAG capability:  y
+  Unlock JTAG password len:  0x00000040
+  Has JTAG unlock enable bit:  y
+  ExecuteOpcodeAddr:  0xFFFFC000
+  IMEMBaseAddr:  0xFFFFFFFF
+  IMEMSize:  0x00000000
+  DMEMBaseAddr:  0xFFFFFFFF
+  DMEMSize:  0x00000000
+  BootCodeStartAddr:  0xFFFFFFFF
+  HasCJtag:  n
+  HasLfast:  n
+  HasJtagOverCan:  n
+  HasNpcLowPowerHandshake:  y
+  HasLockstepDebug:  n
+  TargetIsForSpc5UdeStk:  n
+  PllCalc:  UDE.SPC560BPllCalc
+  JtagIdWhiteList:  
+  JtagIdBlackList:  
+  DciPinControl:  
+  DciControl:  
+  ChipJtagTapNumber:  0x00000000
+  ChipJtagTapNumber:  0x00000001
+  ChipJtagTapNumber:  0x00000000
+  ChipJtagTapNumber:  0x00000000
+  JtagChainType:  UNKNOWN
+  JtagChainNumber:  0x00000000
+  PowerPc system type:  MPC56XX
+  PowerPc synchonized GO type:  NONE
+  InactiveAfterReset:  n
+  UseTrueInactiveState:  y
+  NumOfActiveCores:  1
+
+Communication device:
+  Type/Firmware:  FtdiCommDev V2.2.1
+  Serial Number:  42476
+
+Communication protocol handler:
+  LastCmd:      0x0410
+  LastResult:   0xC000
+  ExpBytes:     580 (0x0244)
+  RetBytes:     580 (0x0244)
+  LastTimeout:  120020
+
+Protocol diagnostic output:
+  LastJtagApiAddr:   0x00000000
+  LastJtagApiSpr:    0x00000000
+  LastJtagApiDcr:    0x00000000
+  LastJtagApiError:  0x00000000
+  LastJtagApiStatus: 0x00000000
+  JtagApiErrorLine:  1721
+  JtagApiAddInfo0:   0x00000000
+  JtagApiAddInfo1:   0x00000000
+  ProtErrorLine:     5218
+  LowLevelDiag0:     DEADBEEF (3735928559)
+  LowLevelDiag1:     DEADBEEF (3735928559)
+  LowLevelDiag2:     DEADBEEF (3735928559)
+  LowLevelDiag3:     DEADBEEF (3735928559)
+
+
+----------------------------------------------------------
+
+  Connection Failed Report from
+  Basic UDE Target Interface, Version: 1.19.9
+  created: 03/12/24, 18:08:56
+
+----------------------------------------------------------
+
+Windows version:
+  Win8 ()
+  Admin: yes
+
+UDE version:
+  Release:  2021.05
+  Build:    8426
+  Path:     C:\Program Files\pls\UDE Starterkit 2021
+
+Target configuration file:
+  C:\Users\amsb9\Documents\pls\UDESTK 2021\Targets\stm_spc560b_spc560b50_minimodule_debug_jtag.cfg
+
+Error messages:
+  PpcJtagTargIntf: Can't connect target !
+  PpcJtagTargIntf: No JTAG client found !
+Please check:
+- target power supply
+- JTAG cable connection
+- target configuration
+
+Settings:
+  PortType:  CommDev
+  CommDevSel:  PortType=USB,Type=FTDI
+  JtagViaPod:  n
+  TargetPort:  Default
+  JtagTapNumber:  0
+  JtagNumOfTaps:  1
+  JtagNumIrBefore:  0
+  JtagNumIrAfter:  0
+  UseExtendedCanId:  n
+  JtagOverCanIdA:  0x00000001
+  JtagOverCanIdB:  0x00000002
+  JtagOverCanIdC:  0x00000003
+  JtagOverCanIdD:  0x00000004
+  JtagOverCanIdE:  0x00000005
+  JtagmTckSel:  3
+  JtagmInterFrameTimer:  0
+  MaxJtagClk:  2500
+  AdaptiveJtagPhaseShift:  y
+  JtagMuxPort:  -1
+  JtagMuxWaitTime:  5
+  JtagIoType:  Jtag
+  EtksArbiterMode:  None
+  EtksMicroSecondTimeout:  100
+  CheckJtagId:  y
+  ConnOption:  Default
+  UseExtReset:  y
+  SetDebugEnableAb1DisablePin:  n
+  OpenDrainReset:  n
+  ResetWaitTime:  50
+  HaltAfterReset:  y
+  ChangeJtagClk:  4294967295
+  ExecInitCmds:  y
+  InvalidateCache:  n
+  ChangeMsr:  n
+  ChangeMsrValue:  0x00000000
+  ResetPulseLen:  10
+  InitScript Script:
+    // setup IVOPR
+    // points to internal memory at 0x40000000
+    SETSPR 0x3F 0x40000000 0xFFFFFFFF
+    
+    // disable watchdog
+    SET SWT_SR 0xC520
+    SET SWT_SR 0xD928
+    SET SWT_CR 0xFF00000A
+    
+    // enable peripherals in run modes
+    SET ME_RUN_PC0 0xFE
+    
+    // enable clocks
+    SET8 CGM_SC_DC0 0x80
+    SET8 CGM_SC_DC1 0x80
+    SET8 CGM_SC_DC2 0x80
+    
+    // Make DRUN configuration active
+    SET ME_MCTL 0x30005AF0
+    SET ME_MCTL 0x3000A50F
+    WAIT 0x5
+    
+    // setup SSCM error cfg for debug
+    SET16 SSCM_ERROR 0x3 0x3
+    
+  ExecOnConnectCmds:  n
+  OnConnectScript Script:
+    Script is empty
+  SimioAddr:  g_JtagSimioAccess
+  FreezeTimers:  y
+  AllowMmuSetup:  y
+  ExecOnStartCmds:  n
+  OnStartScript Script:
+    
+  ExecOnHaltCmds:  n
+  ExecOnHaltCmdsWhileHalted:  n
+  OnHaltScript Script:
+    Script is empty
+  EnableProgramTimeMeasurement:  n
+  TimerForPTM:  Default
+  DefUserStreamChannel:  0
+  DontUseCachedRegisters:  n
+  AllowBreakOnUpdateBreakpoints:  n
+  ClearDebugStatusOnHalt:  y
+  UseRestartWhileRunningHandling:  n
+  DoNotEnableSwBrk:  n
+  TargetAppHandshakeMode:  None
+  TargetAppHandshakeTimeout:  100
+  TargetAppHandshakeParameter0:  0x00000000
+  TargetAppHandshakeParameter1:  0x00000000
+  TargetAppHandshakeParameter2:  0x00000000
+  TargetAppHandshakeParameter3:  0x00000000
+  UseNexus:  y
+  DoSramInit:  y
+  ForceCacheFlush:  n
+  IgnoreLockedLines:  n
+  HandleWdtBug:  n
+  ForceEndOfReset:  n
+  UseHwResetMode:  n
+  HwResetMode:  Execute
+  WaitForEndOfBootCode:  n
+  HandleNexusAccessBug:  n
+  UseMasterNexusIfResetState:  y
+  UseLocalAddressTranslation:  y
+  Use64BitNexus:  n
+  InitSramOnlyWhenNotInitialized:  n
+  AllowHarrForUpdateDebugRegs:  n
+  HaltOnDnh:  y
+  AlwaysHaltOnDni:  y
+  EnableLowPowerDebugHandshake:  n
+  EnableLockstepDebug:  y
+  AddBranchBeforeGo:  n
+  InvalidTlbOnReset:  n
+  DoNotEnableTrapSwBrp:  n
+  AllowResetOnCheck:  n
+  BootPasswd0:  0xFEEDFACE
+  BootPasswd1:  0xCAFEBEEF
+  BootPasswd2:  0xFFFFFFFF
+  BootPasswd3:  0xFFFFFFFF
+  BootPasswd4:  0xFFFFFFFF
+  BootPasswd5:  0xFFFFFFFF
+  BootPasswd6:  0xFFFFFFFF
+  BootPasswd7:  0xFFFFFFFF
+  PasswordFile:  
+  UsePasswordForUnlockDevice:  y
+  DisableE2EECC:  n
+  UseCore0ForNexusMemoryAccessWhileRunning:  n
+  ForceDniForDebugger:  n
+  HandleOvRamInitViaNarWorkaround:  n
+  ApplySPC58NE84XoscWorkaround:  y
+  ApplyEigerEdJtagWorkaround:  n
+  IsUsedByTester:  n
+  Mpc57xxClearPeripheralDebugAtNextCheckUserAppWhenRunning:  n
+  SlaveHasHalted:  n
+
+JTAG target infos:
+  JTAG-ID:           0x00000000
+  UsedJtagClk:       2000 kHz
+  ExtVoltage:        0.0 V
+  IntVoltageUsed:    n
+
+Target infos:
+  CoreName:  Core
+  FullCoreName:  Controller0.Core
+  ExtClock:  8000000
+  IntClock:  64000000
+  SysClock:  0
+  StmClock:  0
+  AccessToken:  0x3355
+  HasNexus:  n
+  BigEndian:  n
+  CanSimio:  n
+  CanPhysicalAccess:  n
+  HasSpe:  n
+  NumOfSimioChannels:  0
+  JtagId:  0x00000000
+  IsEarlyStep:  n
+  IsMaster:  y
+  MasterCoreName:  
+  IsMasterEnabled:  y
+  IsSlave:  n
+  BuddyDeviceDetected:  n
+  EtkConnected:  n
+  Data TLB size on target:  0x00000000
+  Instruction TLB size on target:  0x00000000
+  Shared TLB size on target:  0x00000000
+  Number of data TLB entries:  0x00000000
+  Number of instruction TLB entries:  0x00000000
+  Number of shared TLB entries:  0x00000000
+  Extended E200 MMU:  n
+  E200 MPU:  n
+  Data cache size:  0x00000000
+  Data cache ways:  0x00000000
+  Data cache sets:  0x00000000
+  Data cache entry size:  0x00000000
+  Instruction cache size:  0x00000000
+  Instruction cache ways:  0x00000000
+  Instruction cache sets:  0x00000000
+  Instruction cache entry size:  0x00000000
+  Unified Cache:  n
+  MCM base address:  0xFFF40000
+  SIU base address:  0xC3F90000
+  Nexus On Slave:  n
+  Core Number:  0
+  Has Wdt bug:  n
+  Length of IR register:  0x00000005
+  Has Data Value comparators:  n
+  Reset Mode:  0x00000003
+  STM timer base address:  0xFFF3C000
+  MC_ME base address:  0xC3FDC000
+  Core in Lockstep mode:  n
+  Core in DPM mode:  n
+  Core is HSM:  n
+  Core is Master of HSM:  n
+  Name of other Master Core:  
+  HsmBootEnabled:  n
+  Target has Nexus access bug:  n
+  Target has unlock JTAG capability:  y
+  Unlock JTAG password len:  0x00000040
+  Has JTAG unlock enable bit:  y
+  ExecuteOpcodeAddr:  0xFFFFC000
+  IMEMBaseAddr:  0xFFFFFFFF
+  IMEMSize:  0x00000000
+  DMEMBaseAddr:  0xFFFFFFFF
+  DMEMSize:  0x00000000
+  BootCodeStartAddr:  0xFFFFFFFF
+  HasCJtag:  n
+  HasLfast:  n
+  HasJtagOverCan:  n
+  HasNpcLowPowerHandshake:  y
+  HasLockstepDebug:  n
+  TargetIsForSpc5UdeStk:  n
+  PllCalc:  UDE.SPC560BPllCalc
+  JtagIdWhiteList:  
+  JtagIdBlackList:  
+  DciPinControl:  
+  DciControl:  
+  ChipJtagTapNumber:  0x00000000
+  ChipJtagTapNumber:  0x00000001
+  ChipJtagTapNumber:  0x00000000
+  ChipJtagTapNumber:  0x00000000
+  JtagChainType:  UNKNOWN
+  JtagChainNumber:  0x00000000
+  PowerPc system type:  MPC56XX
+  PowerPc synchonized GO type:  NONE
+  InactiveAfterReset:  n
+  UseTrueInactiveState:  y
+  NumOfActiveCores:  1
+
+Communication device:
+  Type/Firmware:  FtdiCommDev V2.2.1
+  Serial Number:  42476
+
+Communication protocol handler:
+  LastCmd:      0x0410
+  LastResult:   0xC000
+  ExpBytes:     580 (0x0244)
+  RetBytes:     580 (0x0244)
+  LastTimeout:  120020
+
+Protocol diagnostic output:
+  LastJtagApiAddr:   0x00000000
+  LastJtagApiSpr:    0x00000000
+  LastJtagApiDcr:    0x00000000
+  LastJtagApiError:  0x00000000
+  LastJtagApiStatus: 0x00000000
+  JtagApiErrorLine:  1721
+  JtagApiAddInfo0:   0x00000000
+  JtagApiAddInfo1:   0x00000000
+  ProtErrorLine:     5218
+  LowLevelDiag0:     DEADBEEF (3735928559)
+  LowLevelDiag1:     DEADBEEF (3735928559)
+  LowLevelDiag2:     DEADBEEF (3735928559)
+  LowLevelDiag3:     DEADBEEF (3735928559)
+
+
+----------------------------------------------------------
+
+  Connection Failed Report from
+  Basic UDE Target Interface, Version: 1.19.9
+  created: 03/12/24, 18:09:10
+
+----------------------------------------------------------
+
+Windows version:
+  Win8 ()
+  Admin: yes
+
+UDE version:
+  Release:  2021.05
+  Build:    8426
+  Path:     C:\Program Files\pls\UDE Starterkit 2021
+
+Target configuration file:
+  C:\Users\amsb9\Documents\pls\UDESTK 2021\Targets\stm_spc560b_spc560b50_minimodule_debug_jtag.cfg
+
+Error messages:
+  PpcJtagTargIntf: Can't connect target !
+  PpcJtagTargIntf: Failed to open communication channel !
+  FtdiCommDev: Failed to open FTDI device driver !
+
+Settings:
+  PortType:  CommDev
+  CommDevSel:  PortType=USB,Type=FTDI
+  JtagViaPod:  n
+  TargetPort:  Default
+  JtagTapNumber:  0
+  JtagNumOfTaps:  1
+  JtagNumIrBefore:  0
+  JtagNumIrAfter:  0
+  UseExtendedCanId:  n
+  JtagOverCanIdA:  0x00000001
+  JtagOverCanIdB:  0x00000002
+  JtagOverCanIdC:  0x00000003
+  JtagOverCanIdD:  0x00000004
+  JtagOverCanIdE:  0x00000005
+  JtagmTckSel:  3
+  JtagmInterFrameTimer:  0
+  MaxJtagClk:  2500
+  AdaptiveJtagPhaseShift:  y
+  JtagMuxPort:  -1
+  JtagMuxWaitTime:  5
+  JtagIoType:  Jtag
+  EtksArbiterMode:  None
+  EtksMicroSecondTimeout:  100
+  CheckJtagId:  y
+  ConnOption:  Default
+  UseExtReset:  y
+  SetDebugEnableAb1DisablePin:  n
+  OpenDrainReset:  n
+  ResetWaitTime:  50
+  HaltAfterReset:  y
+  ChangeJtagClk:  4294967295
+  ExecInitCmds:  y
+  InvalidateCache:  n
+  ChangeMsr:  n
+  ChangeMsrValue:  0x00000000
+  ResetPulseLen:  10
+  InitScript Script:
+    // setup IVOPR
+    // points to internal memory at 0x40000000
+    SETSPR 0x3F 0x40000000 0xFFFFFFFF
+    
+    // disable watchdog
+    SET SWT_SR 0xC520
+    SET SWT_SR 0xD928
+    SET SWT_CR 0xFF00000A
+    
+    // enable peripherals in run modes
+    SET ME_RUN_PC0 0xFE
+    
+    // enable clocks
+    SET8 CGM_SC_DC0 0x80
+    SET8 CGM_SC_DC1 0x80
+    SET8 CGM_SC_DC2 0x80
+    
+    // Make DRUN configuration active
+    SET ME_MCTL 0x30005AF0
+    SET ME_MCTL 0x3000A50F
+    WAIT 0x5
+    
+    // setup SSCM error cfg for debug
+    SET16 SSCM_ERROR 0x3 0x3
+    
+  ExecOnConnectCmds:  n
+  OnConnectScript Script:
+    Script is empty
+  SimioAddr:  g_JtagSimioAccess
+  FreezeTimers:  y
+  AllowMmuSetup:  y
+  ExecOnStartCmds:  n
+  OnStartScript Script:
+    
+  ExecOnHaltCmds:  n
+  ExecOnHaltCmdsWhileHalted:  n
+  OnHaltScript Script:
+    Script is empty
+  EnableProgramTimeMeasurement:  n
+  TimerForPTM:  Default
+  DefUserStreamChannel:  0
+  DontUseCachedRegisters:  n
+  AllowBreakOnUpdateBreakpoints:  n
+  ClearDebugStatusOnHalt:  y
+  UseRestartWhileRunningHandling:  n
+  DoNotEnableSwBrk:  n
+  TargetAppHandshakeMode:  None
+  TargetAppHandshakeTimeout:  100
+  TargetAppHandshakeParameter0:  0x00000000
+  TargetAppHandshakeParameter1:  0x00000000
+  TargetAppHandshakeParameter2:  0x00000000
+  TargetAppHandshakeParameter3:  0x00000000
+  UseNexus:  y
+  DoSramInit:  y
+  ForceCacheFlush:  n
+  IgnoreLockedLines:  n
+  HandleWdtBug:  n
+  ForceEndOfReset:  n
+  UseHwResetMode:  n
+  HwResetMode:  Execute
+  WaitForEndOfBootCode:  n
+  HandleNexusAccessBug:  n
+  UseMasterNexusIfResetState:  y
+  UseLocalAddressTranslation:  y
+  Use64BitNexus:  n
+  InitSramOnlyWhenNotInitialized:  n
+  AllowHarrForUpdateDebugRegs:  n
+  HaltOnDnh:  y
+  AlwaysHaltOnDni:  y
+  EnableLowPowerDebugHandshake:  n
+  EnableLockstepDebug:  y
+  AddBranchBeforeGo:  n
+  InvalidTlbOnReset:  n
+  DoNotEnableTrapSwBrp:  n
+  AllowResetOnCheck:  n
+  BootPasswd0:  0xFEEDFACE
+  BootPasswd1:  0xCAFEBEEF
+  BootPasswd2:  0xFFFFFFFF
+  BootPasswd3:  0xFFFFFFFF
+  BootPasswd4:  0xFFFFFFFF
+  BootPasswd5:  0xFFFFFFFF
+  BootPasswd6:  0xFFFFFFFF
+  BootPasswd7:  0xFFFFFFFF
+  PasswordFile:  
+  UsePasswordForUnlockDevice:  y
+  DisableE2EECC:  n
+  UseCore0ForNexusMemoryAccessWhileRunning:  n
+  ForceDniForDebugger:  n
+  HandleOvRamInitViaNarWorkaround:  n
+  ApplySPC58NE84XoscWorkaround:  y
+  ApplyEigerEdJtagWorkaround:  n
+  IsUsedByTester:  n
+  Mpc57xxClearPeripheralDebugAtNextCheckUserAppWhenRunning:  n
+  SlaveHasHalted:  n
+
+JTAG target infos:
+  JTAG-ID:           0x00000000
+  UsedJtagClk:       2000 kHz
+  ExtVoltage:        0.0 V
+  IntVoltageUsed:    n
+
+Target infos:
+  CoreName:  Core
+  FullCoreName:  Controller0.Core
+  ExtClock:  8000000
+  IntClock:  64000000
+  SysClock:  0
+  StmClock:  0
+  AccessToken:  0x6C38
+  HasNexus:  n
+  BigEndian:  n
+  CanSimio:  n
+  CanPhysicalAccess:  n
+  HasSpe:  n
+  NumOfSimioChannels:  0
+  JtagId:  0x00000000
+  IsEarlyStep:  n
+  IsMaster:  y
+  MasterCoreName:  
+  IsMasterEnabled:  y
+  IsSlave:  n
+  BuddyDeviceDetected:  n
+  EtkConnected:  n
+  Data TLB size on target:  0x00000000
+  Instruction TLB size on target:  0x00000000
+  Shared TLB size on target:  0x00000000
+  Number of data TLB entries:  0x00000000
+  Number of instruction TLB entries:  0x00000000
+  Number of shared TLB entries:  0x00000000
+  Extended E200 MMU:  n
+  E200 MPU:  n
+  Data cache size:  0x00000000
+  Data cache ways:  0x00000000
+  Data cache sets:  0x00000000
+  Data cache entry size:  0x00000000
+  Instruction cache size:  0x00000000
+  Instruction cache ways:  0x00000000
+  Instruction cache sets:  0x00000000
+  Instruction cache entry size:  0x00000000
+  Unified Cache:  n
+  MCM base address:  0xFFF40000
+  SIU base address:  0xC3F90000
+  Nexus On Slave:  n
+  Core Number:  0
+  Has Wdt bug:  n
+  Length of IR register:  0x00000005
+  Has Data Value comparators:  n
+  Reset Mode:  0x00000003
+  STM timer base address:  0xFFF3C000
+  MC_ME base address:  0xC3FDC000
+  Core in Lockstep mode:  n
+  Core in DPM mode:  n
+  Core is HSM:  n
+  Core is Master of HSM:  n
+  Name of other Master Core:  
+  HsmBootEnabled:  n
+  Target has Nexus access bug:  n
+  Target has unlock JTAG capability:  y
+  Unlock JTAG password len:  0x00000040
+  Has JTAG unlock enable bit:  y
+  ExecuteOpcodeAddr:  0xFFFFC000
+  IMEMBaseAddr:  0xFFFFFFFF
+  IMEMSize:  0x00000000
+  DMEMBaseAddr:  0xFFFFFFFF
+  DMEMSize:  0x00000000
+  BootCodeStartAddr:  0xFFFFFFFF
+  HasCJtag:  n
+  HasLfast:  n
+  HasJtagOverCan:  n
+  HasNpcLowPowerHandshake:  y
+  HasLockstepDebug:  n
+  TargetIsForSpc5UdeStk:  n
+  PllCalc:  UDE.SPC560BPllCalc
+  JtagIdWhiteList:  
+  JtagIdBlackList:  
+  DciPinControl:  
+  DciControl:  
+  ChipJtagTapNumber:  0x00000000
+  ChipJtagTapNumber:  0x00000001
+  ChipJtagTapNumber:  0x00000000
+  ChipJtagTapNumber:  0x00000000
+  JtagChainType:  UNKNOWN
+  JtagChainNumber:  0x00000000
+  PowerPc system type:  MPC56XX
+  PowerPc synchonized GO type:  NONE
+  InactiveAfterReset:  n
+  UseTrueInactiveState:  y
+  NumOfActiveCores:  1
+
+Communication device:
+  Type/Firmware:  FtdiCommDev V2.2.1
+  Serial Number:  0
+
+Communication protocol handler:
+  LastCmd:      0x0411
+  LastResult:   0x0000
+  ExpBytes:     580 (0x0244)
+  RetBytes:     580 (0x0244)
+  LastTimeout:  10000
+
+Protocol diagnostic output:
+  LastJtagApiAddr:   0x00000000
+  LastJtagApiSpr:    0x00000000
+  LastJtagApiDcr:    0x00000000
+  LastJtagApiError:  0x00000000
+  LastJtagApiStatus: 0x00000000
+  JtagApiErrorLine:  1721
+  JtagApiAddInfo0:   0x00000000
+  JtagApiAddInfo1:   0x00000000
+  ProtErrorLine:     5218
+  LowLevelDiag0:     DEADBEEF (3735928559)
+  LowLevelDiag1:     DEADBEEF (3735928559)
+  LowLevelDiag2:     DEADBEEF (3735928559)
+  LowLevelDiag3:     DEADBEEF (3735928559)
+
+
+----------------------------------------------------------
+
+  Connection Failed Report from
+  Basic UDE Target Interface, Version: 1.19.9
+  created: 03/12/24, 18:09:16
+
+----------------------------------------------------------
+
+Windows version:
+  Win8 ()
+  Admin: yes
+
+UDE version:
+  Release:  2021.05
+  Build:    8426
+  Path:     C:\Program Files\pls\UDE Starterkit 2021
+
+Target configuration file:
+  C:\Users\amsb9\Documents\pls\UDESTK 2021\Targets\stm_spc560b_spc560b50_minimodule_debug_jtag.cfg
+
+Error messages:
+  PpcJtagTargIntf: Can't connect target !
+  PpcJtagTargIntf: Failed to open communication channel !
+  FtdiCommDev: Failed to open FTDI device driver !
+
+Settings:
+  PortType:  CommDev
+  CommDevSel:  PortType=USB,Type=FTDI
+  JtagViaPod:  n
+  TargetPort:  Default
+  JtagTapNumber:  0
+  JtagNumOfTaps:  1
+  JtagNumIrBefore:  0
+  JtagNumIrAfter:  0
+  UseExtendedCanId:  n
+  JtagOverCanIdA:  0x00000001
+  JtagOverCanIdB:  0x00000002
+  JtagOverCanIdC:  0x00000003
+  JtagOverCanIdD:  0x00000004
+  JtagOverCanIdE:  0x00000005
+  JtagmTckSel:  3
+  JtagmInterFrameTimer:  0
+  MaxJtagClk:  2500
+  AdaptiveJtagPhaseShift:  y
+  JtagMuxPort:  -1
+  JtagMuxWaitTime:  5
+  JtagIoType:  Jtag
+  EtksArbiterMode:  None
+  EtksMicroSecondTimeout:  100
+  CheckJtagId:  y
+  ConnOption:  Default
+  UseExtReset:  y
+  SetDebugEnableAb1DisablePin:  n
+  OpenDrainReset:  n
+  ResetWaitTime:  50
+  HaltAfterReset:  y
+  ChangeJtagClk:  4294967295
+  ExecInitCmds:  y
+  InvalidateCache:  n
+  ChangeMsr:  n
+  ChangeMsrValue:  0x00000000
+  ResetPulseLen:  10
+  InitScript Script:
+    // setup IVOPR
+    // points to internal memory at 0x40000000
+    SETSPR 0x3F 0x40000000 0xFFFFFFFF
+    
+    // disable watchdog
+    SET SWT_SR 0xC520
+    SET SWT_SR 0xD928
+    SET SWT_CR 0xFF00000A
+    
+    // enable peripherals in run modes
+    SET ME_RUN_PC0 0xFE
+    
+    // enable clocks
+    SET8 CGM_SC_DC0 0x80
+    SET8 CGM_SC_DC1 0x80
+    SET8 CGM_SC_DC2 0x80
+    
+    // Make DRUN configuration active
+    SET ME_MCTL 0x30005AF0
+    SET ME_MCTL 0x3000A50F
+    WAIT 0x5
+    
+    // setup SSCM error cfg for debug
+    SET16 SSCM_ERROR 0x3 0x3
+    
+  ExecOnConnectCmds:  n
+  OnConnectScript Script:
+    Script is empty
+  SimioAddr:  g_JtagSimioAccess
+  FreezeTimers:  y
+  AllowMmuSetup:  y
+  ExecOnStartCmds:  n
+  OnStartScript Script:
+    
+  ExecOnHaltCmds:  n
+  ExecOnHaltCmdsWhileHalted:  n
+  OnHaltScript Script:
+    Script is empty
+  EnableProgramTimeMeasurement:  n
+  TimerForPTM:  Default
+  DefUserStreamChannel:  0
+  DontUseCachedRegisters:  n
+  AllowBreakOnUpdateBreakpoints:  n
+  ClearDebugStatusOnHalt:  y
+  UseRestartWhileRunningHandling:  n
+  DoNotEnableSwBrk:  n
+  TargetAppHandshakeMode:  None
+  TargetAppHandshakeTimeout:  100
+  TargetAppHandshakeParameter0:  0x00000000
+  TargetAppHandshakeParameter1:  0x00000000
+  TargetAppHandshakeParameter2:  0x00000000
+  TargetAppHandshakeParameter3:  0x00000000
+  UseNexus:  y
+  DoSramInit:  y
+  ForceCacheFlush:  n
+  IgnoreLockedLines:  n
+  HandleWdtBug:  n
+  ForceEndOfReset:  n
+  UseHwResetMode:  n
+  HwResetMode:  Execute
+  WaitForEndOfBootCode:  n
+  HandleNexusAccessBug:  n
+  UseMasterNexusIfResetState:  y
+  UseLocalAddressTranslation:  y
+  Use64BitNexus:  n
+  InitSramOnlyWhenNotInitialized:  n
+  AllowHarrForUpdateDebugRegs:  n
+  HaltOnDnh:  y
+  AlwaysHaltOnDni:  y
+  EnableLowPowerDebugHandshake:  n
+  EnableLockstepDebug:  y
+  AddBranchBeforeGo:  n
+  InvalidTlbOnReset:  n
+  DoNotEnableTrapSwBrp:  n
+  AllowResetOnCheck:  n
+  BootPasswd0:  0xFEEDFACE
+  BootPasswd1:  0xCAFEBEEF
+  BootPasswd2:  0xFFFFFFFF
+  BootPasswd3:  0xFFFFFFFF
+  BootPasswd4:  0xFFFFFFFF
+  BootPasswd5:  0xFFFFFFFF
+  BootPasswd6:  0xFFFFFFFF
+  BootPasswd7:  0xFFFFFFFF
+  PasswordFile:  
+  UsePasswordForUnlockDevice:  y
+  DisableE2EECC:  n
+  UseCore0ForNexusMemoryAccessWhileRunning:  n
+  ForceDniForDebugger:  n
+  HandleOvRamInitViaNarWorkaround:  n
+  ApplySPC58NE84XoscWorkaround:  y
+  ApplyEigerEdJtagWorkaround:  n
+  IsUsedByTester:  n
+  Mpc57xxClearPeripheralDebugAtNextCheckUserAppWhenRunning:  n
+  SlaveHasHalted:  n
+
+JTAG target infos:
+  JTAG-ID:           0x00000000
+  UsedJtagClk:       2000 kHz
+  ExtVoltage:        0.0 V
+  IntVoltageUsed:    n
+
+Target infos:
+  CoreName:  Core
+  FullCoreName:  Controller0.Core
+  ExtClock:  8000000
+  IntClock:  64000000
+  SysClock:  0
+  StmClock:  0
+  AccessToken:  0x81C4
+  HasNexus:  n
+  BigEndian:  n
+  CanSimio:  n
+  CanPhysicalAccess:  n
+  HasSpe:  n
+  NumOfSimioChannels:  0
+  JtagId:  0x00000000
+  IsEarlyStep:  n
+  IsMaster:  y
+  MasterCoreName:  
+  IsMasterEnabled:  y
+  IsSlave:  n
+  BuddyDeviceDetected:  n
+  EtkConnected:  n
+  Data TLB size on target:  0x00000000
+  Instruction TLB size on target:  0x00000000
+  Shared TLB size on target:  0x00000000
+  Number of data TLB entries:  0x00000000
+  Number of instruction TLB entries:  0x00000000
+  Number of shared TLB entries:  0x00000000
+  Extended E200 MMU:  n
+  E200 MPU:  n
+  Data cache size:  0x00000000
+  Data cache ways:  0x00000000
+  Data cache sets:  0x00000000
+  Data cache entry size:  0x00000000
+  Instruction cache size:  0x00000000
+  Instruction cache ways:  0x00000000
+  Instruction cache sets:  0x00000000
+  Instruction cache entry size:  0x00000000
+  Unified Cache:  n
+  MCM base address:  0xFFF40000
+  SIU base address:  0xC3F90000
+  Nexus On Slave:  n
+  Core Number:  0
+  Has Wdt bug:  n
+  Length of IR register:  0x00000005
+  Has Data Value comparators:  n
+  Reset Mode:  0x00000003
+  STM timer base address:  0xFFF3C000
+  MC_ME base address:  0xC3FDC000
+  Core in Lockstep mode:  n
+  Core in DPM mode:  n
+  Core is HSM:  n
+  Core is Master of HSM:  n
+  Name of other Master Core:  
+  HsmBootEnabled:  n
+  Target has Nexus access bug:  n
+  Target has unlock JTAG capability:  y
+  Unlock JTAG password len:  0x00000040
+  Has JTAG unlock enable bit:  y
+  ExecuteOpcodeAddr:  0xFFFFC000
+  IMEMBaseAddr:  0xFFFFFFFF
+  IMEMSize:  0x00000000
+  DMEMBaseAddr:  0xFFFFFFFF
+  DMEMSize:  0x00000000
+  BootCodeStartAddr:  0xFFFFFFFF
+  HasCJtag:  n
+  HasLfast:  n
+  HasJtagOverCan:  n
+  HasNpcLowPowerHandshake:  y
+  HasLockstepDebug:  n
+  TargetIsForSpc5UdeStk:  n
+  PllCalc:  UDE.SPC560BPllCalc
+  JtagIdWhiteList:  
+  JtagIdBlackList:  
+  DciPinControl:  
+  DciControl:  
+  ChipJtagTapNumber:  0x00000000
+  ChipJtagTapNumber:  0x00000001
+  ChipJtagTapNumber:  0x00000000
+  ChipJtagTapNumber:  0x00000000
+  JtagChainType:  UNKNOWN
+  JtagChainNumber:  0x00000000
+  PowerPc system type:  MPC56XX
+  PowerPc synchonized GO type:  NONE
+  InactiveAfterReset:  n
+  UseTrueInactiveState:  y
+  NumOfActiveCores:  1
+
+Communication device:
+  Type/Firmware:  FtdiCommDev V2.2.1
+  Serial Number:  0
+
+Communication protocol handler:
+  LastCmd:      0x0411
+  LastResult:   0x0000
+  ExpBytes:     580 (0x0244)
+  RetBytes:     580 (0x0244)
+  LastTimeout:  10000
+
+Protocol diagnostic output:
+  LastJtagApiAddr:   0x00000000
+  LastJtagApiSpr:    0x00000000
+  LastJtagApiDcr:    0x00000000
+  LastJtagApiError:  0x00000000
+  LastJtagApiStatus: 0x00000000
+  JtagApiErrorLine:  1721
+  JtagApiAddInfo0:   0x00000000
+  JtagApiAddInfo1:   0x00000000
+  ProtErrorLine:     5218
+  LowLevelDiag0:     DEADBEEF (3735928559)
+  LowLevelDiag1:     DEADBEEF (3735928559)
+  LowLevelDiag2:     DEADBEEF (3735928559)
+  LowLevelDiag3:     DEADBEEF (3735928559)
+
+
