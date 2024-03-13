@@ -20,7 +20,7 @@
  */
 int main(void) {
 
-  uint8_t message[]= "<50,50>\n";
+  uint8_t message[]= "<50,50>\r\n";
   /* Initialization of all the imported components in the order specified in
      the application wizard. The function is generated automatically.*/
   componentsInit();

@@ -1616,9 +1616,9 @@ destructors     0x00fc2004        0x0
                 0x00fc4830                swirq_init_prio
  *fill*         0x00fc4832        0xe 
  .text.startup.main
-                0x00fc4840       0xbe build/obj/main.o
+                0x00fc4840       0xbc build/obj/main.o
                 0x00fc4840                main
- *fill*         0x00fc48fe        0x2 
+ *fill*         0x00fc48fc        0x4 
  .text.componentsInit
                 0x00fc4900       0x2a build/obj/components.o
                 0x00fc4900                componentsInit
@@ -1646,7 +1646,7 @@ destructors     0x00fc2004        0x0
                 0x00fc4980       0x10 build/obj/spc5_edma.o
  .rodata.str1.4
                 0x00fc4990        0xc build/obj/main.o
-                                  0x9 (size before relaxing)
+                                  0xa (size before relaxing)
  *(.rodata1)
 
 .sdata2         0x00fc49a0        0x0

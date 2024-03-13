@@ -1,4 +1,4 @@
-19:19:33 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+19:28:02 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
 make -j12 all 
 Compiling main.c
 Linking build/out.elf
@@ -12,5 +12,5 @@ Creating build/out.dmp
 
 Done
 
-19:19:38 Build Finished. 0 errors, 0 warnings. (took 5s.637ms)
+19:28:10 Build Finished. 0 errors, 0 warnings. (took 8s.360ms)
 

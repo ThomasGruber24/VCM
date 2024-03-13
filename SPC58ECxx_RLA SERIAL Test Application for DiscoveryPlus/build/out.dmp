@@ -859,7 +859,7 @@ SYMBOL TABLE:
 00fc0204  w      .boot0	00000000 _IVOR2
 00fc2000  w      .boot1	00000000 vector602
 00fc2000  w      .boot1	00000000 vector232
-00fc4840 g     F .text	000000be main
+00fc4840 g     F .text	000000bc main
 00fc2000  w      .boot1	00000000 vector635
 00fc2000  w      .boot1	00000000 vector265
 00fc2000  w      .boot1	00000000 vector880
