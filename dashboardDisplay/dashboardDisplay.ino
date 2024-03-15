@@ -3,7 +3,7 @@
 #include <URTouch.h>
 #include <math.h>
 
-// SoftwareSerial mySerial(10, 11); // RX, TX
+// SoftwareSerial mySerial(10,11); // RX, TX
 
 UTFT myGLCD(SSD1289, 38, 39, 40, 41);
 URTouch myTouch(6, 5, 4, 3, 2);
@@ -50,16 +50,17 @@ void setup() {
   drawHomeScreen();
   currentPage = '0';
   selectedUnit = '0';
-
-  // Open serial communications:
-  Serial.begin(9600);
+  Serial.begin(9600); // Initialize hardware serial
+  Serial1.begin(9600); // Initialize software serial
 }
 
 void loop() {
-  if (Serial.available()) { // mySerial for non-testing
-    batteryCharge = Serial.parseFloat(); // convert battery level to int
-    speed = Serial.parseFloat();        // convert speed to float
-    Serial.read();                      // Consume the comma
+  // Read the serial message
+  if (Serial1.available()) {
+    // batteryCharge = Serial1.parseFloat(); // convert battery level to int
+    // speed = Serial1.parseFloat();        // convert speed to float
+    // Serial1.read();                      // Consume the comma
+    Serial.println(Serial1.read());
 
     if (currentPage == '0') {
       updateInformation();
@@ -69,13 +70,14 @@ void loop() {
 
 String readSerialMessage() {
   String message = "";
-  while (Serial.available() > 0) {
-    char c = Serial.read();
+  while (Serial1.available() > 0) {
+    char c = Serial1.read();
     if (c == '<') {
       // Start of message
       message = "";
     } else if (c == '>') {
       // End of message
+      
       return message;
     } else {
       // Add character to the message

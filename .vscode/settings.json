@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "*.nupkg": "bat",
+        "initializer_list": "cpp",
+        "xutility": "cpp"
+    }
+}

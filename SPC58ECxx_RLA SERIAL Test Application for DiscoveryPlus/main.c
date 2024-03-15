@@ -20,7 +20,7 @@
  */
 int main(void) {
 
-  uint8_t message[]= "<50,50>\r\n";
+  uint8_t message[]= "<50,50>";
   /* Initialization of all the imported components in the order specified in
      the application wizard. The function is generated automatically.*/
   componentsInit();
@@ -28,17 +28,23 @@ int main(void) {
   /* Enable Interrupts */
   irqIsrEnable();
 
+  // Create an instance of SerialConfig struct
+  SerialConfig serialConfig;
+
+  // Set the speed member to 9600
+  serialConfig.speed = 9600;
+
   /* Start Serial Driver */
-  sd_lld_start(&SD1,NULL);
+  sd_lld_start(&SD1, &serialConfig);
 
   /* Application main loop.*/
   for ( ; ; ) {
     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
-      pal_lld_togglepad(PORT_F, PF_LED3);
+      pal_lld_togglepad(PORT_F, PF_LED1);
       osalThreadDelayMilliseconds(500);
       pal_lld_togglepad(PORT_F, PF_LED2);
       osalThreadDelayMilliseconds(500);
-      pal_lld_togglepad(PORT_F, PF_LED1);
+      pal_lld_togglepad(PORT_F, PF_LED3);
       osalThreadDelayMilliseconds(500);
       pal_lld_togglepad(PORT_F, PF_LED1);
       pal_lld_togglepad(PORT_F, PF_LED2);

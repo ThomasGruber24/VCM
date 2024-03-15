@@ -131,7 +131,7 @@ int main(void) {
 
   counter = 0UL;
 
-  uint8_t message[]= "<50,50>\n";
+  uint8_t message[]= "<50,50>";
   /* Initialization of all the imported components in the order specified in
      the application wizard. The function is generated automatically.*/
   componentsInit();
@@ -144,8 +144,6 @@ int main(void) {
 
   /* Application main loop.*/
   for (;;) {
-
-
 	  if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
 		  pal_lld_togglepad(PORT_F, PF_LED1);
 		  osalThreadDelayMilliseconds(500);

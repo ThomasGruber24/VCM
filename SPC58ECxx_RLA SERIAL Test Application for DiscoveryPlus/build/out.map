@@ -1616,9 +1616,8 @@ destructors     0x00fc2004        0x0
                 0x00fc4830                swirq_init_prio
  *fill*         0x00fc4832        0xe 
  .text.startup.main
-                0x00fc4840       0xbc build/obj/main.o
+                0x00fc4840       0xc0 build/obj/main.o
                 0x00fc4840                main
- *fill*         0x00fc48fc        0x4 
  .text.componentsInit
                 0x00fc4900       0x2a build/obj/components.o
                 0x00fc4900                componentsInit
@@ -1630,7 +1629,7 @@ destructors     0x00fc2004        0x0
 .glink          0x00fc4946        0x0
  .glink         0x00fc4946        0x0 build/obj/boot.o
 
-.rodata         0x00fc4950       0x4c
+.rodata         0x00fc4950       0x48
  *(.glue_7t)
  *(.glue_7)
  *(.gcc*)
@@ -1645,8 +1644,7 @@ destructors     0x00fc2004        0x0
  .rodata.dma1_g3
                 0x00fc4980       0x10 build/obj/spc5_edma.o
  .rodata.str1.4
-                0x00fc4990        0xc build/obj/main.o
-                                  0xa (size before relaxing)
+                0x00fc4990        0x8 build/obj/main.o
  *(.rodata1)
 
 .sdata2         0x00fc49a0        0x0
@@ -1853,7 +1851,7 @@ OUTPUT(build/out.elf elf32-powerpc)
  .comment       0x0000008e       0x8f build/obj/main.o
  .comment       0x0000008e       0x8f build/obj/components.o
 
-.debug_info     0x00000000    0x158ca
+.debug_info     0x00000000    0x158d9
  .debug_info    0x00000000      0x673 build/obj/cache.o
  .debug_info    0x00000673       0xbb build/obj/spc5_lld.o
  .debug_info    0x0000072e     0x35a1 build/obj/spc5_edma.o
@@ -1870,8 +1868,8 @@ OUTPUT(build/out.elf elf32-powerpc)
  .debug_info    0x00012b7d       0x8c build/obj/irq_cfg.o
  .debug_info    0x00012c09      0x126 build/obj/eirq_cfg.o
  .debug_info    0x00012d2f       0x8c build/obj/swirq_cfg.o
- .debug_info    0x00012dbb     0x29f6 build/obj/main.o
- .debug_info    0x000157b1      0x119 build/obj/components.o
+ .debug_info    0x00012dbb     0x2a05 build/obj/main.o
+ .debug_info    0x000157c0      0x119 build/obj/components.o
 
 .debug_abbrev   0x00000000     0x1a52
  .debug_abbrev  0x00000000      0x257 build/obj/cache.o
@@ -1893,7 +1891,7 @@ OUTPUT(build/out.elf elf32-powerpc)
  .debug_abbrev  0x000017f2      0x1df build/obj/main.o
  .debug_abbrev  0x000019d1       0x81 build/obj/components.o
 
-.debug_loc      0x00000000     0x2d21
+.debug_loc      0x00000000     0x2d22
  .debug_loc     0x00000000      0x9a6 build/obj/cache.o
  .debug_loc     0x000009a6       0x2c build/obj/spc5_lld.o
  .debug_loc     0x000009d2     0x12d8 build/obj/spc5_edma.o
@@ -1905,8 +1903,8 @@ OUTPUT(build/out.elf elf32-powerpc)
  .debug_loc     0x00002869       0xe9 build/obj/swirq.o
  .debug_loc     0x00002952      0x32b build/obj/osal.o
  .debug_loc     0x00002c7d       0x58 build/obj/systimer.o
- .debug_loc     0x00002cd5       0x20 build/obj/main.o
- .debug_loc     0x00002cf5       0x2c build/obj/components.o
+ .debug_loc     0x00002cd5       0x21 build/obj/main.o
+ .debug_loc     0x00002cf6       0x2c build/obj/components.o
 
 .debug_aranges  0x00000000      0x610
  .debug_aranges
@@ -1965,7 +1963,7 @@ OUTPUT(build/out.elf elf32-powerpc)
  .debug_ranges  0x000008f8       0x10 build/obj/main.o
  .debug_ranges  0x00000908       0x10 build/obj/components.o
 
-.debug_line     0x00000000     0x37ed
+.debug_line     0x00000000     0x37f0
  .debug_line    0x00000000      0x388 build/obj/cache.o
  .debug_line    0x00000388       0xe4 build/obj/spc5_lld.o
  .debug_line    0x0000046c      0xced build/obj/spc5_edma.o
@@ -1982,10 +1980,10 @@ OUTPUT(build/out.elf elf32-powerpc)
  .debug_line    0x000030f3       0x66 build/obj/irq_cfg.o
  .debug_line    0x00003159      0x1cb build/obj/eirq_cfg.o
  .debug_line    0x00003324       0x68 build/obj/swirq_cfg.o
- .debug_line    0x0000338c      0x2a1 build/obj/main.o
- .debug_line    0x0000362d      0x1c0 build/obj/components.o
+ .debug_line    0x0000338c      0x2a4 build/obj/main.o
+ .debug_line    0x00003630      0x1c0 build/obj/components.o
 
-.debug_str      0x00000000     0x495d
+.debug_str      0x00000000     0x496a
  .debug_str     0x00000000      0x3c7 build/obj/cache.o
                                 0x41f (size before relaxing)
  .debug_str     0x000003c7       0x74 build/obj/spc5_lld.o
@@ -2018,9 +2016,9 @@ OUTPUT(build/out.elf elf32-powerpc)
                                 0x2e3 (size before relaxing)
  .debug_str     0x000048e7       0x39 build/obj/swirq_cfg.o
                                 0x276 (size before relaxing)
- .debug_str     0x00004920       0x23 build/obj/main.o
-                                0xee8 (size before relaxing)
- .debug_str     0x00004943       0x1a build/obj/components.o
+ .debug_str     0x00004920       0x30 build/obj/main.o
+                                0xef5 (size before relaxing)
+ .debug_str     0x00004950       0x1a build/obj/components.o
                                 0x29a (size before relaxing)
 
 .debug_frame    0x00000000     0x158c

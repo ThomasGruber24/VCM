@@ -394,3 +394,46 @@ Creating build/out.dmp
   18806	    136	   4484	  23426	   5b82	build/out.elf
 
 Done
+19:20:44 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18802	    136	   4484	  23422	   5b7e	build/out.elf
+
+Done
+19:32:59 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:38:3: error: incompatible type for argument 2 of 'sd_lld_start'
+   sd_lld_start(&SD1, serialConfig);
+   ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:422:8: note: expected 'struct SerialConfig *' but argument is of type 'SerialConfig'
+   void sd_lld_start(SerialDriver *sdp, SerialConfig *config);
+        ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:34:33 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18802	    136	   4484	  23422	   5b7e	build/out.elf
+
+Done
+19:36:30 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
