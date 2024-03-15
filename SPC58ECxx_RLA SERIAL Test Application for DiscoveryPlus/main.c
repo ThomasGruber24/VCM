@@ -31,7 +31,7 @@ int main(void) {
   // Create an instance of SerialConfig struct
   SerialConfig serialConfig;
 
-  // Set the speed member to 9600
+  // Set the baud rate to 9600
   serialConfig.speed = 9600;
 
   /* Start Serial Driver */

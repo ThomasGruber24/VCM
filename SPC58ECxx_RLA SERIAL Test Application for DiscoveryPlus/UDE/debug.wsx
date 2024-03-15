@@ -51,7 +51,7 @@
 			<FormsData type="innerxml">
 				<FormsData>
 					<Bounds>
-						<X>-7</X>
+						<X>0</X>
 						<Y>0</Y>
 						<Width>814</Width>
 						<Height>859</Height>
@@ -87,7 +87,7 @@
 							<UniqueIdentifier>MainFrame.StdTargetManagerWin.OPEN_VIEW</UniqueIdentifier>
 						</UniqueControlIdDockingControlData>
 						<UniqueControlIdDockingControlData>
-							<DockedDimension>534</DockedDimension>
+							<DockedDimension>535</DockedDimension>
 							<Cancelled>false</Cancelled>
 							<DockingType>Bottom</DockingType>
 							<FloatingBounds>
@@ -105,7 +105,7 @@
 							<UniqueIdentifier>MainFrame.StdUDEMessageWin.OPEN_VIEW</UniqueIdentifier>
 						</UniqueControlIdDockingControlData>
 						<UniqueControlIdDockingControlData>
-							<DockedDimension>262</DockedDimension>
+							<DockedDimension>261</DockedDimension>
 							<Cancelled>false</Cancelled>
 							<DockingType>Bottom</DockingType>
 							<FloatingBounds>
@@ -195,7 +195,7 @@
 							<UniqueIdentifier>Core2.ViewSrv.StdUDESymbolExplWin.OPEN_VIEW</UniqueIdentifier>
 						</UniqueControlIdDockingControlData>
 						<UniqueControlIdDockingControlData>
-							<DockedDimension>506</DockedDimension>
+							<DockedDimension>497</DockedDimension>
 							<Cancelled>false</Cancelled>
 							<DockingType>Left</DockingType>
 							<FloatingBounds>
@@ -298,7 +298,7 @@
 									<Width>111</Width>
 									<Height>25</Height>
 								</Bounds>
-								<Name>Window Toolbar</Name>
+								<Name>Show Toolbar</Name>
 								<AlwaysUnvisible>false</AlwaysUnvisible>
 								<Visible>false</Visible>
 								<ToolItemData>
@@ -415,7 +415,7 @@
 									<Width>111</Width>
 									<Height>25</Height>
 								</Bounds>
-								<Name>Show Toolbar</Name>
+								<Name>Window Toolbar</Name>
 								<AlwaysUnvisible>false</AlwaysUnvisible>
 								<Visible>false</Visible>
 								<ToolItemData>
@@ -569,132 +569,7 @@
 								<Bounds>
 									<X>308</X>
 									<Y>24</Y>
-									<Width>390</Width>
-									<Height>25</Height>
-								</Bounds>
-								<Name>Debug Toolbar</Name>
-								<AlwaysUnvisible>false</AlwaysUnvisible>
-								<Visible>true</Visible>
-								<ToolItemData>
-									<ToolItemPersistData>
-										<Name>toolStripDropDownButton1</Name>
-										<Visible>true</Visible>
-										<Text>Show or Hide Items</Text>
-										<DisplayStyle>Text</DisplayStyle>
-										<AppendAccelerator>false</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name>UDE_0x18_{59B2CD15-8545-42F9-9967-E40F7DFFDF6E}</Name>
-										<Visible>true</Visible>
-										<Text>Show IP</Text>
-										<DisplayStyle>Image</DisplayStyle>
-										<AppendAccelerator>true</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name>UDE_0x5E_{59B2CD15-8545-42F9-9967-E40F7DFFDF6E}</Name>
-										<Visible>true</Visible>
-										<Text>Show Code</Text>
-										<DisplayStyle>Image</DisplayStyle>
-										<AppendAccelerator>true</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name>UDE_0x2_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
-										<Visible>true</Visible>
-										<Text>Start Program</Text>
-										<DisplayStyle>Image</DisplayStyle>
-										<AppendAccelerator>true</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name>UDE_0x4_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
-										<Visible>true</Visible>
-										<Text>Step Over</Text>
-										<DisplayStyle>Image</DisplayStyle>
-										<AppendAccelerator>true</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name>UDE_0x5_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
-										<Visible>true</Visible>
-										<Text>Step Into</Text>
-										<DisplayStyle>Image</DisplayStyle>
-										<AppendAccelerator>true</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name>UDE_0x6_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
-										<Visible>true</Visible>
-										<Text>Toggle Break</Text>
-										<DisplayStyle>Image</DisplayStyle>
-										<AppendAccelerator>true</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name>UDE_0x3_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
-										<Visible>true</Visible>
-										<Text>Breakpoints</Text>
-										<DisplayStyle>Image</DisplayStyle>
-										<AppendAccelerator>true</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name>UDE_0x3F_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
-										<Visible>true</Visible>
-										<Text>Break Program</Text>
-										<DisplayStyle>Image</DisplayStyle>
-										<AppendAccelerator>true</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name>UDE_0x8_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
-										<Visible>true</Visible>
-										<Text>Run Cursor</Text>
-										<DisplayStyle>Image</DisplayStyle>
-										<AppendAccelerator>true</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name>UDE_0x7_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
-										<Visible>true</Visible>
-										<Text>Start Program</Text>
-										<DisplayStyle>Image</DisplayStyle>
-										<AppendAccelerator>true</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name></Name>
-										<Visible>true</Visible>
-										<Text></Text>
-										<DisplayStyle>ImageAndText</DisplayStyle>
-										<AppendAccelerator>false</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name>UDE_Ctrl_{C537EC78-C819-461D-A6A9-0A9F71D1B7DA}_Core2</Name>
-										<Visible>true</Visible>
-										<Text></Text>
-										<DisplayStyle>ImageAndText</DisplayStyle>
-										<AppendAccelerator>false</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name>UDE_0x3_{F8544E6C-C0CB-4A97-A4EB-A03E61EE5E0C}</Name>
-										<Visible>true</Visible>
-										<Text>Trigger setup</Text>
-										<DisplayStyle>Image</DisplayStyle>
-										<AppendAccelerator>true</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name></Name>
-										<Visible>false</Visible>
-										<Text></Text>
-										<DisplayStyle>ImageAndText</DisplayStyle>
-										<AppendAccelerator>false</AppendAccelerator>
-									</ToolItemPersistData>
-									<ToolItemPersistData>
-										<Name>UDE_Ctrl_{C537EC78-C819-461D-A6A9-0A9F71D1B7DA}_Core0</Name>
-										<Visible>true</Visible>
-										<Text></Text>
-										<DisplayStyle>ImageAndText</DisplayStyle>
-										<AppendAccelerator>false</AppendAccelerator>
-									</ToolItemPersistData>
-								</ToolItemData>
-							</ToolbarPersistData>
-							<ToolbarPersistData>
-								<Bounds>
-									<X>698</X>
-									<Y>24</Y>
-									<Width>50</Width>
+									<Width>351</Width>
 									<Height>25</Height>
 								</Bounds>
 								<Name>Tools Toolbar</Name>
@@ -759,7 +634,7 @@
 									</ToolItemPersistData>
 									<ToolItemPersistData>
 										<Name></Name>
-										<Visible>false</Visible>
+										<Visible>true</Visible>
 										<Text></Text>
 										<DisplayStyle>ImageAndText</DisplayStyle>
 										<AppendAccelerator>false</AppendAccelerator>
@@ -775,9 +650,9 @@
 							</ToolbarPersistData>
 							<ToolbarPersistData>
 								<Bounds>
-									<X>748</X>
+									<X>659</X>
 									<Y>24</Y>
-									<Width>50</Width>
+									<Width>89</Width>
 									<Height>25</Height>
 								</Bounds>
 								<Name>Views Toolbar</Name>
@@ -935,6 +810,131 @@
 							</ToolbarPersistData>
 							<ToolbarPersistData>
 								<Bounds>
+									<X>748</X>
+									<Y>24</Y>
+									<Width>50</Width>
+									<Height>25</Height>
+								</Bounds>
+								<Name>Debug Toolbar</Name>
+								<AlwaysUnvisible>false</AlwaysUnvisible>
+								<Visible>true</Visible>
+								<ToolItemData>
+									<ToolItemPersistData>
+										<Name>toolStripDropDownButton1</Name>
+										<Visible>true</Visible>
+										<Text>Show or Hide Items</Text>
+										<DisplayStyle>Text</DisplayStyle>
+										<AppendAccelerator>false</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name>UDE_0x18_{59B2CD15-8545-42F9-9967-E40F7DFFDF6E}</Name>
+										<Visible>true</Visible>
+										<Text>Show IP</Text>
+										<DisplayStyle>Image</DisplayStyle>
+										<AppendAccelerator>true</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name>UDE_0x5E_{59B2CD15-8545-42F9-9967-E40F7DFFDF6E}</Name>
+										<Visible>true</Visible>
+										<Text>Show Code</Text>
+										<DisplayStyle>Image</DisplayStyle>
+										<AppendAccelerator>true</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name>UDE_0x2_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
+										<Visible>true</Visible>
+										<Text>Start Program</Text>
+										<DisplayStyle>Image</DisplayStyle>
+										<AppendAccelerator>true</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name>UDE_0x4_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
+										<Visible>true</Visible>
+										<Text>Step Over</Text>
+										<DisplayStyle>Image</DisplayStyle>
+										<AppendAccelerator>true</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name>UDE_0x5_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
+										<Visible>true</Visible>
+										<Text>Step Into</Text>
+										<DisplayStyle>Image</DisplayStyle>
+										<AppendAccelerator>true</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name>UDE_0x6_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
+										<Visible>true</Visible>
+										<Text>Toggle Break</Text>
+										<DisplayStyle>Image</DisplayStyle>
+										<AppendAccelerator>true</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name>UDE_0x3_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
+										<Visible>true</Visible>
+										<Text>Breakpoints</Text>
+										<DisplayStyle>Image</DisplayStyle>
+										<AppendAccelerator>true</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name>UDE_0x3F_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
+										<Visible>true</Visible>
+										<Text>Break Program</Text>
+										<DisplayStyle>Image</DisplayStyle>
+										<AppendAccelerator>true</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name>UDE_0x8_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
+										<Visible>true</Visible>
+										<Text>Run Cursor</Text>
+										<DisplayStyle>Image</DisplayStyle>
+										<AppendAccelerator>true</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name>UDE_0x7_{692DBD81-4A3F-11D2-B2CD-00A02457BF0F}</Name>
+										<Visible>true</Visible>
+										<Text>Start Program</Text>
+										<DisplayStyle>Image</DisplayStyle>
+										<AppendAccelerator>true</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name></Name>
+										<Visible>false</Visible>
+										<Text></Text>
+										<DisplayStyle>ImageAndText</DisplayStyle>
+										<AppendAccelerator>false</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name>UDE_Ctrl_{C537EC78-C819-461D-A6A9-0A9F71D1B7DA}_Core2</Name>
+										<Visible>true</Visible>
+										<Text></Text>
+										<DisplayStyle>ImageAndText</DisplayStyle>
+										<AppendAccelerator>false</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name>UDE_0x3_{F8544E6C-C0CB-4A97-A4EB-A03E61EE5E0C}</Name>
+										<Visible>true</Visible>
+										<Text>Trigger setup</Text>
+										<DisplayStyle>Image</DisplayStyle>
+										<AppendAccelerator>true</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name></Name>
+										<Visible>false</Visible>
+										<Text></Text>
+										<DisplayStyle>ImageAndText</DisplayStyle>
+										<AppendAccelerator>false</AppendAccelerator>
+									</ToolItemPersistData>
+									<ToolItemPersistData>
+										<Name>UDE_Ctrl_{C537EC78-C819-461D-A6A9-0A9F71D1B7DA}_Core0</Name>
+										<Visible>true</Visible>
+										<Text></Text>
+										<DisplayStyle>ImageAndText</DisplayStyle>
+										<AppendAccelerator>false</AppendAccelerator>
+									</ToolItemPersistData>
+								</ToolItemData>
+							</ToolbarPersistData>
+							<ToolbarPersistData>
+								<Bounds>
 									<X>3</X>
 									<Y>49</Y>
 									<Width>141</Width>
@@ -1074,7 +1074,7 @@
 									<ToolItemPersistData>
 										<Name></Name>
 										<Visible>true</Visible>
-										<Text>ERROR: Unable to establish connection . To correct the situation, check configuration file entries and try again.</Text>
+										<Text>ERROR: Failed to update resources to target !</Text>
 										<DisplayStyle>ImageAndText</DisplayStyle>
 										<AppendAccelerator>false</AppendAccelerator>
 									</ToolItemPersistData>
@@ -1239,7 +1239,7 @@
 			<OPEN_VIEW type="key">
 				<FrameCreated type="string">22.02.2017 10:35:04:484</FrameCreated>
 				<ViewSrv type="key">
-					<_ExtentX type="bin" size="8">qhoAAA==</_ExtentX>
+					<_ExtentX type="bin" size="8">kBoAAA==</_ExtentX>
 					<_ExtentY type="bin" size="8">SxIAAA==</_ExtentY>
 					<_StockProps type="bin" size="8">AAAAAA==</_StockProps>
 					<Columns type="bin" size="8">CAAAAA==</Columns>
@@ -1309,7 +1309,7 @@
 			<MacroLib type="string">..\..\..\..\..\..\Program Files (x86)\pls\UDE Starterkit 4.8\StdLibrary.mso</MacroLib>
 		</Macro>
 		<PLACEMENT type="key">
-			<MULTICORELOADERDLG type="string">60,741,306,552</MULTICORELOADERDLG>
+			<MULTICORELOADERDLG type="string">67,748,306,552</MULTICORELOADERDLG>
 		</PLACEMENT>
 		<EXTRAVALUE type="key">
 			<MULTICORELOADERDLG type="int">0</MULTICORELOADERDLG>
@@ -1329,7 +1329,7 @@
 		<UDESTK.Script type="key">
 			<MacroGuiEntries type="key">
 				<LastScriptFilePath type="string">..\..\..\..\Users\procolo carannante\Documents\pls\UDESTK 4.8</LastScriptFilePath>
-				<Macro_30_03_17_15_42_21_0 type="key">
+				<Macro_12_03_24_19_40_19_0 type="key">
 					<ScriptDescription type="string">The script contains a collection of macros to save memory content into different file formats 
 and fill target memory ranges</ScriptDescription>
 					<ScriptPath type="string">V:\UDE\AddOns\Macro\MacroLibrary\StdMacros1.dsm</ScriptPath>
@@ -1609,7 +1609,7 @@ End Sub</ScriptSource>
 					<ScriptFromStg type="flag">1</ScriptFromStg>
 					<LocalComputerName type="string">WS_CORE_DUO</LocalComputerName>
 					<ExternalScriptPath type="string"></ExternalScriptPath>
-					<NextNodeName type="string">Macro_12_03_24_19_40_19_0</NextNodeName>
+					<NextNodeName type="string">Macro_14_03_24_19_46_11_0</NextNodeName>
 					<UnAss type="key">
 						<GUIEntry type="key">
 							<MenuID type="int">10</MenuID>
@@ -1666,7 +1666,7 @@ End Sub</ScriptSource>
 						<GUIEntryDescription type="string"></GUIEntryDescription>
 					</FillDWord>
 					<NoOfFunctions type="int">5</NoOfFunctions>
-				</Macro_30_03_17_15_42_21_0>
+				</Macro_12_03_24_19_40_19_0>
 			</MacroGuiEntries>
 			<LastSelectedMacro type="string"></LastSelectedMacro>
 		</UDESTK.Script>
@@ -1717,7 +1717,7 @@ End Sub</ScriptSource>
 							<HoldedPeriod type="int">0</HoldedPeriod>
 						</AnimateQueue>
 					</ViewSrv>
-					<SourceFile type="string">code &lt;0xFC0000-0xFC03FF&gt;</SourceFile>
+					<SourceFile type="string">code &lt;0xFC002C-0xFC042B&gt;</SourceFile>
 					<SourceFileInstFlag type="int">4</SourceFileInstFlag>
 					<NETFrameMode type="int">73728</NETFrameMode>
 					<NETFrameSaveIndex type="int">4</NETFrameSaveIndex>
@@ -2156,11 +2156,11 @@ SET8 RGM_DRET 0x00
 		</MRUSourceFileList>
 	</Core0>
 	<TargetInfoFile type="string">stm_spc58ec80_core2_core0_debug_jtag.cfg</TargetInfoFile>
-	<LastWriteDate type="string">12.03.2024 19:40:20:000</LastWriteDate>
+	<LastWriteDate type="string">14.03.2024 19:46:11:000</LastWriteDate>
 	<Logging type="key">
-		<SaveAndCopyWithoutTimeStamps type="flag">0</SaveAndCopyWithoutTimeStamps>
 		<DontClearLogOnCloseWorkspace type="flag">0</DontClearLogOnCloseWorkspace>
 		<UdeApiLogging type="flag">0</UdeApiLogging>
+		<SaveAndCopyWithoutTimeStamps type="flag">0</SaveAndCopyWithoutTimeStamps>
 	</Logging>
 	<MemtoolManager type="key"></MemtoolManager>
 	<TargInfoFlags type="key">
