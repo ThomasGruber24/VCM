@@ -233,7 +233,7 @@ static SerialConfig default_config = {		SERIAL_DEFAULT_BAUDRATE,
                                             NULL,
                                             FALSE,
                                             NULL,
-											0,
+											1,
 											NULL};
 
 #if (SPC5_LINFLEX0_SETTING == SPC5_LINFLEX_MODE_SERIAL) || defined(__DOXYGEN__)

@@ -10906,3 +10906,36 @@ java.lang.RuntimeException
 	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1656)
 	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1594)
 	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:177)
+
+!ENTRY com.st.tools.spc5 0 0 2024-03-15 20:57:34.402
+!MESSAGE File 'serial_lld.h' has been patched
+
+!ENTRY com.st.tools.spc5 0 0 2024-03-15 21:25:03.168
+!MESSAGE File 'serial_lld.c' has been patched
+
+!ENTRY com.st.tools.spc5 0 0 2024-03-15 21:25:05.714
+!MESSAGE File 'serial_lld.h' has been patched
+
+!ENTRY com.st.tools.spc5 0 0 2024-03-15 21:25:05.762
+!MESSAGE File 'spc5_linflex.h' has been patched
+
+!ENTRY com.st.tools.spc5 0 0 2024-03-15 21:25:52.420
+!MESSAGE Diff file from 'serial_lld.c' has been removed
+
+!ENTRY com.st.tools.spc5 0 0 2024-03-15 21:26:36.820
+!MESSAGE Diff file from 'spc5_linflex.h' has been removed
+
+!ENTRY com.st.tools.spc5 0 0 2024-03-15 21:26:50.379
+!MESSAGE File 'serial_lld.c' has been patched
+
+!ENTRY com.st.tools.spc5 0 0 2024-03-15 21:48:49.101
+!MESSAGE Diff file from 'serial_lld.h' has been removed
+
+!ENTRY com.st.tools.spc5 0 0 2024-03-15 22:20:31.806
+!MESSAGE File 'serial_lld.c' has been patched
+
+!ENTRY com.st.tools.spc5 0 0 2024-03-15 22:22:04.115
+!MESSAGE File 'serial_lld.c' has been patched
+
+!ENTRY com.st.tools.spc5 0 0 2024-03-15 22:24:04.902
+!MESSAGE File 'serial_lld.c' has been patched

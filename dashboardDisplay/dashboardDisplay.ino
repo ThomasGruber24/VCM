@@ -39,6 +39,13 @@ float angleStep = 180.0 / 25; // Divide the half-circle into 25 segments
 // unsigned long readStart;
 // unsigned long updateStart;
 
+// Read the serial message
+#define MAX_MESSAGE_LENGTH 64
+
+char incomingMessage[MAX_MESSAGE_LENGTH];
+int messageIndex = 0;
+bool messageComplete = false;
+
 void setup() {
   myGLCD.InitLCD();
   myGLCD.clrScr();
@@ -50,17 +57,49 @@ void setup() {
   drawHomeScreen();
   currentPage = '0';
   selectedUnit = '0';
-  Serial.begin(9600); // Initialize hardware serial
-  Serial1.begin(9600); // Initialize software serial
+  Serial.begin(38400); // Initialize software serial
+  Serial1.begin(38400); // Initialize hardware serial
 }
 
 void loop() {
-  // Read the serial message
-  if (Serial1.available()) {
+  // Check if data is available to read
+  if (Serial1.available() > 0) {
+    // Read the incoming byte
+    char incomingByte = Serial1.read();
+    Serial.println(incomingByte);
+
+    // Check if the incoming character is the end of message character '>'
+    if (incomingByte == '\n') {
+      incomingMessage[messageIndex] = '\0'; // Null-terminate the string
+      messageComplete = true;
+      messageIndex = 0; // Reset message index for next message
+    } 
+    // Check if message buffer is not full and if the character is not the start character '<'
+    else if (messageIndex < MAX_MESSAGE_LENGTH - 1 && incomingByte != '<') {
+      // Add the incoming character to the message buffer
+      incomingMessage[messageIndex] = incomingByte;
+      messageIndex++;
+      // Serial.print("Building message: ");
+      // Serial.println(incomingMessage);
+    }
+    // If the message is complete, process it
+    if (messageComplete) {
+      // Print the received message
+      Serial.print("Received message: ");
+      Serial.println(incomingMessage);
+      
+      // Reset messageComplete flag for next message
+      messageComplete = false;
+    }
+
+
+
     // batteryCharge = Serial1.parseFloat(); // convert battery level to int
     // speed = Serial1.parseFloat();        // convert speed to float
-    // Serial1.read();                      // Consume the comma
-    Serial.println(Serial1.read());
+    // // Serial1.read();                      // Consume the comma
+    // Serial.println(batteryCharge);
+    // Serial.println(speed);
+    // Serial.println(Serial1.read());
 
     if (currentPage == '0') {
       updateInformation();

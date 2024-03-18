@@ -1,5 +1,26 @@
-19:36:30 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+12:20:49 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
 make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:49:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
 
-19:36:31 Build Finished. 0 errors, 0 warnings. (took 1s.150ms)
+   text	   data	    bss	    dec	    hex	filename
+  18802	    168	   4484	  23454	   5b9e	build/out.elf
+
+Done
+
+12:20:52 Build Finished. 0 errors, 1 warnings. (took 2s.765ms)
 

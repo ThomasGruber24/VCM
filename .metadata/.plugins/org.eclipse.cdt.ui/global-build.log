@@ -437,3 +437,946 @@ Creating build/out.dmp
 Done
 19:36:30 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
 make -j12 all 
+20:44:21 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:32:16: warning: variable 'serialConfig' set but not used [-Wunused-but-set-variable]
+   SerialConfig serialConfig;
+                ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18802	    136	   4484	  23422	   5b7e	build/out.elf
+
+Done
+20:57:43 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling core0.c
+Compiling spc5_lld.c
+Compiling serial_lld.c
+Compiling spc5_linflex.c
+Compiling serial_lld_cfg.c
+Compiling main.c
+Compiling components.c
+main.c: In function 'main':
+main.c:32:16: warning: variable 'serialConfig' set but not used [-Wunused-but-set-variable]
+   SerialConfig serialConfig;
+                ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18802	    136	   4484	  23422	   5b7e	build/out.elf
+
+Done
+21:25:11 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling core0.c
+Compiling spc5_lld.c
+Compiling serial_lld.c
+Compiling spc5_linflex.c
+Compiling serial_lld_cfg.c
+Compiling main.c
+Compiling components.c
+./components/spc58ecxx_low_level_drivers_component_rla/lib/src/serial_lld.c:231:45: error: 'SPC5_LIN_API_MODE_SYNCHRONOUS' undeclared here (not in a function)
+                                             SPC5_LIN_API_MODE_SYNCHRONOUS,
+                                             ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:136: build/obj/serial_lld.o] Error 1
+make: *** Waiting for unfinished jobs....
+main.c: In function 'main':
+main.c:32:16: warning: variable 'serialConfig' set but not used [-Wunused-but-set-variable]
+   SerialConfig serialConfig;
+                ^
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+21:25:48 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling serial_lld.c
+./components/spc58ecxx_low_level_drivers_component_rla/lib/src/serial_lld.c:231:45: error: 'SPC5_LIN_API_MODE_SYNCHRONOUS' undeclared here (not in a function)
+                                             SPC5_LIN_API_MODE_SYNCHRONOUS,
+                                             ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/serial_lld.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+21:25:53 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling serial_lld.c
+./components/spc58ecxx_low_level_drivers_component_rla/lib/src/serial_lld.c:231:45: error: 'SPC5_LIN_API_MODE_SYNCHRONOUS' undeclared here (not in a function)
+                                             SPC5_LIN_API_MODE_SYNCHRONOUS,
+                                             ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/serial_lld.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+21:26:43 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling core0.c
+Compiling spc5_lld.c
+Compiling serial_lld.c
+Compiling spc5_linflex.c
+Compiling serial_lld_cfg.c
+Compiling main.c
+Compiling components.c
+main.c: In function 'main':
+main.c:32:16: warning: variable 'serialConfig' set but not used [-Wunused-but-set-variable]
+   SerialConfig serialConfig;
+                ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18802	    136	   4484	  23422	   5b7e	build/out.elf
+
+Done
+21:26:52 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling serial_lld.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18802	    136	   4484	  23422	   5b7e	build/out.elf
+
+Done
+21:28:23 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:23:3: error: invalid initializer
+   uint8_t message[]= 50;
+   ^
+main.c:32:16: warning: variable 'serialConfig' set but not used [-Wunused-but-set-variable]
+   SerialConfig serialConfig;
+                ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+21:29:58 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:23:3: error: invalid initializer
+   uint8_t message[]= 50;
+   ^
+main.c:45:3: error: incompatible type for argument 2 of 'sd_lld_start'
+   sd_lld_start(&SD1, serial_config);
+   ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:422:8: note: expected 'struct SerialConfig *' but argument is of type 'SerialConfig'
+   void sd_lld_start(SerialDriver *sdp, SerialConfig *config);
+        ^
+main.c:45:3: warning: statement with no effect [-Wunused-value]
+   sd_lld_start(&SD1, serial_config);
+   ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+21:30:22 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:23:3: error: invalid initializer
+   uint8_t message[]= 50;
+   ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+21:30:45 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18798	    136	   4484	  23418	   5b7a	build/out.elf
+
+Done
+21:32:12 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18778	    136	   4484	  23398	   5b66	build/out.elf
+
+Done
+21:45:46 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18794	    168	   4484	  23446	   5b96	build/out.elf
+
+Done
+21:46:45 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18794	    168	   4484	  23446	   5b96	build/out.elf
+
+Done
+21:49:16 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling core0.c
+Compiling spc5_lld.c
+Compiling serial_lld.c
+Compiling spc5_linflex.c
+Compiling serial_lld_cfg.c
+Compiling main.c
+Compiling components.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18794	    168	   4484	  23446	   5b96	build/out.elf
+
+Done
+22:14:29 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18794	    168	   4484	  23446	   5b96	build/out.elf
+
+Done
+22:16:31 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18794	    168	   4484	  23446	   5b96	build/out.elf
+
+Done
+22:20:33 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling serial_lld.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18794	    168	   4484	  23446	   5b96	build/out.elf
+
+Done
+22:22:05 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling serial_lld.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18794	    168	   4484	  23446	   5b96	build/out.elf
+
+Done
+22:24:45 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling serial_lld.c
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18794	    168	   4484	  23446	   5b96	build/out.elf
+
+Done
+22:28:05 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18794	    168	   4484	  23446	   5b96	build/out.elf
+
+Done
+22:44:18 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18798	    168	   4484	  23450	   5b9a	build/out.elf
+
+Done
+22:55:38 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18794	    168	   4484	  23446	   5b96	build/out.elf
+
+Done
+22:56:27 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18794	    168	   4484	  23446	   5b96	build/out.elf
+
+Done
+22:58:22 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:32:23: warning: unused variable 'serial_config' [-Wunused-variable]
+   static SerialConfig serial_config = {
+                       ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18778	    136	   4484	  23398	   5b66	build/out.elf
+
+Done
+22:59:21 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:49:78: error: subscripted value is neither array nor pointer nor vector
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                              ^
+main.c:49:28: warning: passing argument 2 of 'sd_lld_write' makes pointer from integer without a cast
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'uint8_t'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+main.c:32:23: warning: unused variable 'serial_config' [-Wunused-variable]
+   static SerialConfig serial_config = {
+                       ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+22:59:42 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:32:23: warning: unused variable 'serial_config' [-Wunused-variable]
+   static SerialConfig serial_config = {
+                       ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18778	    136	   4484	  23398	   5b66	build/out.elf
+
+Done
+23:00:13 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:32:23: warning: unused variable 'serial_config' [-Wunused-variable]
+   static SerialConfig serial_config = {
+                       ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18802	    136	   4484	  23422	   5b7e	build/out.elf
+
+Done
+23:08:33 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:32:23: warning: unused variable 'serial_config' [-Wunused-variable]
+   static SerialConfig serial_config = {
+                       ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18806	    136	   4484	  23426	   5b82	build/out.elf
+
+Done
+23:12:41 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+23:20:16 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:32:23: warning: unused variable 'serial_config' [-Wunused-variable]
+   static SerialConfig serial_config = {
+                       ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18778	    136	   4484	  23398	   5b66	build/out.elf
+
+Done
+23:21:55 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:32:23: warning: unused variable 'serial_config' [-Wunused-variable]
+   static SerialConfig serial_config = {
+                       ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18798	    136	   4484	  23418	   5b7a	build/out.elf
+
+Done
+23:22:11 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+23:31:31 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:32:23: warning: unused variable 'serial_config' [-Wunused-variable]
+   static SerialConfig serial_config = {
+                       ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18798	    136	   4484	  23418	   5b7a	build/out.elf
+
+Done
+23:32:35 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:45:3: error: incompatible type for argument 2 of 'sd_lld_start'
+   sd_lld_start(&SD1, serial_config);
+   ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:422:8: note: expected 'struct SerialConfig *' but argument is of type 'SerialConfig'
+   void sd_lld_start(SerialDriver *sdp, SerialConfig *config);
+        ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+23:34:54 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18798	    168	   4484	  23450	   5b9a	build/out.elf
+
+Done
+23:38:32 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+23:39:59 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18798	    168	   4484	  23450	   5b9a	build/out.elf
+
+Done
+23:41:01 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+23:46:19 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:49:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18798	    168	   4484	  23450	   5b9a	build/out.elf
+
+Done
+23:47:28 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:49:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18822	    168	   4484	  23474	   5bb2	build/out.elf
+
+Done
+23:50:55 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:48:3: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+   ^
+main.c:48:23: warning: incompatible implicit declaration of built-in function 'strlen'
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                       ^
+main.c:48:21: warning: comparison between signed and unsigned integer expressions [-Wsign-compare]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                     ^
+main.c:50:4: warning: implicit declaration of function 'serial_write' [-Wimplicit-function-declaration]
+    serial_write(&SD1, (uint8_t*)&ascii_data[i], 1);
+    ^
+main.c:55:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+build/obj/main.o: In function `main':
+C:\Users\amsb9\Documents\GitHub\vcu\SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus/main.c:50: undefined reference to `serial_write'
+collect2.exe: error: ld returned 1 exit status
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:164: build/out.elf] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+23:51:46 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:48:3: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+   ^
+main.c:48:23: warning: incompatible implicit declaration of built-in function 'strlen'
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                       ^
+main.c:48:21: warning: comparison between signed and unsigned integer expressions [-Wsign-compare]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                     ^
+main.c:55:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18932	    168	   4484	  23584	   5c20	build/out.elf
+
+Done
+11:27:09 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:48:3: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+   ^
+main.c:48:23: warning: incompatible implicit declaration of built-in function 'strlen'
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                       ^
+main.c:48:21: warning: comparison between signed and unsigned integer expressions [-Wsign-compare]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                     ^
+main.c:55:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18904	    168	   4484	  23556	   5c04	build/out.elf
+
+Done
+11:32:28 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:48:3: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+   ^
+main.c:48:23: warning: incompatible implicit declaration of built-in function 'strlen'
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                       ^
+main.c:48:21: warning: comparison between signed and unsigned integer expressions [-Wsign-compare]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                     ^
+main.c:55:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD1, message, (uint16_t*)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+main.c:55:37: warning: passing argument 3 of 'sd_lld_write' makes integer from pointer without a cast
+     if (sd_lld_write(&SD1, message, (uint16_t*)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                     ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint16_t' but argument is of type 'uint16_t *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18904	    168	   4484	  23556	   5c04	build/out.elf
+
+Done
+11:36:19 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:23:2: error: wide character array initialized from non-wide string
+  uint16_t message[]= "<51,51>";
+  ^
+main.c:48:3: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+   ^
+main.c:48:23: warning: incompatible implicit declaration of built-in function 'strlen'
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                       ^
+main.c:48:21: warning: comparison between signed and unsigned integer expressions [-Wsign-compare]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                     ^
+main.c:55:28: warning: passing argument 2 of 'sd_lld_write' from incompatible pointer type
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'uint16_t *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+11:36:44 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:48:3: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+   ^
+main.c:48:23: warning: incompatible implicit declaration of built-in function 'strlen'
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                       ^
+main.c:48:21: warning: comparison between signed and unsigned integer expressions [-Wsign-compare]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                     ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18904	    168	   4484	  23556	   5c04	build/out.elf
+
+Done
+11:42:53 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:48:3: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+   ^
+main.c:48:23: warning: incompatible implicit declaration of built-in function 'strlen'
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                       ^
+main.c:48:21: warning: comparison between signed and unsigned integer expressions [-Wsign-compare]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                     ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18880	    168	   4484	  23532	   5bec	build/out.elf
+
+Done
+11:43:41 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:48:3: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+   ^
+main.c:48:23: warning: incompatible implicit declaration of built-in function 'strlen'
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                       ^
+main.c:48:21: warning: comparison between signed and unsigned integer expressions [-Wsign-compare]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                     ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18880	    168	   4484	  23532	   5bec	build/out.elf
+
+Done
+11:44:48 **** Incremental Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:143:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+11:44:52 **** Incremental Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:23:2: error: array of inappropriate type initialized from string constant
+  int message[]= "5";
+  ^
+main.c:48:3: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+   ^
+main.c:48:23: warning: incompatible implicit declaration of built-in function 'strlen'
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                       ^
+main.c:48:21: warning: comparison between signed and unsigned integer expressions [-Wsign-compare]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                     ^
+main.c:55:28: warning: passing argument 2 of 'sd_lld_write' from incompatible pointer type
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'int *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+11:45:16 **** Incremental Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:143:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+11:45:17 **** Incremental Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:48:3: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+   ^
+main.c:48:23: warning: incompatible implicit declaration of built-in function 'strlen'
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                       ^
+main.c:48:21: warning: comparison between signed and unsigned integer expressions [-Wsign-compare]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                     ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18880	    168	   4484	  23532	   5bec	build/out.elf
+
+Done
+12:09:31 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:48:3: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+   ^
+main.c:48:23: warning: incompatible implicit declaration of built-in function 'strlen'
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                       ^
+main.c:48:21: warning: comparison between signed and unsigned integer expressions [-Wsign-compare]
+   for (int i = 0; i < strlen(ascii_data); i++) {
+                     ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18880	    168	   4484	  23532	   5bec	build/out.elf
+
+Done
+12:20:49 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:49:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18802	    168	   4484	  23454	   5b9e	build/out.elf
+
+Done

@@ -20,7 +20,7 @@
  */
 int main(void) {
 
-  uint8_t message[]= "<50,50>";
+	char message[]= "<50,50>";
   /* Initialization of all the imported components in the order specified in
      the application wizard. The function is generated automatically.*/
   componentsInit();
@@ -29,13 +29,20 @@ int main(void) {
   irqIsrEnable();
 
   // Create an instance of SerialConfig struct
-  SerialConfig serialConfig;
-
-  // Set the baud rate to 9600
-  serialConfig.speed = 9600;
+  static SerialConfig serial_config = {
+		  38400U, //Baud rate
+          SD_MODE_8BITS_PARITY_NONE,
+          SPC5_LIN_API_MODE_SYNCHRONOUS,
+		  NULL,
+		  NULL,
+		  FALSE,
+		  NULL,
+		  0,
+		  NULL
+  };
 
   /* Start Serial Driver */
-  sd_lld_start(&SD1, &serialConfig);
+  sd_lld_start(&SD1, &serial_config);
 
   /* Application main loop.*/
   for ( ; ; ) {

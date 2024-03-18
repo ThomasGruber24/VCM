@@ -1,4 +1,4 @@
-17:45:12 **** Incremental Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+11:45:16 **** Incremental Build of configuration Default for project SPC58EC_Disp CAN VCM ****
 make -j12 all 
 Compiling main.c
 main.c: In function 'main':
@@ -9,14 +9,14 @@ main.c:143:17: error: 'SD1' undeclared (first use in this function)
    sd_lld_start(&SD1,NULL);
                  ^
 main.c:143:17: note: each undeclared identifier is reported only once for each function it appears in
-main.c:149:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
     ^
-main.c:149:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
                                                                                        ^
 make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
 "make -j12 all" terminated with exit code 2. Build might be incomplete.
 
-17:45:26 Build Failed. 3 errors, 2 warnings. (took 13s.232ms)
+11:45:17 Build Failed. 3 errors, 2 warnings. (took 1s.414ms)
 
