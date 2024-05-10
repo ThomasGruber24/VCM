@@ -93,8 +93,6 @@ void loop() {
       messageComplete = false;
     }
 
-
-
     // batteryCharge = Serial1.parseFloat(); // convert battery level to int
     // speed = Serial1.parseFloat();        // convert speed to float
     // // Serial1.read();                      // Consume the comma

@@ -1725,3 +1725,228 @@ Creating build/out.dmp
   18802	    188	   4484	  23474	   5bb2	build/out.elf
 
 Done
+18:46:54 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling core0.c
+Compiling spc5_lld.c
+Compiling spc5_edma.c
+Compiling can_lld.c
+Compiling can_lld_cfg.c
+Compiling board.c
+Compiling main.c
+Compiling components.c
+main.c: In function 'main':
+main.c:114:18: error: 'CAND1' undeclared (first use in this function)
+   can_lld_start(&CAND1, &can_config_mcanconf); /*MCAN SUB  0 CAN 1*/
+                  ^
+main.c:114:18: note: each undeclared identifier is reported only once for each function it appears in
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+18:51:09 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:114:18: error: 'CAND1' undeclared (first use in this function)
+   can_lld_start(&CAND1, &can_config_mcanconf); /*MCAN SUB  0 CAN 1*/
+                  ^
+main.c:114:18: note: each undeclared identifier is reported only once for each function it appears in
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+18:52:15 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:114:18: error: 'CAND1' undeclared (first use in this function)
+   can_lld_start(&CAND1, &can_config_mcanconf); /*MCAN SUB  0 CAN 1*/
+                  ^
+main.c:114:18: note: each undeclared identifier is reported only once for each function it appears in
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+18:52:37 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:143:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+main.c:162:37: error: 'CAND1' undeclared (first use in this function)
+     returnvalue = can_lld_transmit(&CAND1, CAN_ANY_TXBUFFER, &txf);
+                                     ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+18:59:54 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:114:18: error: 'CAND1' undeclared (first use in this function)
+   can_lld_start(&CAND1, &can_config_mcanconf); /*MCAN SUB  0 CAN 1*/
+                  ^
+main.c:114:18: note: each undeclared identifier is reported only once for each function it appears in
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:00:38 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:143:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+main.c:162:37: error: 'CAND1' undeclared (first use in this function)
+     returnvalue = can_lld_transmit(&CAND1, CAN_ANY_TXBUFFER, &txf);
+                                     ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:01:25 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:143:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+main.c:162:37: error: 'CAND1' undeclared (first use in this function)
+     returnvalue = can_lld_transmit(&CAND1, CAN_ANY_TXBUFFER, &txf);
+                                     ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:01:45 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:143:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+main.c:181:44: error: 'CAND1' undeclared (first use in this function)
+             returnvalue = can_lld_receive(&CAND1, CAN_ANY_RXBUFFER, &rxf);
+                                            ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:02:00 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:143:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+main.c:181:44: error: 'CAND1' undeclared (first use in this function)
+             returnvalue = can_lld_receive(&CAND1, CAN_ANY_RXBUFFER, &rxf);
+                                            ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:02:05 **** Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:143:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.

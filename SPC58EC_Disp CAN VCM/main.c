@@ -111,7 +111,7 @@ int main(void) {
   /* Enable Interrupts */
   irqIsrEnable();
 
-  can_lld_start(&CAND1, &can_config_mcanconf); /*MCAN SUB  0 CAN 1*/
+  can_lld_start(&CAND2, &can_config_mcanconf); /*MCAN SUB  0 CAN 1*/
 //  can_lld_start(&CAND7, &can_config_mcanconf1); /*MCAN SUB  1 CAN 1*/
 
   /* prepare frame to be transmitted on MCAN SUB 0 CAN 1*/
@@ -159,7 +159,7 @@ int main(void) {
 //    txf.data32[1] = counter;
 //    txf1.data32[1] = counter;
 
-    returnvalue = can_lld_transmit(&CAND1, CAN_ANY_TXBUFFER, &txf);
+    returnvalue = can_lld_transmit(&CAND2, CAN_ANY_TXBUFFER, &txf);
     osalThreadDelayMilliseconds(1);
     if (returnvalue != CAN_MSG_OK) {
       for (;;) {
@@ -178,7 +178,7 @@ int main(void) {
         {
             CANRxFrame rxf;
 
-            returnvalue = can_lld_receive(&CAND1, CAN_ANY_RXBUFFER, &rxf);
+            returnvalue = can_lld_receive(&CAND2, CAN_ANY_RXBUFFER, &rxf);
             if (returnvalue == CAN_MSG_OK) {
                 mcanconf_rxreceive(0, rxf);
             }
