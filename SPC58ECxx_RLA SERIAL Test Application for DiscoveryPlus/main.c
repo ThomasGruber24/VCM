@@ -32,7 +32,7 @@ int main(void) {
   static SerialConfig serial_config = {
 		  38400U, //Baud rate
           SD_MODE_8BITS_PARITY_NONE,
-          SPC5_LIN_API_MODE_SYNCHRONOUS,
+          SPC5_LIN_API_MODE_ASYNCHRONOUS,
 		  NULL,
 		  NULL,
 		  FALSE,

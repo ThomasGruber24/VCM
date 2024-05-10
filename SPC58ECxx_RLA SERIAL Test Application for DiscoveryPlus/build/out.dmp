@@ -9,7 +9,7 @@ Program Header:
     LOAD off    0x00004000 vaddr 0x00fc0000 paddr 0x00fc0000 align 2**14
          filesz 0x00004998 memsz 0x00004998 flags r-x 10000000
     LOAD off    0x0000c000 vaddr 0x400a8000 paddr 0x00fc49a0 align 2**14
-         filesz 0x000000a8 memsz 0x0000022c flags rw-
+         filesz 0x000000bc memsz 0x00000240 flags rw-
     LOAD off    0x00010000 vaddr 0x50800000 paddr 0x50800000 align 2**14
          filesz 0x00000000 memsz 0x00000800 flags rw-
     LOAD off    0x00010000 vaddr 0x52800000 paddr 0x52800000 align 2**14
@@ -29,31 +29,31 @@ Idx Name          Size      VMA       LMA       File off  Algn
                   ALLOC
   5 .core2_stacks 00000800  52800000  52800000  00010000  2**4
                   ALLOC
-  6 .data         000000a8  400a8000  00fc49a0  0000c000  2**2
+  6 .data         000000bc  400a8000  00fc49a0  0000c000  2**2
                   CONTENTS, ALLOC, LOAD, DATA
-  7 .sdata        00000000  400a80a8  00fc4a48  0000c0a8  2**0
+  7 .sdata        00000000  400a80bc  00fc4a5c  0000c0bc  2**0
                   CONTENTS, ALLOC, LOAD, DATA
-  8 .bss          00000184  400a80a8  00fc4a48  0000c0a8  2**2
+  8 .bss          00000184  400a80bc  00fc4a5c  0000c0bc  2**2
                   ALLOC
-  9 .PPC.EMB.apuinfo 0000001c  00000000  00000000  0000c0a8  2**0
+  9 .PPC.EMB.apuinfo 0000001c  00000000  00000000  0000c0bc  2**0
                   CONTENTS, READONLY
- 10 .comment      0000008e  00000000  00000000  0000c0c4  2**0
+ 10 .comment      0000008e  00000000  00000000  0000c0d8  2**0
                   CONTENTS, READONLY
- 11 .debug_info   000158e6  00000000  00000000  0000c152  2**0
+ 11 .debug_info   000158e6  00000000  00000000  0000c166  2**0
                   CONTENTS, READONLY, DEBUGGING
- 12 .debug_abbrev 00001a52  00000000  00000000  00021a38  2**0
+ 12 .debug_abbrev 00001a52  00000000  00000000  00021a4c  2**0
                   CONTENTS, READONLY, DEBUGGING
- 13 .debug_loc    00002d21  00000000  00000000  0002348a  2**0
+ 13 .debug_loc    00002d21  00000000  00000000  0002349e  2**0
                   CONTENTS, READONLY, DEBUGGING
- 14 .debug_aranges 00000610  00000000  00000000  000261ab  2**0
+ 14 .debug_aranges 00000610  00000000  00000000  000261bf  2**0
                   CONTENTS, READONLY, DEBUGGING
- 15 .debug_ranges 00000918  00000000  00000000  000267bb  2**0
+ 15 .debug_ranges 00000918  00000000  00000000  000267cf  2**0
                   CONTENTS, READONLY, DEBUGGING
- 16 .debug_line   000037ed  00000000  00000000  000270d3  2**0
+ 16 .debug_line   000037ed  00000000  00000000  000270e7  2**0
                   CONTENTS, READONLY, DEBUGGING
- 17 .debug_str    0000496b  00000000  00000000  0002a8c0  2**0
+ 17 .debug_str    0000496b  00000000  00000000  0002a8d4  2**0
                   CONTENTS, READONLY, DEBUGGING
- 18 .debug_frame  00001590  00000000  00000000  0002f22c  2**2
+ 18 .debug_frame  00001590  00000000  00000000  0002f240  2**2
                   CONTENTS, READONLY, DEBUGGING
 SYMBOL TABLE:
 00fc0000 l    d  .boot0	00000000 .boot0
@@ -63,8 +63,8 @@ SYMBOL TABLE:
 50800000 l    d  .core0_stacks	00000000 .core0_stacks
 52800000 l    d  .core2_stacks	00000000 .core2_stacks
 400a8000 l    d  .data	00000000 .data
-400a80a8 l    d  .sdata	00000000 .sdata
-400a80a8 l    d  .bss	00000000 .bss
+400a80bc l    d  .sdata	00000000 .sdata
+400a80bc l    d  .bss	00000000 .bss
 00000000 l    d  .PPC.EMB.apuinfo	00000000 .PPC.EMB.apuinfo
 00000000 l    d  .comment	00000000 .comment
 00000000 l    d  .debug_info	00000000 .debug_info
@@ -101,7 +101,7 @@ SYMBOL TABLE:
 00000000 l    df *ABS*	00000000 spc5_edma.c
 00fc4950 l     O .rodata	00000010 dma1_g0
 00fc4960 l     O .rodata	00000010 dma1_g1
-400a80a8 l     O .bss	00000100 channels
+400a80bc l     O .bss	00000100 channels
 00fc4970 l     O .rodata	00000010 dma1_g2
 00fc4980 l     O .rodata	00000010 dma1_g3
 00000000 l    df *ABS*	00000000 serial_lld.c
@@ -110,7 +110,7 @@ SYMBOL TABLE:
 00fc3ae0 l     F .text	0000000a spc5xx_serve_err_interrupt
 400a8000 l     O .data	00000020 default_config
 00000000 l    df *ABS*	00000000 spc5_linflex.c
-400a81e8 l     O .bss	00000001 linflex_initialization
+400a81fc l     O .bss	00000001 linflex_initialization
 00000000 l    df *ABS*	00000000 pal.c
 00000000 l    df *ABS*	00000000 clock.c
 00000000 l    df *ABS*	00000000 irq.c
@@ -121,20 +121,20 @@ SYMBOL TABLE:
 00fc4620 l     F .text	0000000a osalSysTimeGetTicks
 00fc4630 l     F .text	0000002a osalIsrEnable
 00fc4660 l     F .text	00000032 osalIsrDisable
-400a81ec l     O .bss	00000004 osalIsExtIntEnable
-400a81f0 l     O .bss	00000004 osalsystime
-400a81f4 l     O .bss	00000004 osal_ticks_per_sec
-400a81f8 l     O .bss	00000030 osalTimeOps
-400a8228 l     O .bss	00000004 osalIsrCnt
+400a8200 l     O .bss	00000004 osalIsExtIntEnable
+400a8204 l     O .bss	00000004 osalsystime
+400a8208 l     O .bss	00000004 osal_ticks_per_sec
+400a820c l     O .bss	00000030 osalTimeOps
+400a823c l     O .bss	00000004 osalIsrCnt
 00000000 l    df *ABS*	00000000 systimer.c
 00000000 l    df *ABS*	00000000 board.c
-400a8020 l     O .data	00000048 spc_mscr_io_init
-400a8068 l     O .data	00000008 pal_default_config
-400a8070 l     O .data	00000010 spc_mscr_mux_init
+400a8020 l     O .data	00000054 spc_mscr_io_init
+400a8074 l     O .data	00000008 pal_default_config
+400a807c l     O .data	00000018 spc_mscr_mux_init
 00000000 l    df *ABS*	00000000 irq_cfg.c
 00000000 l    df *ABS*	00000000 swirq_cfg.c
 00000000 l    df *ABS*	00000000 main.c
-400a8088 l     O .data	00000020 serial_config.19323
+400a809c l     O .data	00000020 serial_config.19323
 00000000 l    df *ABS*	00000000 components.c
 00000000 l    df *ABS*	00000000 memset.c
 00000000 l    df *ABS*	00000000 eirq_cfg.c
@@ -211,7 +211,7 @@ SYMBOL TABLE:
 00fc2000  w      .boot1	00000000 vector615
 00fc4390 g     F .text	000000a6 vector245
 00fc2000  w      .boot1	00000000 vector816
-400b00a8 g       .sdata	00000000 __sdata_start__
+400b00bc g       .sdata	00000000 __sdata_start__
 00fc2000  w      .boot1	00000000 vector306
 00fc2000  w      .boot1	00000000 vector1014
 00fc2000  w      .boot1	00000000 vector539
@@ -287,7 +287,7 @@ SYMBOL TABLE:
 00fc2000  w      .boot1	00000000 vector332
 00fc2000  w      .boot1	00000000 vector227
 00fc2000  w      .boot1	00000000 vector834
-400a822c g       .bss	00000000 __heap_base__
+400a8240 g       .bss	00000000 __heap_base__
 00fc2000  w      .boot1	00000000 vector363
 00fc2000  w      .boot1	00000000 vector983
 00fc2000  w      .boot1	00000000 vector210
@@ -351,7 +351,7 @@ SYMBOL TABLE:
 00fc2000  w      .boot1	00000000 vector970
 00fc2000  w      .boot1	00000000 vector998
 00fc2000  w      .boot1	00000000 vector436
-400a81d8 g     O .bss	00000010 LinflexD1
+400a81ec g     O .bss	00000010 LinflexD1
 00fc2000  w      .boot1	00000000 vector650
 00fc2000  w      .boot1	00000000 vector280
 00fc2000  w      .boot1	00000000 vector980
@@ -427,7 +427,7 @@ SYMBOL TABLE:
 00fc2130 g     F .text	0000005c vector54
 00fc2000  w      .boot1	00000000 vector19
 40108000 g       *ABS*	00000000 __heap_end__
-400a80a8 g       .sdata	00000000 __bss_start__
+400a80bc g       .sdata	00000000 __bss_start__
 00fc0204  w      .boot0	00000000 _IVOR3
 00fc2000  w      .boot1	00000000 vector453
 00fc2000  w      .boot1	00000000 vector846
@@ -666,7 +666,7 @@ SYMBOL TABLE:
 00fc2000  w      .boot1	00000000 vector775
 00fc2000  w      .boot1	00000000 vector622
 00fc2000  w      .boot1	00000000 vector252
-400a80a8 g       .sdata	00000000 __data_end__
+400a80bc g       .sdata	00000000 __data_end__
 00fc2000  w      .boot1	00000000 vector0
 00fc2000  w      .boot1	00000000 vector828
 00fc2000  w      .boot1	00000000 vector667
@@ -688,8 +688,8 @@ SYMBOL TABLE:
 00fc2000  w      .boot1	00000000 vector145
 00fc2000  w      .boot1	00000000 vector777
 00fc2000  w      .boot1	00000000 vector964
-400a822c g       .bss	00000000 __bss_end__
-400a8080 g     O .data	00000008 eirqconf
+400a8240 g       .bss	00000000 __bss_end__
+400a8094 g     O .data	00000008 eirqconf
 00fc3510 g     F .text	00000060 vector107
 00fc2000  w      .boot1	00000000 vector40
 00fc2000  w      .boot1	00000000 vector732
@@ -1156,7 +1156,7 @@ SYMBOL TABLE:
 00fc2000  w      .boot1	00000000 vector824
 00fc2000  w      .boot1	00000000 vector735
 00fc2000  w      .boot1	00000000 vector755
-400a81a8 g     O .bss	00000030 SD1
+400a81bc g     O .bss	00000030 SD1
 00fc2000  w      .boot1	00000000 vector315
 00fc2000  w      .boot1	00000000 vector976
 00fc2000  w      .boot1	00000000 vector640

@@ -33,33 +33,37 @@
 /*
  * I/O definitions.
  */
-#define LIN0_TXD                    11U
+#define PIN_RXD_4                   0U
+#define LIN0_RXD                    10U
 #define PF_LED3                     10U
 #define PF_LED1                     8U
 #define PF_LED2                     9U
-#define LIN0_RXD                    10U
+#define LIN0_TXD                    15U
 
 /*
  * PORT definitions.
  */
-#define PORT_LIN0_TXD               PORT_E
+#define PORT_PIN_RXD_4              PORT_A
+#define PORT_LIN0_RXD               PORT_E
 #define PORT_PF_LED3                PORT_F
 #define PORT_PF_LED1                PORT_F
 #define PORT_PF_LED2                PORT_F
-#define PORT_LIN0_RXD               PORT_E
+#define PORT_LIN0_TXD               PORT_G
 
 /*
  * MSCR_IO definitions.
  */
-#define MSCR_IO_LIN0_TXD            MSCR_IO_INDEX(PORT_LIN0_TXD, LIN0_TXD)
+#define MSCR_IO_PIN_RXD_4           MSCR_IO_INDEX(PORT_PIN_RXD_4, PIN_RXD_4)
+#define MSCR_IO_LIN0_RXD            MSCR_IO_INDEX(PORT_LIN0_RXD, LIN0_RXD)
 #define MSCR_IO_PF_LED3             MSCR_IO_INDEX(PORT_PF_LED3, PF_LED3)
 #define MSCR_IO_PF_LED1             MSCR_IO_INDEX(PORT_PF_LED1, PF_LED1)
 #define MSCR_IO_PF_LED2             MSCR_IO_INDEX(PORT_PF_LED2, PF_LED2)
-#define MSCR_IO_LIN0_RXD            MSCR_IO_INDEX(PORT_LIN0_RXD, LIN0_RXD)
+#define MSCR_IO_LIN0_TXD            MSCR_IO_INDEX(PORT_LIN0_TXD, LIN0_TXD)
 
 /*
  * MSCR_MUX definitions.
  */
+#define MSCR_MUX_PIN_RXD_4          340U
 #define MSCR_MUX_LIN0_RXD           336U
 
 #if !defined(_FROM_ASM_)

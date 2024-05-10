@@ -69,7 +69,7 @@ void loop() {
     Serial.println(incomingByte);
 
     // Check if the incoming character is the end of message character '>'
-    if (incomingByte == '\n' || incomingByte == '\r' || incomingByte == '\0') {
+    if (incomingByte == '\0') {
       incomingMessage[messageIndex] = '\0'; // Null-terminate the string
       messageComplete = true;
       messageIndex = 0; // Reset message index for next message
@@ -78,6 +78,7 @@ void loop() {
     else if (messageIndex < MAX_MESSAGE_LENGTH - 1 && incomingByte != '<') {
       // Add the incoming character to the message buffer
       incomingMessage[messageIndex] = incomingByte;
+      Serial.println(incomingMessage);
       messageIndex++;
       // Serial.print("Building message: ");
       // Serial.println(incomingMessage);

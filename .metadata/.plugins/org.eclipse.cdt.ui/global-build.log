@@ -1380,3 +1380,348 @@ Creating build/out.dmp
   18802	    168	   4484	  23454	   5b9e	build/out.elf
 
 Done
+18:43:21 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling core0.c
+Compiling serial_lld.c
+Compiling main.c
+Compiling components.c
+main.c: In function 'main':
+main.c:49:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18802	    168	   4484	  23454	   5b9e	build/out.elf
+
+Done
+18:53:21 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling core0.c
+Compiling spc5_lld.c
+Compiling spc5_edma.c
+Compiling serial_lld.c
+Compiling spc5_linflex.c
+Compiling serial_lld_cfg.c
+Compiling main.c
+Compiling components.c
+main.c: In function 'main':
+main.c:45:17: error: 'S41' undeclared (first use in this function)
+   sd_lld_start(&S41, &serial_config);
+                 ^
+main.c:45:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:49:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD4, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+18:53:28 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:49:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD4, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  19010	    168	   4548	  23726	   5cae	build/out.elf
+
+Done
+18:56:19 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:49:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD4, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18994	    168	   4548	  23710	   5c9e	build/out.elf
+
+Done
+19:07:32 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:45:17: error: 'SD5' undeclared (first use in this function)
+   sd_lld_start(&SD5, &serial_config);
+                 ^
+main.c:45:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:49:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD5, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+18:28:55 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling core0.c
+Compiling spc5_lld.c
+Compiling spc5_edma.c
+Compiling serial_lld.c
+Compiling spc5_linflex.c
+Compiling serial_lld_cfg.c
+Compiling board.c
+Compiling main.c
+Compiling components.c
+main.c: In function 'main':
+main.c:45:17: error: 'SD2' undeclared (first use in this function)
+   sd_lld_start(&SD2, &serial_config);
+                 ^
+main.c:45:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:49:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD2, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+18:44:39 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling spc5_lld.c
+Compiling core0.c
+Compiling spc5_edma.c
+Compiling serial_lld.c
+Compiling spc5_linflex.c
+Compiling serial_lld_cfg.c
+Compiling main.c
+Compiling components.c
+main.c: In function 'main':
+main.c:49:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD2, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18994	    200	   4548	  23742	   5cbe	build/out.elf
+
+Done
+18:46:54 **** Incremental Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:143:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+18:47:00 **** Incremental Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:49:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18994	    200	   4548	  23742	   5cbe	build/out.elf
+
+Done
+19:03:28 **** Incremental Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:143:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:03:35 **** Incremental Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+19:16:21 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+19:21:16 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling core0.c
+Compiling spc5_lld.c
+Compiling spc5_edma.c
+Compiling serial_lld.c
+Compiling spc5_linflex.c
+Compiling serial_lld_cfg.c
+Compiling board.c
+Compiling main.c
+Compiling components.c
+main.c: In function 'main':
+main.c:49:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18802	    200	   4484	  23486	   5bbe	build/out.elf
+
+Done
+19:32:03 **** Incremental Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:143:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:32:04 **** Incremental Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+19:33:43 **** Incremental Build of configuration Default for project SPC58EC_Disp CAN VCM ****
+make -j12 all 
+Compiling main.c
+main.c: In function 'main':
+main.c:143:3: warning: implicit declaration of function 'sd_lld_start' [-Wimplicit-function-declaration]
+   sd_lld_start(&SD1,NULL);
+   ^
+main.c:143:17: error: 'SD1' undeclared (first use in this function)
+   sd_lld_start(&SD1,NULL);
+                 ^
+main.c:143:17: note: each undeclared identifier is reported only once for each function it appears in
+main.c:147:4: warning: implicit declaration of function 'sd_lld_write' [-Wimplicit-function-declaration]
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+    ^
+main.c:147:87: error: 'SERIAL_MSG_OK' undeclared (first use in this function)
+    if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                                                                                       ^
+make: *** [components/spc58ecxx_platform_component_rla/lib/rsc/rules.mk:137: build/obj/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+19:33:44 **** Incremental Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+19:34:52 **** Build of configuration Default for project SPC58ECxx_RLA SERIAL Test Application for DiscoveryPlus ****
+make -j12 all 
+Compiling core0.c
+Compiling spc5_lld.c
+Compiling spc5_edma.c
+Compiling serial_lld.c
+Compiling spc5_linflex.c
+Compiling serial_lld_cfg.c
+Compiling board.c
+Compiling main.c
+Compiling components.c
+main.c: In function 'main':
+main.c:49:28: warning: pointer targets in passing argument 2 of 'sd_lld_write' differ in signedness [-Wpointer-sign]
+     if (sd_lld_write(&SD1, message, (uint16_t)(sizeof(message)/sizeof(message[0]))) == SERIAL_MSG_OK) {
+                            ^
+In file included from ./components/spc58ecxx_low_level_drivers_component_rla/cfg/spc5_lld_cfg.h:25:0,
+                 from ./components/components.h:42,
+                 from main.c:16:
+./components/spc58ecxx_low_level_drivers_component_rla/lib/include/serial_lld.h:424:15: note: expected 'uint8_t *' but argument is of type 'char *'
+   serialmsg_t sd_lld_write(SerialDriver *sdp, uint8_t *buffer, uint16_t len);
+               ^
+Linking build/out.elf
+Creating build/out.hex
+Creating build/out.mot
+Creating build/out.bin
+Creating build/out.dmp
+
+   text	   data	    bss	    dec	    hex	filename
+  18802	    188	   4484	  23474	   5bb2	build/out.elf
+
+Done

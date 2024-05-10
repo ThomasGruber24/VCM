@@ -146,6 +146,82 @@
             <pin_settings>
               <pin_identification>
                 <identifier>
+                  <value>PIN_SIN_2</value>
+                </identifier>
+                <port index="0">
+                  <value>PORT_A</value>
+                </port>
+                <bit index="0">
+                  <value>0</value>
+                </bit>
+                <metadatas>
+                  <metadata name="active" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
+                    <value>NONE</value>
+                  </metadata>
+                </metadatas>
+              </pin_identification>
+              <settings>
+                <pin_mode index="3">
+                  <value>MODE_INPUT</value>
+                  <metadatas>
+                    <metadata name="direction" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
+                      <value>I</value>
+                    </metadata>
+                    <metadata name="functionRef" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
+                      <value>SIN_2</value>
+                    </metadata>
+                  </metadatas>
+                </pin_mode>
+                <latched_state disabled="true" index="0">
+                  <value>LOW</value>
+                </latched_state>
+                <mscr_io_settings>
+                  <mscr_index>
+                    <value>0</value>
+                  </mscr_index>
+                  <sss disabled="true">
+                    <value>0</value>
+                  </sss>
+                  <control_bits>
+                    <oerc disabled="true" index="0">
+                      <value>Weak Drive</value>
+                    </oerc>
+                    <odc disabled="true" index="0">
+                      <value>Disabled</value>
+                    </odc>
+                    <smc disabled="true">
+                      <value>true</value>
+                    </smc>
+                    <ils index="0">
+                      <value>Automotive</value>
+                    </ils>
+                    <ibe>
+                      <value>true</value>
+                    </ibe>
+                    <wpde>
+                      <value>false</value>
+                    </wpde>
+                    <wpue>
+                      <value>true</value>
+                    </wpue>
+                    <inv disabled="true">
+                      <value>false</value>
+                    </inv>
+                  </control_bits>
+                </mscr_io_settings>
+                <mscr_mux_settings>
+                  <mscr_index>
+                    <value>886</value>
+                  </mscr_index>
+                  <sss>
+                    <value>5</value>
+                  </sss>
+                </mscr_mux_settings>
+              </settings>
+            </pin_settings>
+            <pin_settings>
+              <pin_identification>
+                <identifier>
                   <value>PIN_TX_1_0</value>
                 </identifier>
                 <port index="0">
@@ -288,158 +364,6 @@
                 <mscr_mux_settings>
                   <mscr_index>
                     <value>758</value>
-                  </mscr_index>
-                  <sss>
-                    <value>6</value>
-                  </sss>
-                </mscr_mux_settings>
-              </settings>
-            </pin_settings>
-            <pin_settings>
-              <pin_identification>
-                <identifier>
-                  <value>PIN_TXD_2</value>
-                </identifier>
-                <port index="4">
-                  <value>PORT_E</value>
-                </port>
-                <bit index="10">
-                  <value>10</value>
-                </bit>
-                <metadatas>
-                  <metadata name="active" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
-                    <value>NONE</value>
-                  </metadata>
-                </metadatas>
-              </pin_identification>
-              <settings>
-                <pin_mode index="3">
-                  <value>MODE_INPUT</value>
-                  <metadatas>
-                    <metadata name="direction" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
-                      <value>I</value>
-                    </metadata>
-                    <metadata name="functionRef" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
-                      <value>RXD_0</value>
-                    </metadata>
-                  </metadatas>
-                </pin_mode>
-                <latched_state disabled="true" index="0">
-                  <value>LOW</value>
-                </latched_state>
-                <mscr_io_settings>
-                  <mscr_index>
-                    <value>74</value>
-                  </mscr_index>
-                  <sss disabled="true">
-                    <value>0</value>
-                  </sss>
-                  <control_bits>
-                    <oerc disabled="true" index="0">
-                      <value>Weak Drive</value>
-                    </oerc>
-                    <odc disabled="true" index="0">
-                      <value>Disabled</value>
-                    </odc>
-                    <smc disabled="true">
-                      <value>true</value>
-                    </smc>
-                    <ils index="0">
-                      <value>Automotive</value>
-                    </ils>
-                    <ibe>
-                      <value>true</value>
-                    </ibe>
-                    <wpde>
-                      <value>false</value>
-                    </wpde>
-                    <wpue>
-                      <value>true</value>
-                    </wpue>
-                    <inv disabled="true">
-                      <value>false</value>
-                    </inv>
-                  </control_bits>
-                </mscr_io_settings>
-                <mscr_mux_settings>
-                  <mscr_index>
-                    <value>848</value>
-                  </mscr_index>
-                  <sss>
-                    <value>2</value>
-                  </sss>
-                </mscr_mux_settings>
-              </settings>
-            </pin_settings>
-            <pin_settings>
-              <pin_identification>
-                <identifier>
-                  <value>PIN_RXD_6</value>
-                </identifier>
-                <port index="4">
-                  <value>PORT_E</value>
-                </port>
-                <bit index="11">
-                  <value>11</value>
-                </bit>
-                <metadatas>
-                  <metadata name="active" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
-                    <value>NONE</value>
-                  </metadata>
-                </metadatas>
-              </pin_identification>
-              <settings>
-                <pin_mode index="3">
-                  <value>MODE_INPUT</value>
-                  <metadatas>
-                    <metadata name="direction" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
-                      <value>I</value>
-                    </metadata>
-                    <metadata name="functionRef" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
-                      <value>RXD_6</value>
-                    </metadata>
-                  </metadatas>
-                </pin_mode>
-                <latched_state disabled="true" index="0">
-                  <value>LOW</value>
-                </latched_state>
-                <mscr_io_settings>
-                  <mscr_index>
-                    <value>75</value>
-                  </mscr_index>
-                  <sss disabled="true">
-                    <value>0</value>
-                  </sss>
-                  <control_bits>
-                    <oerc disabled="true" index="0">
-                      <value>Weak Drive</value>
-                    </oerc>
-                    <odc disabled="true" index="0">
-                      <value>Disabled</value>
-                    </odc>
-                    <smc disabled="true">
-                      <value>true</value>
-                    </smc>
-                    <ils index="0">
-                      <value>Automotive</value>
-                    </ils>
-                    <ibe>
-                      <value>true</value>
-                    </ibe>
-                    <wpde>
-                      <value>false</value>
-                    </wpde>
-                    <wpue>
-                      <value>true</value>
-                    </wpue>
-                    <inv disabled="true">
-                      <value>false</value>
-                    </inv>
-                  </control_bits>
-                </mscr_io_settings>
-                <mscr_mux_settings>
-                  <mscr_index>
-                    <value>854</value>
                   </mscr_index>
                   <sss>
                     <value>6</value>
@@ -713,6 +637,82 @@
                   </mscr_index>
                   <sss>
                     <value>0</value>
+                  </sss>
+                  <control_bits>
+                    <oerc index="0">
+                      <value>Weak Drive</value>
+                    </oerc>
+                    <odc index="2">
+                      <value>Push-Pull</value>
+                    </odc>
+                    <smc>
+                      <value>true</value>
+                    </smc>
+                    <ils disabled="true" index="0">
+                      <value>Automotive</value>
+                    </ils>
+                    <ibe disabled="true">
+                      <value>true</value>
+                    </ibe>
+                    <wpde disabled="true">
+                      <value>false</value>
+                    </wpde>
+                    <wpue disabled="true">
+                      <value>false</value>
+                    </wpue>
+                    <inv>
+                      <value>false</value>
+                    </inv>
+                  </control_bits>
+                </mscr_io_settings>
+                <mscr_mux_settings disabled="true">
+                  <mscr_index disabled="true">
+                    <value>512</value>
+                  </mscr_index>
+                  <sss disabled="true">
+                    <value>0</value>
+                  </sss>
+                </mscr_mux_settings>
+              </settings>
+            </pin_settings>
+            <pin_settings>
+              <pin_identification>
+                <identifier>
+                  <value>PIN_SOUT_2</value>
+                </identifier>
+                <port index="6">
+                  <value>PORT_G</value>
+                </port>
+                <bit index="15">
+                  <value>15</value>
+                </bit>
+                <metadatas>
+                  <metadata name="active" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
+                    <value>NONE</value>
+                  </metadata>
+                </metadatas>
+              </pin_identification>
+              <settings>
+                <pin_mode index="2">
+                  <value>MODE_OUTPUT</value>
+                  <metadatas>
+                    <metadata name="direction" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
+                      <value>O</value>
+                    </metadata>
+                    <metadata name="functionRef" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
+                      <value>SOUT_2</value>
+                    </metadata>
+                  </metadatas>
+                </pin_mode>
+                <latched_state index="0">
+                  <value>LOW</value>
+                </latched_state>
+                <mscr_io_settings>
+                  <mscr_index>
+                    <value>111</value>
+                  </mscr_index>
+                  <sss>
+                    <value>3</value>
                   </sss>
                   <control_bits>
                     <oerc index="0">

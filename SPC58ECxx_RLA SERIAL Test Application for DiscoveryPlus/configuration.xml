@@ -146,13 +146,13 @@
             <pin_settings>
               <pin_identification>
                 <identifier>
-                  <value>LIN0_TXD</value>
+                  <value>LIN4_RXD</value>
                 </identifier>
-                <port index="4">
-                  <value>PORT_E</value>
+                <port index="0">
+                  <value>PORT_A</value>
                 </port>
-                <bit index="11">
-                  <value>11</value>
+                <bit index="0">
+                  <value>0</value>
                 </bit>
                 <metadatas>
                   <metadata name="active" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
@@ -161,36 +161,112 @@
                 </metadatas>
               </pin_identification>
               <settings>
-                <pin_mode index="2">
-                  <value>MODE_OUTPUT</value>
+                <pin_mode index="3">
+                  <value>MODE_INPUT</value>
                   <metadatas>
                     <metadata name="direction" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
-                      <value>O</value>
+                      <value>I</value>
                     </metadata>
                     <metadata name="functionRef" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
-                      <value>TXD_0</value>
+                      <value>RXD_4</value>
                     </metadata>
                   </metadatas>
                 </pin_mode>
-                <latched_state index="1">
-                  <value>HIGH</value>
+                <latched_state disabled="true" index="0">
+                  <value>LOW</value>
                 </latched_state>
                 <mscr_io_settings>
                   <mscr_index>
-                    <value>75</value>
+                    <value>0</value>
                   </mscr_index>
-                  <sss>
-                    <value>1</value>
+                  <sss disabled="true">
+                    <value>0</value>
                   </sss>
                   <control_bits>
-                    <oerc index="0">
+                    <oerc disabled="true" index="0">
                       <value>Weak Drive</value>
                     </oerc>
-                    <odc index="2">
-                      <value>Push-Pull</value>
+                    <odc disabled="true" index="0">
+                      <value>Disabled</value>
                     </odc>
-                    <smc>
+                    <smc disabled="true">
                       <value>true</value>
+                    </smc>
+                    <ils index="0">
+                      <value>Automotive</value>
+                    </ils>
+                    <ibe>
+                      <value>true</value>
+                    </ibe>
+                    <wpde>
+                      <value>false</value>
+                    </wpde>
+                    <wpue>
+                      <value>true</value>
+                    </wpue>
+                    <inv disabled="true">
+                      <value>false</value>
+                    </inv>
+                  </control_bits>
+                </mscr_io_settings>
+                <mscr_mux_settings>
+                  <mscr_index>
+                    <value>852</value>
+                  </mscr_index>
+                  <sss>
+                    <value>2</value>
+                  </sss>
+                </mscr_mux_settings>
+              </settings>
+            </pin_settings>
+            <pin_settings>
+              <pin_identification>
+                <identifier>
+                  <value>LIN0_RXD</value>
+                </identifier>
+                <port index="4">
+                  <value>PORT_E</value>
+                </port>
+                <bit index="10">
+                  <value>10</value>
+                </bit>
+                <metadatas>
+                  <metadata name="active" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
+                    <value>NONE</value>
+                  </metadata>
+                </metadatas>
+              </pin_identification>
+              <settings>
+                <pin_mode index="3">
+                  <value>MODE_INPUT</value>
+                  <metadatas>
+                    <metadata name="direction" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
+                      <value>I</value>
+                    </metadata>
+                    <metadata name="functionRef" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
+                      <value>RXD_0</value>
+                    </metadata>
+                  </metadatas>
+                </pin_mode>
+                <latched_state disabled="true" index="0">
+                  <value>LOW</value>
+                </latched_state>
+                <mscr_io_settings>
+                  <mscr_index>
+                    <value>74</value>
+                  </mscr_index>
+                  <sss disabled="true">
+                    <value>0</value>
+                  </sss>
+                  <control_bits>
+                    <oerc disabled="true" index="0">
+                      <value>Weak Drive</value>
+                    </oerc>
+                    <odc disabled="true" index="0">
+                      <value>Disabled</value>
+                    </odc>
+                    <smc disabled="true">
+                      <value>false</value>
                     </smc>
                     <ils index="0">
                       <value>Automotive</value>
@@ -204,17 +280,17 @@
                     <wpue>
                       <value>false</value>
                     </wpue>
-                    <inv>
+                    <inv disabled="true">
                       <value>false</value>
                     </inv>
                   </control_bits>
                 </mscr_io_settings>
                 <mscr_mux_settings>
                   <mscr_index>
-                    <value>512</value>
+                    <value>848</value>
                   </mscr_index>
                   <sss>
-                    <value>0</value>
+                    <value>2</value>
                   </sss>
                 </mscr_mux_settings>
               </settings>
@@ -268,16 +344,16 @@
                     <smc>
                       <value>true</value>
                     </smc>
-                    <ils index="0">
+                    <ils disabled="true" index="0">
                       <value>Automotive</value>
                     </ils>
-                    <ibe>
+                    <ibe disabled="true">
                       <value>true</value>
                     </ibe>
-                    <wpde>
+                    <wpde disabled="true">
                       <value>false</value>
                     </wpde>
-                    <wpue>
+                    <wpue disabled="true">
                       <value>false</value>
                     </wpue>
                     <inv>
@@ -285,11 +361,11 @@
                     </inv>
                   </control_bits>
                 </mscr_io_settings>
-                <mscr_mux_settings>
-                  <mscr_index>
+                <mscr_mux_settings disabled="true">
+                  <mscr_index disabled="true">
                     <value>512</value>
                   </mscr_index>
-                  <sss>
+                  <sss disabled="true">
                     <value>0</value>
                   </sss>
                 </mscr_mux_settings>
@@ -344,16 +420,16 @@
                     <smc>
                       <value>true</value>
                     </smc>
-                    <ils index="0">
+                    <ils disabled="true" index="0">
                       <value>Automotive</value>
                     </ils>
-                    <ibe>
+                    <ibe disabled="true">
                       <value>true</value>
                     </ibe>
-                    <wpde>
+                    <wpde disabled="true">
                       <value>false</value>
                     </wpde>
-                    <wpue>
+                    <wpue disabled="true">
                       <value>false</value>
                     </wpue>
                     <inv>
@@ -361,11 +437,11 @@
                     </inv>
                   </control_bits>
                 </mscr_io_settings>
-                <mscr_mux_settings>
-                  <mscr_index>
+                <mscr_mux_settings disabled="true">
+                  <mscr_index disabled="true">
                     <value>512</value>
                   </mscr_index>
-                  <sss>
+                  <sss disabled="true">
                     <value>0</value>
                   </sss>
                 </mscr_mux_settings>
@@ -420,16 +496,16 @@
                     <smc>
                       <value>true</value>
                     </smc>
-                    <ils index="0">
+                    <ils disabled="true" index="0">
                       <value>Automotive</value>
                     </ils>
-                    <ibe>
+                    <ibe disabled="true">
                       <value>true</value>
                     </ibe>
-                    <wpde>
+                    <wpde disabled="true">
                       <value>false</value>
                     </wpde>
-                    <wpue>
+                    <wpue disabled="true">
                       <value>false</value>
                     </wpue>
                     <inv>
@@ -437,11 +513,11 @@
                     </inv>
                   </control_bits>
                 </mscr_io_settings>
-                <mscr_mux_settings>
-                  <mscr_index>
+                <mscr_mux_settings disabled="true">
+                  <mscr_index disabled="true">
                     <value>512</value>
                   </mscr_index>
-                  <sss>
+                  <sss disabled="true">
                     <value>0</value>
                   </sss>
                 </mscr_mux_settings>
@@ -450,49 +526,62 @@
             <pin_settings>
               <pin_identification>
                 <identifier>
-                  <value>LIN0_RXD</value>
+                  <value>LIN4_TXD</value>
                 </identifier>
-                <port index="4">
-                  <value>PORT_E</value>
+                <port index="6">
+                  <value>PORT_G</value>
                 </port>
-                <bit index="10">
-                  <value>10</value>
+                <bit index="15">
+                  <value>15</value>
                 </bit>
+                <metadatas>
+                  <metadata name="active" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
+                    <value>NONE</value>
+                  </metadata>
+                </metadatas>
               </pin_identification>
               <settings>
-                <pin_mode index="3">
-                  <value>MODE_INPUT</value>
+                <pin_mode index="2">
+                  <value>MODE_OUTPUT</value>
+                  <metadatas>
+                    <metadata name="direction" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
+                      <value>O</value>
+                    </metadata>
+                    <metadata name="functionRef" class="com.st.tools.spc5.extensions.GenericMetadataHandler" source="com.st.tools.spc5.wizard.pinmap">
+                      <value>TXD_4</value>
+                    </metadata>
+                  </metadatas>
                 </pin_mode>
                 <latched_state index="0">
                   <value>LOW</value>
                 </latched_state>
                 <mscr_io_settings>
                   <mscr_index>
-                    <value>74</value>
+                    <value>111</value>
                   </mscr_index>
                   <sss>
-                    <value>0</value>
+                    <value>1</value>
                   </sss>
                   <control_bits>
                     <oerc index="0">
                       <value>Weak Drive</value>
                     </oerc>
-                    <odc index="0">
-                      <value>Disabled</value>
+                    <odc index="2">
+                      <value>Push-Pull</value>
                     </odc>
                     <smc>
-                      <value>false</value>
+                      <value>true</value>
                     </smc>
-                    <ils index="0">
+                    <ils disabled="true" index="0">
                       <value>Automotive</value>
                     </ils>
-                    <ibe>
+                    <ibe disabled="true">
                       <value>true</value>
                     </ibe>
-                    <wpde>
+                    <wpde disabled="true">
                       <value>false</value>
                     </wpde>
-                    <wpue>
+                    <wpue disabled="true">
                       <value>false</value>
                     </wpue>
                     <inv>
@@ -500,12 +589,12 @@
                     </inv>
                   </control_bits>
                 </mscr_io_settings>
-                <mscr_mux_settings>
-                  <mscr_index>
-                    <value>848</value>
+                <mscr_mux_settings disabled="true">
+                  <mscr_index disabled="true">
+                    <value>512</value>
                   </mscr_index>
-                  <sss>
-                    <value>2</value>
+                  <sss disabled="true">
+                    <value>0</value>
                   </sss>
                 </mscr_mux_settings>
               </settings>
@@ -1214,25 +1303,25 @@
           <irq_vector_0_priority index="6">
             <value>6</value>
           </irq_vector_0_priority>
-          <core_interrupt_v0 index="1">
+          <core_interrupt_v0 disabled="true" index="1">
             <value>Core2</value>
           </core_interrupt_v0>
           <irq_vector_1_priority index="6">
             <value>6</value>
           </irq_vector_1_priority>
-          <core_interrupt_v1 index="1">
+          <core_interrupt_v1 disabled="true" index="1">
             <value>Core2</value>
           </core_interrupt_v1>
           <irq_vector_2_priority index="6">
             <value>6</value>
           </irq_vector_2_priority>
-          <core_interrupt_v2 index="1">
+          <core_interrupt_v2 disabled="true" index="1">
             <value>Core2</value>
           </core_interrupt_v2>
           <irq_vector_3_priority index="6">
             <value>6</value>
           </irq_vector_3_priority>
-          <core_interrupt_v3 index="1">
+          <core_interrupt_v3 disabled="true" index="1">
             <value>Core2</value>
           </core_interrupt_v3>
         </external_irqs>
@@ -1272,61 +1361,61 @@
           <ivor0>
             <value>false</value>
           </ivor0>
-          <ivor0_callback>
+          <ivor0_callback disabled="true">
             <value>ivor0_callback</value>
           </ivor0_callback>
           <ivor1>
             <value>false</value>
           </ivor1>
-          <ivor1_callback>
+          <ivor1_callback disabled="true">
             <value>ivor1_callback</value>
           </ivor1_callback>
           <ivor2>
             <value>false</value>
           </ivor2>
-          <ivor2_callback>
+          <ivor2_callback disabled="true">
             <value>ivor2_callback</value>
           </ivor2_callback>
           <ivor3>
             <value>false</value>
           </ivor3>
-          <ivor3_callback>
+          <ivor3_callback disabled="true">
             <value>ivor3_callback</value>
           </ivor3_callback>
           <ivor5>
             <value>false</value>
           </ivor5>
-          <ivor5_callback>
+          <ivor5_callback disabled="true">
             <value>ivor5_callback</value>
           </ivor5_callback>
           <ivor6>
             <value>false</value>
           </ivor6>
-          <ivor6_callback>
+          <ivor6_callback disabled="true">
             <value>ivor6_callback</value>
           </ivor6_callback>
           <ivor7>
             <value>false</value>
           </ivor7>
-          <ivor7_callback>
+          <ivor7_callback disabled="true">
             <value>ivor7_callback</value>
           </ivor7_callback>
           <ivor8>
             <value>false</value>
           </ivor8>
-          <ivor8_callback>
+          <ivor8_callback disabled="true">
             <value>ivor8_callback</value>
           </ivor8_callback>
           <ivor9>
             <value>false</value>
           </ivor9>
-          <ivor9_callback>
+          <ivor9_callback disabled="true">
             <value>ivor9_callback</value>
           </ivor9_callback>
           <ivor11>
             <value>false</value>
           </ivor11>
-          <ivor11_callback>
+          <ivor11_callback disabled="true">
             <value>ivor11_callback</value>
           </ivor11_callback>
         </ivor_settings>
@@ -1408,7 +1497,7 @@
             <linflex0 index="7">
               <value>8</value>
             </linflex0>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex0>
@@ -1416,7 +1505,7 @@
             <linflex1 index="7">
               <value>8</value>
             </linflex1>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex1>
@@ -1424,7 +1513,7 @@
             <linflex2 index="7">
               <value>8</value>
             </linflex2>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex2>
@@ -1432,7 +1521,7 @@
             <linflex3 index="7">
               <value>8</value>
             </linflex3>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex3>
@@ -1440,7 +1529,7 @@
             <linflex4 index="7">
               <value>8</value>
             </linflex4>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex4>
@@ -1448,7 +1537,7 @@
             <linflex5 index="7">
               <value>8</value>
             </linflex5>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex5>
@@ -1456,7 +1545,7 @@
             <linflex6 index="7">
               <value>8</value>
             </linflex6>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex6>
@@ -1464,7 +1553,7 @@
             <linflex7 index="7">
               <value>8</value>
             </linflex7>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex7>
@@ -1472,7 +1561,7 @@
             <linflex8 index="7">
               <value>8</value>
             </linflex8>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex8>
@@ -1480,7 +1569,7 @@
             <linflex9 index="7">
               <value>8</value>
             </linflex9>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex9>
@@ -1488,7 +1577,7 @@
             <linflex10 index="7">
               <value>8</value>
             </linflex10>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex10>
@@ -1496,7 +1585,7 @@
             <linflex11 index="7">
               <value>8</value>
             </linflex11>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex11>
@@ -1504,7 +1593,7 @@
             <linflex12 index="7">
               <value>8</value>
             </linflex12>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex12>
@@ -1512,7 +1601,7 @@
             <linflex13 index="7">
               <value>8</value>
             </linflex13>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex13>
@@ -1520,7 +1609,7 @@
             <linflex14 index="7">
               <value>8</value>
             </linflex14>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex14>
@@ -1528,7 +1617,7 @@
             <linflex15 index="7">
               <value>8</value>
             </linflex15>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex15>
@@ -1536,7 +1625,7 @@
             <linflex16 index="7">
               <value>8</value>
             </linflex16>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex16>
@@ -1544,7 +1633,7 @@
             <linflex17 index="7">
               <value>8</value>
             </linflex17>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </linflex17>
@@ -1558,43 +1647,43 @@
             <channel_1 index="11">
               <value>12</value>
             </channel_1>
-            <ch1_dispatch_on_core index="1">
+            <ch1_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch1_dispatch_on_core>
             <channel_2 index="11">
               <value>12</value>
             </channel_2>
-            <ch2_dispatch_on_core index="1">
+            <ch2_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch2_dispatch_on_core>
             <channel_3 index="11">
               <value>12</value>
             </channel_3>
-            <ch3_dispatch_on_core index="1">
+            <ch3_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch3_dispatch_on_core>
             <channel_4 index="11">
               <value>12</value>
             </channel_4>
-            <ch4_dispatch_on_core index="1">
+            <ch4_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch4_dispatch_on_core>
             <channel_5 index="11">
               <value>12</value>
             </channel_5>
-            <ch5_dispatch_on_core index="1">
+            <ch5_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch5_dispatch_on_core>
             <channel_6 index="11">
               <value>12</value>
             </channel_6>
-            <ch6_dispatch_on_core index="1">
+            <ch6_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch6_dispatch_on_core>
             <channel_7 index="11">
               <value>12</value>
             </channel_7>
-            <ch7_dispatch_on_core index="1">
+            <ch7_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch7_dispatch_on_core>
           </pit0>
@@ -1602,13 +1691,13 @@
             <channel_0 index="11">
               <value>12</value>
             </channel_0>
-            <ch0_dispatch_on_core index="1">
+            <ch0_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch0_dispatch_on_core>
             <channel_1 index="11">
               <value>12</value>
             </channel_1>
-            <ch1_dispatch_on_core index="1">
+            <ch1_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch1_dispatch_on_core>
           </pit1>
@@ -1616,25 +1705,25 @@
             <channel_0 index="10">
               <value>11</value>
             </channel_0>
-            <ch0_dispatch_on_core index="1">
+            <ch0_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch0_dispatch_on_core>
             <channel_1 index="10">
               <value>11</value>
             </channel_1>
-            <ch1_dispatch_on_core index="1">
+            <ch1_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch1_dispatch_on_core>
             <channel_2 index="10">
               <value>11</value>
             </channel_2>
-            <ch2_dispatch_on_core index="1">
+            <ch2_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch2_dispatch_on_core>
             <channel_3 index="11">
               <value>12</value>
             </channel_3>
-            <ch3_dispatch_on_core index="1">
+            <ch3_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch3_dispatch_on_core>
           </stm0>
@@ -1642,25 +1731,25 @@
             <channel_0 index="10">
               <value>11</value>
             </channel_0>
-            <ch0_dispatch_on_core index="1">
+            <ch0_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch0_dispatch_on_core>
             <channel_1 index="10">
               <value>11</value>
             </channel_1>
-            <ch1_dispatch_on_core index="1">
+            <ch1_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch1_dispatch_on_core>
             <channel_2 index="10">
               <value>11</value>
             </channel_2>
-            <ch2_dispatch_on_core index="1">
+            <ch2_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch2_dispatch_on_core>
             <channel_3 index="11">
               <value>12</value>
             </channel_3>
-            <ch3_dispatch_on_core index="1">
+            <ch3_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </ch3_dispatch_on_core>
           </stm2>
@@ -1668,7 +1757,7 @@
             <dspi_0 index="9">
               <value>10</value>
             </dspi_0>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </dspi_0>
@@ -1676,7 +1765,7 @@
             <dspi_1 index="9">
               <value>10</value>
             </dspi_1>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </dspi_1>
@@ -1684,7 +1773,7 @@
             <dspi_2 index="9">
               <value>10</value>
             </dspi_2>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </dspi_2>
@@ -1692,7 +1781,7 @@
             <dspi_3 index="9">
               <value>10</value>
             </dspi_3>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </dspi_3>
@@ -1700,7 +1789,7 @@
             <dspi_4 index="9">
               <value>10</value>
             </dspi_4>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </dspi_4>
@@ -1708,7 +1797,7 @@
             <dspi_5 index="9">
               <value>10</value>
             </dspi_5>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </dspi_5>
@@ -1716,7 +1805,7 @@
             <dspi_6 index="9">
               <value>10</value>
             </dspi_6>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </dspi_6>
@@ -1724,7 +1813,7 @@
             <dspi_7 index="9">
               <value>10</value>
             </dspi_7>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </dspi_7>
@@ -1732,7 +1821,7 @@
             <i2c index="11">
               <value>12</value>
             </i2c>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </i2c>
@@ -1740,49 +1829,49 @@
             <mcan0_line0 index="9">
               <value>10</value>
             </mcan0_line0>
-            <mcan0_line0_dispatch_on_core index="1">
+            <mcan0_line0_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan0_line0_dispatch_on_core>
             <mcan0_line1 index="9">
               <value>10</value>
             </mcan0_line1>
-            <mcan0_line1_dispatch_on_core index="1">
+            <mcan0_line1_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan0_line1_dispatch_on_core>
             <mcan1_line0 index="9">
               <value>10</value>
             </mcan1_line0>
-            <mcan1_line0_dispatch_on_core index="1">
+            <mcan1_line0_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan1_line0_dispatch_on_core>
             <mcan1_line1 index="9">
               <value>10</value>
             </mcan1_line1>
-            <mcan1_line1_dispatch_on_core index="1">
+            <mcan1_line1_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan1_line1_dispatch_on_core>
             <mcan2_line0 index="9">
               <value>10</value>
             </mcan2_line0>
-            <mcan2_line0_dispatch_on_core index="1">
+            <mcan2_line0_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan2_line0_dispatch_on_core>
             <mcan2_line1 index="9">
               <value>10</value>
             </mcan2_line1>
-            <mcan2_line1_dispatch_on_core index="1">
+            <mcan2_line1_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan2_line1_dispatch_on_core>
             <mcan3_line0 index="9">
               <value>10</value>
             </mcan3_line0>
-            <mcan3_line0_dispatch_on_core index="1">
+            <mcan3_line0_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan3_line0_dispatch_on_core>
             <mcan3_line1 index="9">
               <value>10</value>
             </mcan3_line1>
-            <mcan3_line1_dispatch_on_core index="1">
+            <mcan3_line1_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan3_line1_dispatch_on_core>
           </mcan_subsytem_0>
@@ -1790,49 +1879,49 @@
             <mcan1_line0 index="9">
               <value>10</value>
             </mcan1_line0>
-            <mcan1_line0_dispatch_on_core index="1">
+            <mcan1_line0_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan1_line0_dispatch_on_core>
             <mcan1_line1 index="9">
               <value>10</value>
             </mcan1_line1>
-            <mcan1_line1_dispatch_on_core index="1">
+            <mcan1_line1_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan1_line1_dispatch_on_core>
             <mcan2_line0 index="9">
               <value>10</value>
             </mcan2_line0>
-            <mcan2_line0_dispatch_on_core index="1">
+            <mcan2_line0_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan2_line0_dispatch_on_core>
             <mcan2_line1 index="9">
               <value>10</value>
             </mcan2_line1>
-            <mcan2_line1_dispatch_on_core index="1">
+            <mcan2_line1_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan2_line1_dispatch_on_core>
             <mcan3_line0 index="9">
               <value>10</value>
             </mcan3_line0>
-            <mcan3_line0_dispatch_on_core index="1">
+            <mcan3_line0_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan3_line0_dispatch_on_core>
             <mcan3_line1 index="9">
               <value>10</value>
             </mcan3_line1>
-            <mcan3_line1_dispatch_on_core index="1">
+            <mcan3_line1_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan3_line1_dispatch_on_core>
             <mcan4_line0 index="9">
               <value>10</value>
             </mcan4_line0>
-            <mcan4_line0_dispatch_on_core index="1">
+            <mcan4_line0_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan4_line0_dispatch_on_core>
             <mcan4_line1 index="9">
               <value>10</value>
             </mcan4_line1>
-            <mcan4_line1_dispatch_on_core index="1">
+            <mcan4_line1_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </mcan4_line1_dispatch_on_core>
           </mcan_subsytem_1>
@@ -1851,13 +1940,13 @@
             <fccu_configuration index="7">
               <value>8</value>
             </fccu_configuration>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
             <fccu_alarm index="7">
               <value>8</value>
             </fccu_alarm>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </fccu>
@@ -1897,7 +1986,7 @@
             <emios0_ch0_ch1 index="7">
               <value>8</value>
             </emios0_ch0_ch1>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch0_ch1>
@@ -1905,7 +1994,7 @@
             <emios0_ch2_ch3 index="7">
               <value>8</value>
             </emios0_ch2_ch3>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch2_ch3>
@@ -1913,7 +2002,7 @@
             <emios0_ch4_ch5 index="7">
               <value>8</value>
             </emios0_ch4_ch5>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch4_ch5>
@@ -1921,7 +2010,7 @@
             <emios0_ch6_ch7 index="7">
               <value>8</value>
             </emios0_ch6_ch7>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch6_ch7>
@@ -1929,7 +2018,7 @@
             <emios0_ch8_ch9 index="7">
               <value>8</value>
             </emios0_ch8_ch9>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch8_ch9>
@@ -1937,7 +2026,7 @@
             <emios0_ch10_ch11 index="7">
               <value>8</value>
             </emios0_ch10_ch11>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch10_ch11>
@@ -1945,7 +2034,7 @@
             <emios0_ch12_ch13 index="7">
               <value>8</value>
             </emios0_ch12_ch13>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch12_ch13>
@@ -1953,7 +2042,7 @@
             <emios0_ch14_ch15 index="7">
               <value>8</value>
             </emios0_ch14_ch15>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch14_ch15>
@@ -1961,7 +2050,7 @@
             <emios0_ch16_ch17 index="7">
               <value>8</value>
             </emios0_ch16_ch17>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch16_ch17>
@@ -1969,7 +2058,7 @@
             <emios0_ch18_ch19 index="7">
               <value>8</value>
             </emios0_ch18_ch19>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch18_ch19>
@@ -1977,7 +2066,7 @@
             <emios0_ch20_ch21 index="7">
               <value>8</value>
             </emios0_ch20_ch21>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch20_ch21>
@@ -1985,7 +2074,7 @@
             <emios0_ch22_ch23 index="7">
               <value>8</value>
             </emios0_ch22_ch23>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch22_ch23>
@@ -1993,7 +2082,7 @@
             <emios0_ch24_ch25 index="7">
               <value>8</value>
             </emios0_ch24_ch25>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch24_ch25>
@@ -2001,7 +2090,7 @@
             <emios0_ch26_ch27 index="7">
               <value>8</value>
             </emios0_ch26_ch27>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch26_ch27>
@@ -2009,7 +2098,7 @@
             <emios0_ch28_ch29 index="7">
               <value>8</value>
             </emios0_ch28_ch29>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch28_ch29>
@@ -2017,7 +2106,7 @@
             <emios0_ch30_ch31 index="7">
               <value>8</value>
             </emios0_ch30_ch31>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios0_ch30_ch31>
@@ -2025,7 +2114,7 @@
             <emios1_ch0_ch1 index="7">
               <value>8</value>
             </emios1_ch0_ch1>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch0_ch1>
@@ -2033,7 +2122,7 @@
             <emios1_ch2_ch3 index="7">
               <value>8</value>
             </emios1_ch2_ch3>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch2_ch3>
@@ -2041,7 +2130,7 @@
             <emios1_ch4_ch5 index="7">
               <value>8</value>
             </emios1_ch4_ch5>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch4_ch5>
@@ -2049,7 +2138,7 @@
             <emios1_ch6_ch7 index="7">
               <value>8</value>
             </emios1_ch6_ch7>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch6_ch7>
@@ -2057,7 +2146,7 @@
             <emios1_ch8_ch9 index="7">
               <value>8</value>
             </emios1_ch8_ch9>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch8_ch9>
@@ -2065,7 +2154,7 @@
             <emios1_ch10_ch11 index="7">
               <value>8</value>
             </emios1_ch10_ch11>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch10_ch11>
@@ -2073,7 +2162,7 @@
             <emios1_ch12_ch13 index="7">
               <value>8</value>
             </emios1_ch12_ch13>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch12_ch13>
@@ -2081,7 +2170,7 @@
             <emios1_ch14_ch15 index="7">
               <value>8</value>
             </emios1_ch14_ch15>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch14_ch15>
@@ -2089,7 +2178,7 @@
             <emios1_ch16_ch17 index="7">
               <value>8</value>
             </emios1_ch16_ch17>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch16_ch17>
@@ -2097,7 +2186,7 @@
             <emios1_ch18_ch19 index="7">
               <value>8</value>
             </emios1_ch18_ch19>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch18_ch19>
@@ -2105,7 +2194,7 @@
             <emios1_ch20_ch21 index="7">
               <value>8</value>
             </emios1_ch20_ch21>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch20_ch21>
@@ -2113,7 +2202,7 @@
             <emios1_ch22_ch23 index="7">
               <value>8</value>
             </emios1_ch22_ch23>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch22_ch23>
@@ -2121,7 +2210,7 @@
             <emios1_ch24_ch25 index="7">
               <value>8</value>
             </emios1_ch24_ch25>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch24_ch25>
@@ -2129,7 +2218,7 @@
             <emios1_ch26_ch27 index="7">
               <value>8</value>
             </emios1_ch26_ch27>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch26_ch27>
@@ -2137,7 +2226,7 @@
             <emios1_ch28_ch29 index="7">
               <value>8</value>
             </emios1_ch28_ch29>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch28_ch29>
@@ -2145,7 +2234,7 @@
             <emios1_ch30_ch31 index="7">
               <value>8</value>
             </emios1_ch30_ch31>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </emios1_ch30_ch31>
@@ -2153,7 +2242,7 @@
             <wkpu0_irq0 index="7">
               <value>8</value>
             </wkpu0_irq0>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </wkpu0_irq0>
@@ -2161,7 +2250,7 @@
             <wkpu0_irq1 index="7">
               <value>8</value>
             </wkpu0_irq1>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </wkpu0_irq1>
@@ -2169,7 +2258,7 @@
             <wkpu0_irq2 index="7">
               <value>8</value>
             </wkpu0_irq2>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </wkpu0_irq2>
@@ -2177,7 +2266,7 @@
             <wkpu0_irq3 index="7">
               <value>8</value>
             </wkpu0_irq3>
-            <dispatch_on_core index="1">
+            <dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </dispatch_on_core>
           </wkpu0_irq3>
@@ -2185,13 +2274,13 @@
             <rtc index="62">
               <value>63</value>
             </rtc>
-            <rtc_dispatch_on_core index="1">
+            <rtc_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </rtc_dispatch_on_core>
             <api index="62">
               <value>63</value>
             </api>
-            <api_dispatch_on_core index="1">
+            <api_dispatch_on_core disabled="true" index="1">
               <value>2</value>
             </api_dispatch_on_core>
           </rtc_api>
@@ -2604,257 +2693,257 @@
             </saradc10_standby>
           </saradc_channels>
         </edma_mux_settings>
-        <dspi_and_i2s_settings>
-          <select>
-            <dspi_0 index="0">
+        <dspi_and_i2s_settings disabled="true">
+          <select disabled="true">
+            <dspi_0 disabled="true" index="0">
               <value>None</value>
             </dspi_0>
-            <dspi_1 index="0">
+            <dspi_1 disabled="true" index="0">
               <value>None</value>
             </dspi_1>
-            <dspi_2 index="0">
+            <dspi_2 disabled="true" index="0">
               <value>None</value>
             </dspi_2>
-            <dspi_3 index="0">
+            <dspi_3 disabled="true" index="0">
               <value>None</value>
             </dspi_3>
-            <dspi_4 index="0">
+            <dspi_4 disabled="true" index="0">
               <value>None</value>
             </dspi_4>
-            <dspi_5 index="0">
+            <dspi_5 disabled="true" index="0">
               <value>None</value>
             </dspi_5>
-            <dspi_6 index="0">
+            <dspi_6 disabled="true" index="0">
               <value>None</value>
             </dspi_6>
-            <dspi_7 index="0">
+            <dspi_7 disabled="true" index="0">
               <value>None</value>
             </dspi_7>
           </select>
-          <spi_settings>
-            <api_and_dma>
-              <enable_synchronous_functions>
+          <spi_settings disabled="true">
+            <api_and_dma disabled="true">
+              <enable_synchronous_functions disabled="true">
                 <value>true</value>
               </enable_synchronous_functions>
               <enable_mutual_exclusion_functions disabled="true">
                 <value>false</value>
               </enable_mutual_exclusion_functions>
-              <dma_mode index="0">
+              <dma_mode disabled="true" index="0">
                 <value>None</value>
               </dma_mode>
-              <dma_error_hook>
+              <dma_error_hook disabled="true">
                 <value>irqSysHalt()</value>
               </dma_error_hook>
             </api_and_dma>
-            <inactive_states>
-              <dspi_0___pcs0 index="1">
+            <inactive_states disabled="true">
+              <dspi_0___pcs0 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_0___pcs0>
-              <dspi_0___pcs1 index="1">
+              <dspi_0___pcs1 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_0___pcs1>
-              <dspi_0___pcs2 index="1">
+              <dspi_0___pcs2 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_0___pcs2>
-              <dspi_0___pcs3 index="1">
+              <dspi_0___pcs3 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_0___pcs3>
-              <dspi_0___pcs4 index="1">
+              <dspi_0___pcs4 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_0___pcs4>
-              <dspi_0___pcs5 index="1">
+              <dspi_0___pcs5 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_0___pcs5>
-              <dspi_0___pcs6 index="1">
+              <dspi_0___pcs6 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_0___pcs6>
-              <dspi_0___pcs7 index="1">
+              <dspi_0___pcs7 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_0___pcs7>
-              <dspi_1___pcs0 index="1">
+              <dspi_1___pcs0 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_1___pcs0>
-              <dspi_1___pcs1 index="1">
+              <dspi_1___pcs1 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_1___pcs1>
-              <dspi_1___pcs2 index="1">
+              <dspi_1___pcs2 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_1___pcs2>
-              <dspi_1___pcs3 index="1">
+              <dspi_1___pcs3 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_1___pcs3>
-              <dspi_1___pcs4 index="1">
+              <dspi_1___pcs4 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_1___pcs4>
-              <dspi_1___pcs5 index="1">
+              <dspi_1___pcs5 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_1___pcs5>
-              <dspi_1___pcs6 index="1">
+              <dspi_1___pcs6 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_1___pcs6>
-              <dspi_1___pcs7 index="1">
+              <dspi_1___pcs7 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_1___pcs7>
-              <dspi_2___pcs0 index="1">
+              <dspi_2___pcs0 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_2___pcs0>
-              <dspi_2___pcs1 index="1">
+              <dspi_2___pcs1 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_2___pcs1>
-              <dspi_2___pcs2 index="1">
+              <dspi_2___pcs2 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_2___pcs2>
-              <dspi_2___pcs3 index="1">
+              <dspi_2___pcs3 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_2___pcs3>
-              <dspi_2___pcs4 index="1">
+              <dspi_2___pcs4 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_2___pcs4>
-              <dspi_2___pcs5 index="1">
+              <dspi_2___pcs5 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_2___pcs5>
-              <dspi_2___pcs6 index="1">
+              <dspi_2___pcs6 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_2___pcs6>
-              <dspi_2___pcs7 index="1">
+              <dspi_2___pcs7 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_2___pcs7>
-              <dspi_2___pcs7 index="1">
+              <dspi_2___pcs7 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_2___pcs7>
-              <dspi_3___pcs0 index="1">
+              <dspi_3___pcs0 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_3___pcs0>
-              <dspi_3___pcs1 index="1">
+              <dspi_3___pcs1 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_3___pcs1>
-              <dspi_3___pcs2 index="1">
+              <dspi_3___pcs2 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_3___pcs2>
-              <dspi_3___pcs3 index="1">
+              <dspi_3___pcs3 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_3___pcs3>
-              <dspi_3___pcs4 index="1">
+              <dspi_3___pcs4 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_3___pcs4>
-              <dspi_3___pcs5 index="1">
+              <dspi_3___pcs5 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_3___pcs5>
-              <dspi_3___pcs6 index="1">
+              <dspi_3___pcs6 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_3___pcs6>
-              <dspi_3___pcs7 index="1">
+              <dspi_3___pcs7 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_3___pcs7>
-              <dspi_4___pcs0 index="1">
+              <dspi_4___pcs0 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_4___pcs0>
-              <dspi_4___pcs1 index="1">
+              <dspi_4___pcs1 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_4___pcs1>
-              <dspi_4___pcs2 index="1">
+              <dspi_4___pcs2 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_4___pcs2>
-              <dspi_4___pcs3 index="1">
+              <dspi_4___pcs3 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_4___pcs3>
-              <dspi_4___pcs4 index="1">
+              <dspi_4___pcs4 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_4___pcs4>
-              <dspi_4___pcs5 index="1">
+              <dspi_4___pcs5 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_4___pcs5>
-              <dspi_4___pcs6 index="1">
+              <dspi_4___pcs6 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_4___pcs6>
-              <dspi_4___pcs7 index="1">
+              <dspi_4___pcs7 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_4___pcs7>
-              <dspi_5___pcs0 index="1">
+              <dspi_5___pcs0 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_5___pcs0>
-              <dspi_5___pcs1 index="1">
+              <dspi_5___pcs1 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_5___pcs1>
-              <dspi_5___pcs2 index="1">
+              <dspi_5___pcs2 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_5___pcs2>
-              <dspi_5___pcs3 index="1">
+              <dspi_5___pcs3 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_5___pcs3>
-              <dspi_5___pcs4 index="1">
+              <dspi_5___pcs4 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_5___pcs4>
-              <dspi_5___pcs5 index="1">
+              <dspi_5___pcs5 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_5___pcs5>
-              <dspi_5___pcs6 index="1">
+              <dspi_5___pcs6 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_5___pcs6>
-              <dspi_5___pcs7 index="1">
+              <dspi_5___pcs7 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_5___pcs7>
-              <dspi_6___pcs0 index="1">
+              <dspi_6___pcs0 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_6___pcs0>
-              <dspi_6___pcs1 index="1">
+              <dspi_6___pcs1 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_6___pcs1>
-              <dspi_6___pcs2 index="1">
+              <dspi_6___pcs2 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_6___pcs2>
-              <dspi_6___pcs3 index="1">
+              <dspi_6___pcs3 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_6___pcs3>
-              <dspi_6___pcs4 index="1">
+              <dspi_6___pcs4 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_6___pcs4>
-              <dspi_6___pcs5 index="1">
+              <dspi_6___pcs5 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_6___pcs5>
-              <dspi_6___pcs6 index="1">
+              <dspi_6___pcs6 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_6___pcs6>
-              <dspi_6___pcs7 index="1">
+              <dspi_6___pcs7 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_6___pcs7>
-              <dspi_7___pcs0 index="1">
+              <dspi_7___pcs0 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_7___pcs0>
-              <dspi_7___pcs1 index="1">
+              <dspi_7___pcs1 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_7___pcs1>
-              <dspi_7___pcs2 index="1">
+              <dspi_7___pcs2 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_7___pcs2>
-              <dspi_7___pcs3 index="1">
+              <dspi_7___pcs3 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_7___pcs3>
-              <dspi_7___pcs4 index="1">
+              <dspi_7___pcs4 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_7___pcs4>
-              <dspi_7___pcs5 index="1">
+              <dspi_7___pcs5 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_7___pcs5>
-              <dspi_7___pcs6 index="1">
+              <dspi_7___pcs6 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_7___pcs6>
-              <dspi_7___pcs7 index="1">
+              <dspi_7___pcs7 disabled="true" index="1">
                 <value>Inactive High</value>
               </dspi_7___pcs7>
             </inactive_states>
-            <spi_configurations>
-              <configs />
+            <spi_configurations disabled="true">
+              <configs disabled="true" />
             </spi_configurations>
           </spi_settings>
-          <i2s_settings>
-            <api>
-              <enable_synchronous_functions>
+          <i2s_settings disabled="true">
+            <api disabled="true">
+              <enable_synchronous_functions disabled="true">
                 <value>true</value>
               </enable_synchronous_functions>
             </api>
-            <i2s_configurations>
-              <configs />
+            <i2s_configurations disabled="true">
+              <configs disabled="true" />
             </i2s_configurations>
           </i2s_settings>
         </dspi_and_i2s_settings>
@@ -2916,44 +3005,44 @@
           <serial_configurations>
             <configs />
           </serial_configurations>
-          <lin_configurations>
-            <configs />
+          <lin_configurations disabled="true">
+            <configs disabled="true" />
           </lin_configurations>
-          <lin_filters>
-            <configs />
+          <lin_filters disabled="true">
+            <configs disabled="true" />
           </lin_filters>
         </linflex_settings>
-        <mcan_settings>
-          <mcan_subsytem_0>
-            <mcan_0>
-              <mcan_0>
+        <mcan_settings disabled="true">
+          <mcan_subsytem_0 disabled="true">
+            <mcan_0 disabled="true">
+              <mcan_0 disabled="true">
                 <value>false</value>
               </mcan_0>
-              <shared_ram_size>
+              <shared_ram_size disabled="true">
                 <value>3968</value>
               </shared_ram_size>
             </mcan_0>
-            <mcan_1>
-              <mcan_1>
+            <mcan_1 disabled="true">
+              <mcan_1 disabled="true">
                 <value>false</value>
               </mcan_1>
-              <shared_ram_size>
+              <shared_ram_size disabled="true">
                 <value>3968</value>
               </shared_ram_size>
             </mcan_1>
-            <mcan_2>
-              <mcan_2>
+            <mcan_2 disabled="true">
+              <mcan_2 disabled="true">
                 <value>false</value>
               </mcan_2>
-              <shared_ram_size>
+              <shared_ram_size disabled="true">
                 <value>3968</value>
               </shared_ram_size>
             </mcan_2>
-            <mcan_3>
-              <mcan_3>
+            <mcan_3 disabled="true">
+              <mcan_3 disabled="true">
                 <value>false</value>
               </mcan_3>
-              <shared_ram_size>
+              <shared_ram_size disabled="true">
                 <value>3968</value>
               </shared_ram_size>
             </mcan_3>
@@ -2964,36 +3053,36 @@
               <value>15872</value>
             </total_memory_available>
           </mcan_subsytem_0>
-          <mcan_subsytem_1>
-            <mcan_1>
-              <mcan_1>
+          <mcan_subsytem_1 disabled="true">
+            <mcan_1 disabled="true">
+              <mcan_1 disabled="true">
                 <value>false</value>
               </mcan_1>
-              <shared_ram_size>
+              <shared_ram_size disabled="true">
                 <value>3968</value>
               </shared_ram_size>
             </mcan_1>
-            <mcan_2>
-              <mcan_2>
+            <mcan_2 disabled="true">
+              <mcan_2 disabled="true">
                 <value>false</value>
               </mcan_2>
-              <shared_ram_size>
+              <shared_ram_size disabled="true">
                 <value>3968</value>
               </shared_ram_size>
             </mcan_2>
-            <mcan_3>
-              <mcan_3>
+            <mcan_3 disabled="true">
+              <mcan_3 disabled="true">
                 <value>false</value>
               </mcan_3>
-              <shared_ram_size>
+              <shared_ram_size disabled="true">
                 <value>3968</value>
               </shared_ram_size>
             </mcan_3>
-            <mcan_4>
-              <mcan_4>
+            <mcan_4 disabled="true">
+              <mcan_4 disabled="true">
                 <value>false</value>
               </mcan_4>
-              <shared_ram_size>
+              <shared_ram_size disabled="true">
                 <value>3968</value>
               </shared_ram_size>
             </mcan_4>
@@ -3004,24 +3093,24 @@
               <value>15872</value>
             </total_memory_available>
           </mcan_subsytem_1>
-          <can_configurations>
-            <configs />
+          <can_configurations disabled="true">
+            <configs disabled="true" />
           </can_configurations>
-          <debug_options>
-            <global_rx_counter index="0">
+          <debug_options disabled="true">
+            <global_rx_counter disabled="true" index="0">
               <value>DISABLED</value>
             </global_rx_counter>
-            <global_tx_counter index="0">
+            <global_tx_counter disabled="true" index="0">
               <value>DISABLED</value>
             </global_tx_counter>
           </debug_options>
         </mcan_settings>
-        <pit_settings>
-          <pit0>
-            <pit0>
+        <pit_settings disabled="true">
+          <pit0 disabled="true">
+            <pit0 disabled="true">
               <value>false</value>
             </pit0>
-            <channel_0>
+            <channel_0 disabled="true">
               <enabled disabled="true">
                 <value>false</value>
               </enabled>
@@ -3032,80 +3121,80 @@
                 <value />
               </callback>
             </channel_0>
-            <channel_1>
-              <enabled>
+            <channel_1 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <frequency>
+              <frequency disabled="true">
                 <value>0</value>
               </frequency>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_1>
-            <channel_2>
-              <enabled>
+            <channel_2 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <frequency>
+              <frequency disabled="true">
                 <value>0</value>
               </frequency>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_2>
-            <channel_3>
-              <enabled>
+            <channel_3 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <frequency>
+              <frequency disabled="true">
                 <value>0</value>
               </frequency>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_3>
-            <channel_4>
-              <enabled>
+            <channel_4 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <frequency>
+              <frequency disabled="true">
                 <value>0</value>
               </frequency>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_4>
-            <channel_5>
-              <enabled>
+            <channel_5 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <frequency>
+              <frequency disabled="true">
                 <value>0</value>
               </frequency>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_5>
-            <channel_6>
-              <enabled>
+            <channel_6 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <frequency>
+              <frequency disabled="true">
                 <value>0</value>
               </frequency>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_6>
-            <channel_7>
-              <enabled>
+            <channel_7 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <frequency>
+              <frequency disabled="true">
                 <value>0</value>
               </frequency>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_7>
@@ -3113,29 +3202,29 @@
               <value>8</value>
             </noofchannels>
           </pit0>
-          <pit1>
-            <pit1>
+          <pit1 disabled="true">
+            <pit1 disabled="true">
               <value>false</value>
             </pit1>
-            <channel_0>
-              <enabled>
+            <channel_0 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <frequency>
+              <frequency disabled="true">
                 <value>0</value>
               </frequency>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_0>
-            <channel_1>
-              <enabled>
+            <channel_1 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <frequency>
+              <frequency disabled="true">
                 <value>0</value>
               </frequency>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_1>
@@ -3144,384 +3233,384 @@
             </noofchannels>
           </pit1>
         </pit_settings>
-        <stm_settings>
-          <stm0>
-            <stm0>
+        <stm_settings disabled="true">
+          <stm0 disabled="true">
+            <stm0 disabled="true">
               <value>false</value>
             </stm0>
-            <system_clock_prescaler>
+            <system_clock_prescaler disabled="true">
               <value>1</value>
             </system_clock_prescaler>
-            <channel_0>
-              <enabled>
+            <channel_0 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <counter>
+              <counter disabled="true">
                 <value>0</value>
               </counter>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_0>
-            <channel_1>
-              <enabled>
+            <channel_1 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <counter>
+              <counter disabled="true">
                 <value>0</value>
               </counter>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_1>
-            <channel_2>
-              <enabled>
+            <channel_2 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <counter>
+              <counter disabled="true">
                 <value>0</value>
               </counter>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_2>
-            <channel_3>
-              <enabled>
+            <channel_3 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <counter>
+              <counter disabled="true">
                 <value>0</value>
               </counter>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_3>
           </stm0>
-          <stm2>
-            <stm2>
+          <stm2 disabled="true">
+            <stm2 disabled="true">
               <value>false</value>
             </stm2>
-            <system_clock_prescaler>
+            <system_clock_prescaler disabled="true">
               <value>1</value>
             </system_clock_prescaler>
-            <channel_0>
-              <enabled>
+            <channel_0 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <counter>
+              <counter disabled="true">
                 <value>0</value>
               </counter>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_0>
-            <channel_1>
-              <enabled>
+            <channel_1 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <counter>
+              <counter disabled="true">
                 <value>0</value>
               </counter>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_1>
-            <channel_2>
-              <enabled>
+            <channel_2 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <counter>
+              <counter disabled="true">
                 <value>0</value>
               </counter>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_2>
-            <channel_3>
-              <enabled>
+            <channel_3 disabled="true">
+              <enabled disabled="true">
                 <value>false</value>
               </enabled>
-              <counter>
+              <counter disabled="true">
                 <value>0</value>
               </counter>
-              <callback>
+              <callback disabled="true">
                 <value />
               </callback>
             </channel_3>
           </stm2>
         </stm_settings>
-        <swt_settings>
-          <swt0>
+        <swt_settings disabled="true">
+          <swt0 disabled="true">
             <value>false</value>
           </swt0>
-          <swt2>
+          <swt2 disabled="true">
             <value>false</value>
           </swt2>
-          <swt3>
+          <swt3 disabled="true">
             <value>false</value>
           </swt3>
-          <swt0_settings>
+          <swt0_settings disabled="true">
             <frequency disabled="true">
               <value>16000000</value>
             </frequency>
-            <timeout_period>
+            <timeout_period disabled="true">
               <value>0</value>
             </timeout_period>
-            <interrupt_mode>
+            <interrupt_mode disabled="true">
               <value>true</value>
             </interrupt_mode>
             <interrupt_callback disabled="true">
               <value />
             </interrupt_callback>
-            <pseudo_random_keys>
+            <pseudo_random_keys disabled="true">
               <value>false</value>
             </pseudo_random_keys>
-            <window_mode>
+            <window_mode disabled="true">
               <value>false</value>
             </window_mode>
-            <window_period>
+            <window_period disabled="true">
               <value>0</value>
             </window_period>
-            <freeze_in_debug_mode>
+            <freeze_in_debug_mode disabled="true">
               <value>true</value>
             </freeze_in_debug_mode>
-            <stops_in_stop_mode>
+            <stops_in_stop_mode disabled="true">
               <value>false</value>
             </stops_in_stop_mode>
           </swt0_settings>
-          <swt2_settings>
+          <swt2_settings disabled="true">
             <frequency disabled="true">
               <value>16000000</value>
             </frequency>
-            <timeout_period>
+            <timeout_period disabled="true">
               <value>0</value>
             </timeout_period>
-            <interrupt_mode>
+            <interrupt_mode disabled="true">
               <value>true</value>
             </interrupt_mode>
             <interrupt_callback disabled="true">
               <value />
             </interrupt_callback>
-            <pseudo_random_keys>
+            <pseudo_random_keys disabled="true">
               <value>false</value>
             </pseudo_random_keys>
-            <window_mode>
+            <window_mode disabled="true">
               <value>false</value>
             </window_mode>
-            <window_period>
+            <window_period disabled="true">
               <value>0</value>
             </window_period>
-            <freeze_in_debug_mode>
+            <freeze_in_debug_mode disabled="true">
               <value>true</value>
             </freeze_in_debug_mode>
-            <stops_in_stop_mode>
+            <stops_in_stop_mode disabled="true">
               <value>false</value>
             </stops_in_stop_mode>
           </swt2_settings>
-          <swt3_settings>
+          <swt3_settings disabled="true">
             <frequency disabled="true">
               <value>16000000</value>
             </frequency>
-            <timeout_period>
+            <timeout_period disabled="true">
               <value>0</value>
             </timeout_period>
-            <interrupt_mode>
+            <interrupt_mode disabled="true">
               <value>true</value>
             </interrupt_mode>
             <interrupt_callback disabled="true">
               <value />
             </interrupt_callback>
-            <pseudo_random_keys>
+            <pseudo_random_keys disabled="true">
               <value>false</value>
             </pseudo_random_keys>
-            <window_mode>
+            <window_mode disabled="true">
               <value>false</value>
             </window_mode>
-            <window_period>
+            <window_period disabled="true">
               <value>0</value>
             </window_period>
-            <freeze_in_debug_mode>
+            <freeze_in_debug_mode disabled="true">
               <value>true</value>
             </freeze_in_debug_mode>
-            <stops_in_stop_mode>
+            <stops_in_stop_mode disabled="true">
               <value>false</value>
             </stops_in_stop_mode>
           </swt3_settings>
         </swt_settings>
-        <crc_settings>
-          <crc0>
+        <crc_settings disabled="true">
+          <crc0 disabled="true">
             <value>false</value>
           </crc0>
-          <crc1>
+          <crc1 disabled="true">
             <value>false</value>
           </crc1>
-          <context_configurations>
-            <configs />
+          <context_configurations disabled="true">
+            <configs disabled="true" />
           </context_configurations>
         </crc_settings>
-        <fccu_settings>
-          <fccu_configurations>
-            <configs />
+        <fccu_settings disabled="true">
+          <fccu_configurations disabled="true">
+            <configs disabled="true" />
           </fccu_configurations>
         </fccu_settings>
-        <saradc_settings>
-          <saradc_12bit_supervisor>
-            <saradc_b>
+        <saradc_settings disabled="true">
+          <saradc_12bit_supervisor disabled="true">
+            <saradc_b disabled="true">
               <value>false</value>
             </saradc_b>
           </saradc_12bit_supervisor>
-          <saradc_12bit_modules>
-            <saradc_0>
+          <saradc_12bit_modules disabled="true">
+            <saradc_0 disabled="true">
               <value>false</value>
             </saradc_0>
-            <saradc_1>
+            <saradc_1 disabled="true">
               <value>false</value>
             </saradc_1>
-            <saradc_3>
+            <saradc_3 disabled="true">
               <value>false</value>
             </saradc_3>
           </saradc_12bit_modules>
-          <saradc_10bit_modules>
-            <saradc_standby>
+          <saradc_10bit_modules disabled="true">
+            <saradc_standby disabled="true">
               <value>false</value>
             </saradc_standby>
           </saradc_10bit_modules>
-          <saradc_configurations>
-            <configs />
+          <saradc_configurations disabled="true">
+            <configs disabled="true" />
           </saradc_configurations>
         </saradc_settings>
-        <emios_settings>
-          <internal_counter_frequency_settings>
+        <emios_settings disabled="true">
+          <internal_counter_frequency_settings disabled="true">
             <emios_clock_frequency disabled="true">
               <value>40000000</value>
             </emios_clock_frequency>
-            <emios0_global_prescaler>
+            <emios0_global_prescaler disabled="true">
               <value>20</value>
             </emios0_global_prescaler>
             <emios0_internal_counter_frequency disabled="true">
               <value>2000000</value>
             </emios0_internal_counter_frequency>
-            <emios1_global_prescaler>
+            <emios1_global_prescaler disabled="true">
               <value>20</value>
             </emios1_global_prescaler>
             <emios1_internal_counter_frequency disabled="true">
               <value>2000000</value>
             </emios1_internal_counter_frequency>
           </internal_counter_frequency_settings>
-          <channel_function_settings>
-            <emios0_group0>
-              <emios0_ch0 index="0">
+          <channel_function_settings disabled="true">
+            <emios0_group0 disabled="true">
+              <emios0_ch0 disabled="true" index="0">
                 <value>Disabled</value>
               </emios0_ch0>
-              <emios0_ch1 index="0">
+              <emios0_ch1 disabled="true" index="0">
                 <value>Disabled</value>
               </emios0_ch1>
-              <emios0_ch2 index="0">
+              <emios0_ch2 disabled="true" index="0">
                 <value>Disabled</value>
               </emios0_ch2>
-              <emios0_ch3 index="0">
+              <emios0_ch3 disabled="true" index="0">
                 <value>Disabled</value>
               </emios0_ch3>
-              <emios0_ch4 index="0">
+              <emios0_ch4 disabled="true" index="0">
                 <value>Disabled</value>
               </emios0_ch4>
-              <emios0_ch5 index="0">
+              <emios0_ch5 disabled="true" index="0">
                 <value>Disabled</value>
               </emios0_ch5>
-              <emios0_ch6 index="0">
+              <emios0_ch6 disabled="true" index="0">
                 <value>Disabled</value>
               </emios0_ch6>
-              <emios0_ch7 index="0">
+              <emios0_ch7 disabled="true" index="0">
                 <value>Disabled</value>
               </emios0_ch7>
             </emios0_group0>
-            <emios0_group1 index="0">
+            <emios0_group1 disabled="true" index="0">
               <value>Disabled</value>
             </emios0_group1>
-            <emios0_group2 index="0">
+            <emios0_group2 disabled="true" index="0">
               <value>Disabled</value>
             </emios0_group2>
-            <emios0_group3 index="0">
+            <emios0_group3 disabled="true" index="0">
               <value>Disabled</value>
             </emios0_group3>
-            <emios1_group0 index="0">
+            <emios1_group0 disabled="true" index="0">
               <value>Disabled</value>
             </emios1_group0>
-            <emios1_group1 index="0">
+            <emios1_group1 disabled="true" index="0">
               <value>Disabled</value>
             </emios1_group1>
-            <emios1_group2 index="0">
+            <emios1_group2 disabled="true" index="0">
               <value>Disabled</value>
             </emios1_group2>
-            <emios1_group3 index="0">
+            <emios1_group3 disabled="true" index="0">
               <value>Disabled</value>
             </emios1_group3>
           </channel_function_settings>
-          <pwm_configurations>
-            <configs />
+          <pwm_configurations disabled="true">
+            <configs disabled="true" />
           </pwm_configurations>
-          <icu_configurations>
-            <configs />
+          <icu_configurations disabled="true">
+            <configs disabled="true" />
           </icu_configurations>
         </emios_settings>
-        <wkpu_settings>
-          <wkpu0>
+        <wkpu_settings disabled="true">
+          <wkpu0 disabled="true">
             <value>false</value>
           </wkpu0>
-          <wkpu_configurations>
-            <configs />
+          <wkpu_configurations disabled="true">
+            <configs disabled="true" />
           </wkpu_configurations>
         </wkpu_settings>
-        <rtc_api_settings>
+        <rtc_api_settings disabled="true">
           <rtc_clock_source disabled="true">
             <value>32768</value>
           </rtc_clock_source>
-          <rtc_configurations>
-            <configs />
+          <rtc_configurations disabled="true">
+            <configs disabled="true" />
           </rtc_configurations>
         </rtc_api_settings>
-        <bctu_settings>
-          <bctu_configurations>
-            <configs />
+        <bctu_settings disabled="true">
+          <bctu_configurations disabled="true">
+            <configs disabled="true" />
           </bctu_configurations>
         </bctu_settings>
-        <cmpu_settings>
-          <cmpu_configurations>
-            <configs />
+        <cmpu_settings disabled="true">
+          <cmpu_configurations disabled="true">
+            <configs disabled="true" />
           </cmpu_configurations>
         </cmpu_settings>
-        <i2c_settings>
-          <i2c_hw_configurations>
-            <configs>
-              <settings>
-                <enable>
+        <i2c_settings disabled="true">
+          <i2c_hw_configurations disabled="true">
+            <configs disabled="true">
+              <settings disabled="true">
+                <enable disabled="true">
                   <value>false</value>
                 </enable>
-                <symbolic_name>
+                <symbolic_name disabled="true">
                   <value>config_name</value>
                 </symbolic_name>
-                <configuration>
-                  <mode index="0">
+                <configuration disabled="true">
+                  <mode disabled="true" index="0">
                     <value>Master</value>
                   </mode>
-                  <slave_address>
+                  <slave_address disabled="true">
                     <value>0x6d</value>
                   </slave_address>
-                  <driven_by index="0">
+                  <driven_by disabled="true" index="0">
                     <value>Interrupt</value>
                   </driven_by>
-                  <timeout__msec_>
+                  <timeout__msec_ disabled="true">
                     <value>800</value>
                   </timeout__msec_>
                 </configuration>
-                <timings>
-                  <ibc_0_1_ index="0">
+                <timings disabled="true">
+                  <ibc_0_1_ disabled="true" index="0">
                     <value>0</value>
                   </ibc_0_1_>
-                  <ibc_2_4_ index="0">
+                  <ibc_2_4_ disabled="true" index="0">
                     <value>0</value>
                   </ibc_2_4_>
-                  <ibc_5_7_ index="0">
+                  <ibc_5_7_ disabled="true" index="0">
                     <value>0</value>
                   </ibc_5_7_>
                   <clock disabled="true">
@@ -3561,124 +3650,124 @@
               </settings>
             </configs>
           </i2c_hw_configurations>
-          <i2c_sw_configurations>
-            <configs>
-              <settings>
-                <enable>
+          <i2c_sw_configurations disabled="true">
+            <configs disabled="true">
+              <settings disabled="true">
+                <enable disabled="true">
                   <value>false</value>
                 </enable>
-                <symbolic_name>
+                <symbolic_name disabled="true">
                   <value>config_name</value>
                 </symbolic_name>
-                <slave_address>
+                <slave_address disabled="true">
                   <value>0x6d</value>
                 </slave_address>
-                <timeout__msec_>
+                <timeout__msec_ disabled="true">
                   <value>800</value>
                 </timeout__msec_>
-                <scl>
-                  <port index="0">
+                <scl disabled="true">
+                  <port disabled="true" index="0">
                     <value>PORT_A</value>
                   </port>
-                  <pin index="0">
+                  <pin disabled="true" index="0">
                     <value>0</value>
                   </pin>
                 </scl>
-                <sda>
-                  <port index="0">
+                <sda disabled="true">
+                  <port disabled="true" index="0">
                     <value>PORT_A</value>
                   </port>
-                  <pin index="0">
+                  <pin disabled="true" index="0">
                     <value>0</value>
                   </pin>
                 </sda>
               </settings>
-              <settings>
-                <enable>
+              <settings disabled="true">
+                <enable disabled="true">
                   <value>false</value>
                 </enable>
-                <symbolic_name>
+                <symbolic_name disabled="true">
                   <value>config_name</value>
                 </symbolic_name>
-                <slave_address>
+                <slave_address disabled="true">
                   <value>0x6d</value>
                 </slave_address>
-                <timeout__msec_>
+                <timeout__msec_ disabled="true">
                   <value>800</value>
                 </timeout__msec_>
-                <scl>
-                  <port index="0">
+                <scl disabled="true">
+                  <port disabled="true" index="0">
                     <value>PORT_A</value>
                   </port>
-                  <pin index="0">
+                  <pin disabled="true" index="0">
                     <value>0</value>
                   </pin>
                 </scl>
-                <sda>
-                  <port index="0">
+                <sda disabled="true">
+                  <port disabled="true" index="0">
                     <value>PORT_A</value>
                   </port>
-                  <pin index="0">
+                  <pin disabled="true" index="0">
                     <value>0</value>
                   </pin>
                 </sda>
               </settings>
-              <settings>
-                <enable>
+              <settings disabled="true">
+                <enable disabled="true">
                   <value>false</value>
                 </enable>
-                <symbolic_name>
+                <symbolic_name disabled="true">
                   <value>config_name</value>
                 </symbolic_name>
-                <slave_address>
+                <slave_address disabled="true">
                   <value>0x6d</value>
                 </slave_address>
-                <timeout__msec_>
+                <timeout__msec_ disabled="true">
                   <value>800</value>
                 </timeout__msec_>
-                <scl>
-                  <port index="0">
+                <scl disabled="true">
+                  <port disabled="true" index="0">
                     <value>PORT_A</value>
                   </port>
-                  <pin index="0">
+                  <pin disabled="true" index="0">
                     <value>0</value>
                   </pin>
                 </scl>
-                <sda>
-                  <port index="0">
+                <sda disabled="true">
+                  <port disabled="true" index="0">
                     <value>PORT_A</value>
                   </port>
-                  <pin index="0">
+                  <pin disabled="true" index="0">
                     <value>0</value>
                   </pin>
                 </sda>
               </settings>
-              <settings>
-                <enable>
+              <settings disabled="true">
+                <enable disabled="true">
                   <value>false</value>
                 </enable>
-                <symbolic_name>
+                <symbolic_name disabled="true">
                   <value>config_name</value>
                 </symbolic_name>
-                <slave_address>
+                <slave_address disabled="true">
                   <value>0x6d</value>
                 </slave_address>
-                <timeout__msec_>
+                <timeout__msec_ disabled="true">
                   <value>800</value>
                 </timeout__msec_>
-                <scl>
-                  <port index="0">
+                <scl disabled="true">
+                  <port disabled="true" index="0">
                     <value>PORT_A</value>
                   </port>
-                  <pin index="0">
+                  <pin disabled="true" index="0">
                     <value>0</value>
                   </pin>
                 </scl>
-                <sda>
-                  <port index="0">
+                <sda disabled="true">
+                  <port disabled="true" index="0">
                     <value>PORT_A</value>
                   </port>
-                  <pin index="0">
+                  <pin disabled="true" index="0">
                     <value>0</value>
                   </pin>
                 </sda>

@@ -18,11 +18,12 @@
  * by a {-1, 0, 0}.
  */
 static spc_mscr_io_init_t spc_mscr_io_init[] = {
-  {(int16_t)MSCR_IO_LIN0_TXD, (iomode_t)(PAL_SPC5_SSS(1) | PAL_SPC5_OERC(0) | PAL_SPC5_ODC(2) | PAL_SPC5_SMC | PAL_SPC5_ILS(0) | PAL_SPC5_IBE), PAL_HIGH},
+  {(int16_t)MSCR_IO_PIN_RXD_4, (iomode_t)(PAL_SPC5_SSS(0) | PAL_SPC5_OERC(0) | PAL_SPC5_ODC(0) | PAL_SPC5_SMC | PAL_SPC5_ILS(0) | PAL_SPC5_IBE | PAL_SPC5_WPUE), PAL_LOW},
+  {(int16_t)MSCR_IO_LIN0_RXD, (iomode_t)(PAL_SPC5_SSS(0) | PAL_SPC5_OERC(0) | PAL_SPC5_ODC(0) | PAL_SPC5_ILS(0) | PAL_SPC5_IBE), PAL_LOW},
   {(int16_t)MSCR_IO_PF_LED3, (iomode_t)(PAL_SPC5_SSS(0) | PAL_SPC5_OERC(0) | PAL_SPC5_ODC(2) | PAL_SPC5_SMC | PAL_SPC5_ILS(0) | PAL_SPC5_IBE), PAL_LOW},
   {(int16_t)MSCR_IO_PF_LED1, (iomode_t)(PAL_SPC5_SSS(0) | PAL_SPC5_OERC(0) | PAL_SPC5_ODC(2) | PAL_SPC5_SMC | PAL_SPC5_ILS(0) | PAL_SPC5_IBE), PAL_LOW},
   {(int16_t)MSCR_IO_PF_LED2, (iomode_t)(PAL_SPC5_SSS(0) | PAL_SPC5_OERC(0) | PAL_SPC5_ODC(2) | PAL_SPC5_SMC | PAL_SPC5_ILS(0) | PAL_SPC5_IBE), PAL_LOW},
-  {(int16_t)MSCR_IO_LIN0_RXD, (iomode_t)(PAL_SPC5_SSS(0) | PAL_SPC5_OERC(0) | PAL_SPC5_ODC(0) | PAL_SPC5_ILS(0) | PAL_SPC5_IBE), PAL_LOW},
+  {(int16_t)MSCR_IO_LIN0_TXD, (iomode_t)(PAL_SPC5_SSS(4) | PAL_SPC5_OERC(0) | PAL_SPC5_ODC(2) | PAL_SPC5_SMC | PAL_SPC5_ILS(0) | PAL_SPC5_IBE), PAL_LOW},
   {-1, 0, 0}
 };
 
@@ -31,6 +32,7 @@ static spc_mscr_io_init_t spc_mscr_io_init[] = {
  * by a {-1, 0}.
  */
 static spc_mscr_mux_init_t spc_mscr_mux_init[] = {
+  {(int16_t)(MSCR_MUX_PIN_RXD_4), 2U},
   {(int16_t)(MSCR_MUX_LIN0_RXD), 2U},
   {-1, 0}
 };

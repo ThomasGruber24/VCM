@@ -1714,7 +1714,7 @@ destructors     0x00fc2004        0x0
                 0x52800800                __process_stack_end__ = .
                 0x52800800                __main_thread_stack_end__ = .
 
-.data           0x400a8000       0xa8 load address 0x00fc49a0
+.data           0x400a8000       0xbc load address 0x00fc49a0
                 0x400a8000                . = ALIGN (0x4)
                 0x400a8000                __data_start__ = .
  *(.data)
@@ -1722,69 +1722,69 @@ destructors     0x00fc2004        0x0
  .data.default_config
                 0x400a8000       0x20 build/obj/serial_lld.o
  .data.spc_mscr_io_init
-                0x400a8020       0x48 build/obj/board.o
+                0x400a8020       0x54 build/obj/board.o
  .data.pal_default_config
-                0x400a8068        0x8 build/obj/board.o
+                0x400a8074        0x8 build/obj/board.o
  .data.spc_mscr_mux_init
-                0x400a8070       0x10 build/obj/board.o
+                0x400a807c       0x18 build/obj/board.o
  .data.eirqconf
-                0x400a8080        0x8 build/obj/eirq_cfg.o
-                0x400a8080                eirqconf
+                0x400a8094        0x8 build/obj/eirq_cfg.o
+                0x400a8094                eirqconf
  .data.serial_config.19323
-                0x400a8088       0x20 build/obj/main.o
+                0x400a809c       0x20 build/obj/main.o
  *(.gnu.linkonce.d.*)
 
-.sdata          0x400a80a8        0x0 load address 0x00fc4a48
-                0x400a80a8                . = ALIGN (0x4)
-                0x400b00a8                __sdata_start__ = (. + 0x8000)
+.sdata          0x400a80bc        0x0 load address 0x00fc4a5c
+                0x400a80bc                . = ALIGN (0x4)
+                0x400b00bc                __sdata_start__ = (. + 0x8000)
  *(.sdata)
- .sdata         0x400a80a8        0x0 build/obj/boot.o
-                0x400b00a8                _SDA_BASE_
+ .sdata         0x400a80bc        0x0 build/obj/boot.o
+                0x400b00bc                _SDA_BASE_
  *(.sdata.*)
  *(.gnu.linkonce.s.*)
-                0x400a80a8                __data_end__ = .
+                0x400a80bc                __data_end__ = .
 
-.sbss           0x400a80a8        0x0
-                0x400a80a8                __bss_start__ = .
+.sbss           0x400a80bc        0x0
+                0x400a80bc                __bss_start__ = .
  *(.sbss)
  *(.sbss.*)
  *(.gnu.linkonce.sb.*)
  *(.scommon)
 
-.bss            0x400a80a8      0x184 load address 0x00fc4a48
+.bss            0x400a80bc      0x184 load address 0x00fc4a5c
  *(.bss)
  *(.bss.*)
- .bss.channels  0x400a80a8      0x100 build/obj/spc5_edma.o
- .bss.SD1       0x400a81a8       0x30 build/obj/serial_lld.o
-                0x400a81a8                SD1
+ .bss.channels  0x400a80bc      0x100 build/obj/spc5_edma.o
+ .bss.SD1       0x400a81bc       0x30 build/obj/serial_lld.o
+                0x400a81bc                SD1
  .bss.LinflexD1
-                0x400a81d8       0x10 build/obj/spc5_linflex.o
-                0x400a81d8                LinflexD1
+                0x400a81ec       0x10 build/obj/spc5_linflex.o
+                0x400a81ec                LinflexD1
  .bss.linflex_initialization
-                0x400a81e8        0x1 build/obj/spc5_linflex.o
- *fill*         0x400a81e9        0x3 
+                0x400a81fc        0x1 build/obj/spc5_linflex.o
+ *fill*         0x400a81fd        0x3 
  .bss.osalIsExtIntEnable
-                0x400a81ec        0x4 build/obj/osal.o
+                0x400a8200        0x4 build/obj/osal.o
  .bss.osalsystime
-                0x400a81f0        0x4 build/obj/osal.o
+                0x400a8204        0x4 build/obj/osal.o
  .bss.osal_ticks_per_sec
-                0x400a81f4        0x4 build/obj/osal.o
+                0x400a8208        0x4 build/obj/osal.o
  .bss.osalTimeOps
-                0x400a81f8       0x30 build/obj/osal.o
+                0x400a820c       0x30 build/obj/osal.o
  .bss.osalIsrCnt
-                0x400a8228        0x4 build/obj/osal.o
+                0x400a823c        0x4 build/obj/osal.o
  *(.gnu.linkonce.b.*)
  *(COMMON)
-                0x400a822c                __bss_end__ = .
-                0x400a822c                __heap_base__ = __bss_end__
+                0x400a8240                __bss_end__ = .
+                0x400a8240                __heap_base__ = __bss_end__
                 0x40108000                __heap_end__ = __ram_end__
 LOAD c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/e200z4\libgcc.a
 LOAD c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/../../../../powerpc-eabivle/lib/e200z4\libc.a
 LOAD c:/spc5studio-6.0/eclipse/plugins/com.st.tools.spc5.tools.gnu.gcc.ppcvle.win32_4.9.4.20200908161514/toolchain/bin/../lib/gcc/powerpc-eabivle/4.9.4/e200z4\libgcc.a
 OUTPUT(build/out.elf elf32-powerpc)
 
-.iplt           0x400a8230        0x0 load address 0x00fc4bd0
- .iplt          0x400a8230        0x0 build/obj/boot.o
+.iplt           0x400a8240        0x0 load address 0x00fc4be0
+ .iplt          0x400a8240        0x0 build/obj/boot.o
 
 .PPC.EMB.apuinfo
                 0x00000000       0x1c
