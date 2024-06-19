@@ -1,8 +1,3 @@
 {
-    "files.associations": {
-        "*.nupkg": "bat",
-        "initializer_list": "cpp",
-        "xutility": "cpp"
-    },
-    "cmake.sourceDirectory": "C:/Users/amsb9/Documents/GitHub/vcu/ESP32-VCM/src"
+    "cmake.ignoreCMakeListsMissing": true
 }

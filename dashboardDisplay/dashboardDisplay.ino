@@ -1,9 +1,9 @@
-// #include <SoftwareSerial.h>
+#include <SoftwareSerial.h>
 #include <UTFT.h>
 #include <URTouch.h>
 #include <math.h>
 
-// SoftwareSerial mySerial(10,11); // RX, TX
+SoftwareSerial mySerial(10, 11); // RX, TX
 
 UTFT myGLCD(SSD1289, 38, 39, 40, 41);
 URTouch myTouch(6, 5, 4, 3, 2);
@@ -16,7 +16,7 @@ int x, y;
 
 char currentPage, selectedUnit;
 
-int speed = 0.0; // Speed in mph
+int speed = 0; // Speed in mph
 int batteryCharge = 100; // Battery charge in percentage
 
 // Global variables to keep track of the previous values
@@ -27,17 +27,12 @@ int prevBatteryCharge = batteryCharge;
 const int centerX = 160;
 const int centerY = 60;
 const int radius = 130;
-const int maxSpeed = 120.0;
+const int maxSpeed = 120;
 const int innerCircleRadius = 60;
 const int markerRadius = radius + 20;
 
 // Calculate the angle between each rectangle
 float angleStep = 180.0 / 25; // Divide the half-circle into 25 segments
-
-// Timing test
-// unsigned long startTime;
-// unsigned long readStart;
-// unsigned long updateStart;
 
 // Read the serial message
 #define MAX_MESSAGE_LENGTH 64
@@ -52,106 +47,90 @@ void setup() {
   // myTouch.InitTouch();
   // myTouch.setPrecision(PREC_MEDIUM);
 
-  // startTime = millis();
   // Draw the home screen
   drawHomeScreen();
   currentPage = '0';
   selectedUnit = '0';
-  Serial.begin(38400); // Initialize software serial
-  Serial1.begin(38400); // Initialize hardware serial
+  Serial.begin(38400); // Initialize serial communication
+  mySerial.begin(9600); // Initialize software serial
 }
 
 void loop() {
   // Check if data is available to read
-  if (Serial1.available() > 0) {
+  if (mySerial.available() > 0) {
     // Read the incoming byte
-    char incomingByte = Serial1.read();
-    Serial.println(incomingByte);
+    char incomingByte = mySerial.read();
 
-    // Check if the incoming character is the end of message character '>'
-    if (incomingByte == '\0') {
-      incomingMessage[messageIndex] = '\0'; // Null-terminate the string
-      messageComplete = true;
-      messageIndex = 0; // Reset message index for next message
-    } 
-    // Check if message buffer is not full and if the character is not the start character '<'
-    else if (messageIndex < MAX_MESSAGE_LENGTH - 1 && incomingByte != '<') {
+    // Check if message buffer is not full
+    if (messageIndex < MAX_MESSAGE_LENGTH - 1) {
       // Add the incoming character to the message buffer
       incomingMessage[messageIndex] = incomingByte;
-      Serial.println(incomingMessage);
       messageIndex++;
-      // Serial.print("Building message: ");
-      // Serial.println(incomingMessage);
+      
+      // Check for end of message
+      if (incomingByte == '>') {
+        incomingMessage[messageIndex - 1] = '>'; // Null-terminate the string
+        incomingMessage[messageIndex] = '\0'; // Null-terminate the string
+        messageComplete = true;
+        messageIndex = 0; // Reset message index for next message
+      }
     }
+
     // If the message is complete, process it
     if (messageComplete) {
+      // Extract speed and battery charge from the message
+      sscanf(incomingMessage, "<%d,%d>", &batteryCharge, &speed);
+
       // Print the received message
       Serial.print("Received message: ");
       Serial.println(incomingMessage);
-      
+      Serial.print("Battery Charge: ");
+      Serial.print(batteryCharge);
+      Serial.print(", Speed: ");
+      Serial.println(speed);
+
       // Reset messageComplete flag for next message
       messageComplete = false;
-    }
 
-    // batteryCharge = Serial1.parseFloat(); // convert battery level to int
-    // speed = Serial1.parseFloat();        // convert speed to float
-    // // Serial1.read();                      // Consume the comma
-    // Serial.println(batteryCharge);
-    // Serial.println(speed);
-    // Serial.println(Serial1.read());
-
-    if (currentPage == '0') {
-      updateInformation();
+      if (currentPage == '0') {
+        updateInformation();
+      }
     }
   }
 }
-
-String readSerialMessage() {
-  String message = "";
-  while (Serial1.available() > 0) {
-    char c = Serial1.read();
-    if (c == '<') {
-      // Start of message
-      message = "";
-    } else if (c == '>') {
-      // End of message
-      
-      return message;
-    } else {
-      // Add character to the message
-      message += c;
-    }
-  }
-  return ""; // Incomplete message
-}
-
 
 void updateInformation() {
   if (batteryCharge != prevBatteryCharge) {
     updateBattery();
     prevBatteryCharge = batteryCharge;
   }
+  if (speed != prevSpeed) {
     updateSpeedometer();
     prevSpeed = speed;
+  }
 }
 
 void updateBattery() {
   // Remove old
-  if (batteryCharge < prevBatteryCharge) {
-    myGLCD.setColor(0, 0, 0); // Set color to black
-    myGLCD.fillRect(185, 10, 210, 20);    // clear Number
-    myGLCD.fillRoundRect(60, 30, 260, 50); // Draw filled rectangle representing battery charge
-  }
+  myGLCD.setColor(0, 0, 0); // Set color to black
+  myGLCD.fillRect(185, 10, 210, 20);    // Clear number
+  myGLCD.fillRoundRect(60, 30, 260, 50); // Clear old battery bar
 
   // Draw New
   myGLCD.setColor(255, 255, 255); // Set color to white
   myGLCD.setFont(SmallFont);
   myGLCD.printNumI(batteryCharge, 185, 10);
   
-  int barLength = batteryCharge * 2;; // Simplified Map battery charge to bar length
+  int barLength = batteryCharge * 2; // Simplified Map battery charge to bar length
 
   // Change color based on battery charge
-  myGLCD.setColor(batteryCharge > 50 ? 0 : (batteryCharge > 15 ? 255 : 255), batteryCharge > 50 ? 255 : (batteryCharge > 15 ? 255 : 0), 0);
+  if (batteryCharge > 50) {
+    myGLCD.setColor(0, 255, 0);
+  } else if (batteryCharge > 15) {
+    myGLCD.setColor(255, 255, 0);
+  } else {
+    myGLCD.setColor(255, 0, 0);
+  }
   myGLCD.fillRoundRect(60, 30, 60 + barLength, 50); // Draw filled rectangle representing battery charge
 }
 
@@ -159,9 +138,7 @@ void updateSpeedometer() {
   // Display the current speed inside the circle
   myGLCD.setColor(0, 0, 0); // Black
   myGLCD.setFont(SevenSegNumFont);
-// //  myGLCD.print("888", centerX - 51, centerY + 35);
-//  myGLCD.fillRect(centerX - 51, centerY + 35, centerX + 51, centerY + 85);
-  myGLCD.fillRect(109, 95, 211, 145);
+  myGLCD.fillRect(109, 95, 211, 145); // Clear old speed
 
   myGLCD.setColor(255, 255, 255); // White
   myGLCD.printNumI(speed, 110, 95);
@@ -193,9 +170,6 @@ void updateCircle() {
 }
 
 void drawRectangleAtPosition(int position, float angleStep, float startAngle) {
-  // Add a small offset to the current speed
-  float adjustedSpeed = speed + 0.1;
-
   // Calculate the angle of the rectangle
   float angle = radians(180 - (position + 1) * angleStep); // Adjust the angle as needed
 
@@ -244,7 +218,6 @@ void drawSpeedometer(float currentSpeed) {
   myGLCD.drawLine(centerX - radius, centerY, centerX + radius, centerY); // Updated the angle
 
   // Draw speed markers
-  int markerRadius = radius + 20; // Radius for the speed markers
   for (int i = 0; i <= maxSpeed; i += 20) { // Change the increment to adjust the spacing of the speed markers
     float markerAngle = map(i, 0, maxSpeed, 180, 0); // Reverse the mapping
     int markerX = centerX + cos(radians(markerAngle)) * markerRadius;

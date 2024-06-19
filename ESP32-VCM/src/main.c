@@ -1,15 +1,19 @@
-#include <HardwareSerial.h>
+#include <Arduino.h>
 
-// Use Serial1 for communication
-HardwareSerial MySerial(1);
+// Define the pins for software serial communication
+#define TX_PIN 4
+#define RX_PIN 5
+
+// Create an EspSoftwareSerial object
+// EspSoftwareSerial MySerial;
 
 void setup() {
   // Initialize Serial communication for debugging
   Serial.begin(115200);
 
-  // Initialize Serial1 for communication with another board
-  // Set the baud rate to 9600 (or any other rate as required by the other board)
-  MySerial.begin(9600, SERIAL_8N1, 4, 5); // TX=4, RX=5
+  // Initialize EspSoftwareSerial for communication with another board
+  // Set the RX and TX pins and the baud rate
+  Serial1.begin(TX_PIN, RX_PIN, 9600);
 
   // Wait for the serial ports to connect
   while (!Serial) {
@@ -29,8 +33,8 @@ void loop() {
   char message[20];
   snprintf(message, sizeof(message), "<%d, %d>", number1, number2);
 
-  // Send the message through Serial1 to the other board
-  MySerial.println(message);
+  // Send the message through EspSoftwareSerial to the other board
+  Serial1.println(message);
 
   // Print the message to Serial for debugging
   Serial.println(message);

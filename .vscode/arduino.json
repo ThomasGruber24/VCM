@@ -1,7 +1,6 @@
 {
-    "port": "COM13",
     "configuration": "cpu=atmega2560",
     "board": "arduino:avr:mega",
-    "programmer": "avrisp",
-    "sketch": "dashboardDisplay\\dashboardDisplay.ino"
+    "sketch": "dashboardDisplay\\dashboardDisplay.ino",
+    "port": "COM13"
 }
