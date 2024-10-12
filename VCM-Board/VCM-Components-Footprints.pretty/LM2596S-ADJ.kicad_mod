@@ -88,16 +88,125 @@
 		(layer "F.SilkS")
 		(uuid "0e947aa0-f3ef-4a91-962c-cdb1d14bc579")
 	)
-	(fp_rect
-		(start -0.5 -12)
-		(end 0.5 -12)
+	(fp_line
+		(start -17 -5.5)
+		(end -15.5 -7)
 		(stroke
-			(width 0.1)
+			(width 0.05)
 			(type default)
 		)
-		(fill none)
-		(layer "F.SilkS")
-		(uuid "dc846987-84ee-4b74-8836-399df5a8b6ed")
+		(layer "Edge.Cuts")
+		(uuid "d0847fe3-731f-4ed8-8b39-12d3a66246d8")
+	)
+	(fp_line
+		(start -17 10)
+		(end -17 -5.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8a0aa37b-8586-4cb0-af89-9232a7bc8cdc")
+	)
+	(fp_line
+		(start -15.5 -7)
+		(end -15.25 -7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "77ff1a4f-e5fa-4b01-86ec-7188ba7676f3")
+	)
+	(fp_line
+		(start -15.5 11.5)
+		(end -17 10)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8c41ed7d-ba12-4955-972d-6343bd515ebe")
+	)
+	(fp_line
+		(start -15.25 -7)
+		(end 16.25 -7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a78456b9-2097-49ea-b5a9-9b656378a0c3")
+	)
+	(fp_line
+		(start -14.5 11.5)
+		(end -15.5 11.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f20cfe7d-8d2e-4131-9aa8-6d267f2ca011")
+	)
+	(fp_line
+		(start 16.5 -7)
+		(end 16.25 -7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0454d588-6653-4649-ac97-931dbde0d47a")
+	)
+	(fp_line
+		(start 16.5 11.5)
+		(end -14.5 11.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d9819754-128b-4d20-bbc5-863c247a10e3")
+	)
+	(fp_line
+		(start 18 -5.5)
+		(end 16.5 -7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "facfc6b2-f235-46b2-bbe8-4c0cec113964")
+	)
+	(fp_line
+		(start 18 -5)
+		(end 18 -5.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f9b14453-e44e-42b4-b9c3-92eab4b4f504")
+	)
+	(fp_line
+		(start 18 -5)
+		(end 18 10)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "fa37b3dd-b8a6-4129-b5f2-ffc8951a139b")
+	)
+	(fp_line
+		(start 18 10)
+		(end 16.5 11.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "2f4204e2-1a55-4626-a160-9e1b9798bbe6")
 	)
 	(fp_text user "IN-"
 		(at -20.5 9 0)
@@ -113,7 +222,7 @@
 		)
 	)
 	(fp_text user "OUT+"
-		(at 17.5 -3.5 0)
+		(at 18 -3.5 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "343ee063-0c06-4f31-9bbf-3aa02766c873")
@@ -152,7 +261,7 @@
 		)
 	)
 	(fp_text user "OUT-"
-		(at 17.5 9 0)
+		(at 18 9 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "c358ad31-ace4-4051-a76a-81cb4d9975f2")
