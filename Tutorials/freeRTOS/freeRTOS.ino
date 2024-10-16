@@ -2,8 +2,7 @@
  * FreeRTOS Task on Core
  * @author: Alex Berryhill
  * @date: 10/04/2024
- * @brief This is a simple program that introduce the concept of how to use 
- * FreeRTOS on Arduino.
+ * @brief This is a simple program that introduce the concept of how to use FreeRTOS on Arduino.
  *****************************************/
 
 // #include <Arduino_FreeRTOS.h> // <- for Arduinos
