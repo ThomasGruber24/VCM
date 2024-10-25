@@ -1,12 +1,12 @@
 #include <driver/twai.h>
-
+// Recieving
 #define TX_GPIO_NUM GPIO_NUM_5
 #define RX_GPIO_NUM GPIO_NUM_4
 
 void setup() {
   Serial.begin(115200);
-  while (!Serial);
-  delay(1000);
+  // while (!Serial);
+  // delay(1000);
 
   Serial.println("Initializing TWAI/CAN...");
 
@@ -44,24 +44,28 @@ void loop() {
 
 void sendSpeed(int erpm) {
   twai_message_t message;
-  message.identifier = 0x03;  // ERPM packet ID
-  message.extd = 1;  // Use extended identifier
-  message.data_length_code = 8;  // 8 bytes of data
+  message.identifier = 0x10;  // ERPM packet ID = CAN.beginPacket('0x20');
+  message.extd = 0;  // Do NOT use extended identifier
+  message.data_length_code = 8;  //  8 bytes of data
+  char msg1[] = "Hello Wo";  // 8 Characters = 8 bytes
 
-  // Pack ERPM into the data bytes
-  message.data[0] = (erpm >> 24) & 0xFF;
-  message.data[1] = (erpm >> 16) & 0xFF;
-  message.data[2] = (erpm >> 8) & 0xFF;
-  message.data[3] = erpm & 0xFF;
+  memcpy(message.data, msg1, 8);
 
-  // Fill remaining bytes with 0xFF
-  for (int i = 4; i < 8; i++) {
-    message.data[i] = 0xFF;
+    // Send the message
+  if (twai_transmit(&message, pdMS_TO_TICKS(1000)) == ESP_OK) {
+    Serial.println("ERPM command sent: " + String(msg1) + " ERPM");
+  } else {
+    Serial.println("Failed to send ERPM command");
   }
 
-  // Send the message
+  message.identifier = 0x11;  // ERPM packet ID = CAN.beginPacket('0x21');
+  message.extd = 0;  // Do NOT use extended identifier
+  message.data_length_code = 3;  //  3 bytes of data
+  char msg2[] = "rld";
+  memcpy(message.data, msg2, 8);
+
   if (twai_transmit(&message, pdMS_TO_TICKS(1000)) == ESP_OK) {
-    Serial.println("ERPM command sent: " + String(erpm) + " ERPM");
+    Serial.println("ERPM command sent: " + String(msg2) + " ERPM");
   } else {
     Serial.println("Failed to send ERPM command");
   }
@@ -69,15 +73,21 @@ void sendSpeed(int erpm) {
 
 void readSpeed() {
   twai_message_t message;
+  char recieved[] = {0};
   // Wait for a message with a timeout of 1 second
   if (twai_receive(&message, pdMS_TO_TICKS(1000)) == ESP_OK) {
     // Check if the message ID matches the ERPM feedback ID (0x20)
     if (message.identifier == 0x20) {
       // Extract the ERPM value from the message
-      int erpm = (message.data[0] << 24) | (message.data[1] << 16) | 
-                 (message.data[2] << 8) | message.data[3];
+      memcpy(recieved, message.data, message.data_length_code);
       Serial.print("Received ERPM: ");
-      Serial.println(erpm);
+      Serial.println(recieved);
+    }
+    else if (message.identifier == 0x21) {
+      // Extract the ERPM value from the message
+      memcpy(recieved, message.data, message.data_length_code);
+      Serial.print("Received ERPM: ");
+      Serial.println(recieved);
     }
   } else {
     Serial.println("No message received or timeout occurred");
