@@ -68,7 +68,7 @@ void UARTCommunicationTask(void *pvParameters) {
     while (1) {
         ErrorMessage error;
         if (xQueueReceive(uartQueue, &error, portMAX_DELAY) == pdTRUE) {
-            Serial.println("Sending to dashboard: " + error.message);
+            Serial1.println("<" + error.speed+","+error.charge+">");
         }
     }
 }
@@ -94,5 +94,5 @@ void setup() {
 }
 
 void loop() {
-    vTaskDelay(portMAX_DELAY);
+    // vTaskDelay(portMAX_DELAY);
 }
