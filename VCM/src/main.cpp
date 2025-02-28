@@ -40,6 +40,13 @@ void CANReceiveTask(void *pvParameters) {
     }
 }
 
+/******************************************
+ * IMDTask
+ * @brief Task that checks for IMD faults 
+ * Warning: 500 V/Ohm
+ * Error: 100 V/Ohm
+ * @param pvParameters: Unused
+ ******************************************/
 void IMDTask(void *pvParameters) {
     while (1) {
         CANMessage msg;
@@ -73,6 +80,10 @@ void UARTCommunicationTask(void *pvParameters) {
     }
 }
 
+/******************************************
+ * setup
+ * @brief Initializes the CAN bus and tasks
+ ******************************************/
 void setup() {
     Serial.begin(115200);
     
@@ -81,6 +92,7 @@ void setup() {
         delay(100);
     }
     Serial.println("CAN BUS init OK");
+    CAN0.setMode(MCP_NORMAL);
     pinMode(CAN0_INT, INPUT);
     
     canQueue = xQueueCreate(10, sizeof(CANMessage));
@@ -93,6 +105,10 @@ void setup() {
     xTaskCreate(UARTCommunicationTask, "UART Comms", 4096, NULL, 1, NULL);
 }
 
+/******************************************
+ * loop
+ * @brief Main loop that does nothing
+ ******************************************/
 void loop() {
-    // vTaskDelay(portMAX_DELAY);
+    vTaskDelay(portMAX_DELAY);
 }
