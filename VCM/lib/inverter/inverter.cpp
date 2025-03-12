@@ -1,4 +1,4 @@
-#include "imd.h"
+#include "inverter.h"
 
 /******************************************
  * Imd
@@ -6,7 +6,7 @@
  * @param None
  * @return None
  ******************************************/
-Imd::Imd() : taskHandle(NULL) {}
+Inverter::Inverter() : taskHandle(NULL) {}
 
 /******************************************
  * ~Imd
@@ -14,7 +14,7 @@ Imd::Imd() : taskHandle(NULL) {}
  * @param None
  * @return None
  ******************************************/
-Imd::~Imd() {
+Inverter::~Inverter() {
     if (taskHandle != NULL) {
         vTaskDelete(taskHandle);
     }
@@ -26,7 +26,7 @@ Imd::~Imd() {
  * @param None
  * @return None
  ******************************************/
-void IMD::startTask() {
+void Inverter::startTask() {
     xTaskCreate(
         taskFunction,       // Task function
         "IMD Task",         // Task name
@@ -45,8 +45,8 @@ void IMD::startTask() {
  * @param pvParameters: Unused
  * @return None
  ******************************************/
-void Imd::taskFunction(void *pvParameters) {
-    Imd *imd = static_cast<Imd*>(pvParameters);
+void Inverter::taskFunction(void *pvParameters) {
+    //Imd *imd = static_cast<Imd*>(pvParameters);
     while (true) {
         // our Code
         vTaskDelay(pdMS_TO_TICKS(1000));

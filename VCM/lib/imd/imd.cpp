@@ -26,7 +26,7 @@ Imd::~Imd() {
  * @param None
  * @return None
  ******************************************/
-void IMD::startTask() {
+void Imd::startTask() {
     xTaskCreate(
         taskFunction,       // Task function
         "IMD Task",         // Task name

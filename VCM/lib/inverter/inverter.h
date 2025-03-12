@@ -1,20 +1,22 @@
-#ifndef IMD_H
-#define IMD_H
+#ifndef INVERTER_H
+#define INVERTER_H
 
 // Add all includes here
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 
-class IMD {
+class Inverter {
 public:
-    IMD();
-    ~IMD();
+    Inverter();
+    ~Inverter();
 
     void startTask();
     static void taskFunction(void *pvParameters);
 
 private:
     TaskHandle_t taskHandle;
+    static const int TASK_STACK_SIZE = 2048;
+    static const int TASK_PRIORITY = 5;
 };
 
 #endif // IMD_H
