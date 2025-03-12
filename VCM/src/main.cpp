@@ -16,7 +16,7 @@ QueueHandle_t uartQueue;
 
 // Initialize task classes
 Dashboard dashboard;
-IMD imd;
+//Imd imd;
 Inverter inverter;
 
 struct CANMessage {
@@ -38,14 +38,14 @@ struct DashMessage {
 void setup() {
     Serial.begin(115200);
 
-    canQueue = xQueueCreate(10, sizeof(CANMessage));
-    dashQueue = xQueueCreate(5, sizeof(DashMessage));
-    uartQueue = xQueueCreate(5, sizeof(DashMessage));
+    // canQueue = xQueueCreate(10, sizeof(CANMessage));
+    // dashQueue = xQueueCreate(5, sizeof(DashMessage));
+    // uartQueue = xQueueCreate(5, sizeof(DashMessage));
     
     dashboard.initUart();
     dashboard.startTask();
 
-    imd.startTask();
+    //imd.startTask();
 
     inverter.startTask();
 }

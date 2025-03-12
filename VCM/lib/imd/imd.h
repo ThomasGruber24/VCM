@@ -5,16 +5,18 @@
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 
-class IMD {
+class Imd {
 public:
-    IMD();
-    ~IMD();
+    Imd();
+    ~Imd();
 
     void startTask();
     static void taskFunction(void *pvParameters);
 
 private:
     TaskHandle_t taskHandle;
+    static const int TASK_STACK_SIZE = 2048;
+    static const int TASK_PRIORITY = 5;
 };
 
 #endif // IMD_H
