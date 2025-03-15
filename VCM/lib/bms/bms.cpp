@@ -1,15 +1,9 @@
-#include <ESP32-TWAI-CAN.hpp>
 #include "bms.h"
+#include "driver/twai.h"  // ESP32 native CAN driver
 
 #define CAN_TX 16
 #define CAN_RX 17
 
-
-/*************************
-Here is our constructor and destructor.
-What this does is it will initialize
-
-**************************/
 BMS::BMS() : taskHandle(NULL) {}
 
 BMS::~BMS() {
@@ -38,28 +32,31 @@ void BMS::taskFunction(void *pvParameters) {
     vTaskDelete(NULL);
 }
 
+// Initialize the ESP32 CAN (TWAI) driver
 void BMS::initializeCAN() {
-    ESP32Can.setPins(CAN_TX, CAN_RX);
-    ESP32Can.setRxQueueSize(10);
-    ESP32Can.setTxQueueSize(10);
-    ESP32Can.setSpeed(ESP32Can.convertSpeed(500));
+    twai_general_config_t g_config = TWAI_GENERAL_CONFIG_DEFAULT((gpio_num_t)CAN_TX, (gpio_num_t)CAN_RX, TWAI_MODE_NORMAL);
+    twai_timing_config_t t_config = TWAI_TIMING_CONFIG_500KBITS(); // Set baud rate to 500 kbps
+    twai_filter_config_t f_config = TWAI_FILTER_CONFIG_ACCEPT_ALL(); // Accept all messages
 
-    if (ESP32Can.begin()) {
+    if (twai_driver_install(&g_config, &t_config, &f_config) == ESP_OK &&
+        twai_start() == ESP_OK) {
         Serial.println("CAN initialized successfully.");
     } else {
         Serial.println("CAN initialization failed!");
     }
 }
 
+// Read a CAN message
 void BMS::readCANData() {
-    CanFrame rxFrame;
-    if (ESP32Can.readFrame(rxFrame, 1000)) {
-        Serial.printf("Received CAN frame: ID = 0x%03X\n", rxFrame.identifier);
-        parseCANMessage(rxFrame);
+    twai_message_t rxMessage;
+    if (twai_receive(&rxMessage, pdMS_TO_TICKS(1000)) == ESP_OK) {
+        Serial.printf("Received CAN frame: ID = 0x%03X\n", rxMessage.identifier);
+        parseCANMessage(rxMessage);
     }
 }
 
-void BMS::parseCANMessage(const CanFrame &frame) {
+// Parse received CAN messages
+void BMS::parseCANMessage(const twai_message_t &frame) {
     switch (frame.identifier) {
         case 0x6B0: // Example: Pack Voltage
             packVoltage = (frame.data[0] << 8 | frame.data[1]) * 0.1; // Convert to Volts
@@ -79,6 +76,7 @@ void BMS::parseCANMessage(const CanFrame &frame) {
     }
 }
 
+// Getter functions
 float BMS::getPackVoltage() { return packVoltage; }
 float BMS::getPackCurrent() { return packCurrent; }
 uint8_t BMS::getStateOfCharge() { return stateOfCharge; }
