@@ -96,21 +96,200 @@ Then we print this to the Serial Monitor
 // Parse received CAN messages
 void BMS::parseCANMessage(const twai_message_t &frame) {
     switch (frame.identifier) {
-        case 0x6B0: // Example: Pack Voltage
-            packVoltage = (frame.data[0] << 8 | frame.data[1]) * 0.1; // Convert to Volts
-            Serial.printf("Pack Voltage: %.1f V\n", packVoltage);
+
+        // Pack Stats
+        
+ case 0x001: {  // Pack Instantaneous Voltage and Current
+                float packVoltage = ((frame.data[0] << 8) | frame.data[1]) * 0.1;  // Convert to Volts
+                float packCurrent = ((frame.data[2] << 8) | frame.data[3]) * 0.1;  // Convert to Amps
+                float packAmpHours = ((frame.data[4] << 8) | frame.data[5]) * 0.1; // Amp-hour capacity
+
+                Serial.printf("Pack Voltage: %.1f V\n", packVoltage);
+                Serial.printf("Pack Current: %.1f A\n", packCurrent);
+                Serial.printf("Pack Amp-hours: %.1f Ah\n", packAmpHours);
+                break;
+            }
+            
+            case 0x002: {  // Failsafe & DTC Flags
+                uint16_t dtcFlags1 = (frame.data[1] << 8) | frame.data[2];
+                uint16_t dtcFlags2 = (frame.data[3] << 8) | frame.data[4];
+                float currentLimit = frame.data[5] * 0.1;  // Convert to Amps
+
+                Serial.printf("DTC Flags #1: 0x%04X\n", dtcFlags1);
+                Serial.printf("DTC Flags #2: 0x%04X\n", dtcFlags2);
+                Serial.printf("Current Limit: %.1f A\n", currentLimit);
+                break;
+            }
+
+            case 0x003: {  // MPE State
+                uint8_t mpeState = frame.data[0];
+                Serial.printf("MPE State: %d\n", mpeState);
+                break;
+            }
+
+            case 0x004: {  // High and Low Cell Voltages
+                float highCellVoltage = frame.data[0] * 0.001;  // Convert mV to V
+                float lowCellVoltage = frame.data[1] * 0.001;   // Convert mV to V
+
+                Serial.printf("High Cell Voltage: %.3f V\n", highCellVoltage);
+                Serial.printf("Low Cell Voltage: %.3f V\n", lowCellVoltage);
+                break;
+            }
+
+            case 0x005: {  // Constant Value
+                uint8_t constantValue = frame.data[0];
+                Serial.printf("Constant Value: %d\n", constantValue);
+                break;
+            }
+
+            case 0x202: {  // Dynamic Charge Limits
+                float packDCL = frame.data[0] * 0.1;  // Convert to Amps
+                float packCCL = frame.data[1] * 0.1;  // Convert to Amps
+
+                Serial.printf("Pack DCL: %.1f A\n", packDCL);
+                Serial.printf("Pack CCL: %.1f A\n", packCCL);
+                break;
+            }
+
+            case 0x355: {  // Pack SOC, Health, and Temperature
+                uint8_t packSOC = frame.data[0];  // 0-100%
+                uint8_t packHealth = frame.data[1];  // 0-100%
+
+                Serial.printf("Pack SOC: %d%%\n", packSOC);
+                Serial.printf("Pack Health: %d%%\n", packHealth);
+                break;
+            }
+
+        case 0x006: {  // Pack Charge/Discharge Limits
+                float packDCL = frame.data[0] * 0.1;  
+                float packCCL = frame.data[1] * 0.1;  
+                float packCurrent = ((frame.data[2] << 8) | frame.data[3]) * 0.1;  
+                float avgCurrent = ((frame.data[4] << 8) | frame.data[5]) * 0.1;  
+
+                Serial.printf("Pack DCL: %.1f A\n", packDCL);
+                Serial.printf("Pack CCL: %.1f A\n", packCCL);
+                Serial.printf("Pack Current: %.1f A\n", packCurrent);
+                Serial.printf("Average Current: %.1f A\n", avgCurrent);
+                break;
+            }
+
+            case 0x351: {  // Maximum and Minimum Pack Voltage
+                float maxPackVoltage = ((frame.data[0] << 8) | frame.data[1]) * 0.001;  
+                float packDCL = frame.data[2] * 0.1;
+                float minPackVoltage = ((frame.data[3] << 8) | frame.data[4]) * 0.001;  
+
+                Serial.printf("Max Pack Voltage: %.3f V\n", maxPackVoltage);
+                Serial.printf("Pack DCL: %.1f A\n", packDCL);
+                Serial.printf("Min Pack Voltage: %.3f V\n", minPackVoltage);
+                break;
+            }
+
+            case 0x1806E7F4: {  // Maximum Pack Voltage + Custom Flag
+                float maxPackVoltage = ((frame.data[0] << 8) | frame.data[1]) * 0.001;
+                uint8_t customFlag = frame.data[2];
+
+                Serial.printf("Max Pack Voltage: %.3f V\n", maxPackVoltage);
+                Serial.printf("Custom Flag: %d\n", customFlag);
+                break;
+            }
+
+            case 0x1806E5F4: {  // Maximum Cell Voltage + Custom Flag
+                float maxCellVoltage = ((frame.data[0] << 8) | frame.data[1]) * 0.001;
+                uint8_t customFlag = frame.data[2];
+
+                Serial.printf("Max Cell Voltage: %.3f V\n", maxCellVoltage);
+                Serial.printf("Custom Flag: %d\n", customFlag);
+                break;
+            }
+
+            case 0x1806E9F4: {  // Maximum Cell Voltage + Custom Flag (Duplicate but included for logging)
+                float maxCellVoltage = ((frame.data[0] << 8) | frame.data[1]) * 0.001;
+                uint8_t customFlag = frame.data[2];
+
+                Serial.printf("Max Cell Voltage: %.3f V\n", maxCellVoltage);
+                Serial.printf("Custom Flag: %d\n", customFlag);
+                break;
+            }
+
+            case 0x18FF50E5: {  // Blank Message (Log presence)
+                Serial.println("Received Blank CAN Message.");
+                break;
+            }
+
+
+
+        // Fault Codes
+
+        case 0x0A1E:
+            Serial.println("Fault: Internal Communication Fault");
             break;
-        case 0x6B1: // Example: Pack Current
-            packCurrent = (frame.data[0] << 8 | frame.data[1]) * 0.1;
-            Serial.printf("Pack Current: %.1f A\n", packCurrent);
+        case 0x0A00:
+            Serial.println("Fault: Internal Conversion Fault");
             break;
-        case 0x6B2: // Example: State of Charge
-            stateOfCharge = frame.data[0];
-            Serial.printf("State of Charge: %d%%\n", stateOfCharge);
+        case 0x0A80:
+            Serial.println("Fault: Weak Cell Fault");
             break;
-        default:
+        case 0x0AFA:
+            Serial.println("Fault: Low Cell Voltage Fault");
+            break;
+        case 0x0A04:
+            Serial.println("Fault: Open Wiring Fault");
+            break;
+        case 0x0AC0:
+            Serial.println("Fault: Current Sensor Fault");
+            break;
+        case 0x0A01:
+            Serial.println("Fault: Pack Voltage Sensor Fault");
+            break;
+        case 0x0A02:
+            Serial.println("Fault: Weak Pack Fault");
+            break;
+        case 0x0A03:
+            Serial.println("Fault: Voltage Redundancy Fault");
+            break;
+        case 0x0A81:
+            Serial.println("Fault: Fan Monitor Fault");
+            break;
+        case 0x0A9C:
+            Serial.println("Fault: Thermistor Fault");
+            break;
+        case 0x100:
+            Serial.println("Fault: CANBUS Communications Fault");
+            break;
+        case 0x0560:
+            Serial.println("Fault: Always-On Supply Fault");
+            break;
+        case 0x0AA6:
+            Serial.println("Fault: High Voltage Isolation Fault");
+            break;
+        case 0x0A05:
+            Serial.println("Fault: 12V Power Supply Fault");
+            break;
+        case 0x0AA6:
+            Serial.println("Fault: Charge Limit Enforcement Fault");
+            break;
+        case 0x0A07:
+            Serial.println("Fault: Discharge Limit Enforcement Fault");
+            break;
+        case 0x0A08:
+            Serial.println("Fault: Charger Safety Relay Fault");
+            break;
+        case 0x0A09:
+            Serial.println("Fault: Internal Memory Fault");
+            break;
+        case 0x0A0A:
+            Serial.println("Fault: Internal Thermistor Fault");
+            break;
+        case 0x0A0B:
+            Serial.println("Fault: Internal Logic Fault");
+            break;
+
+        // Unknown Code
+
+         default:
             Serial.println("Unknown CAN message received.");
             break;
+
     }
 }
 
