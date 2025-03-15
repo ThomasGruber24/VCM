@@ -96,6 +96,9 @@ Then we print this to the Serial Monitor
 // Parse received CAN messages
 void BMS::parseCANMessage(const twai_message_t &frame) {
     switch (frame.identifier) {
+
+        // Pack Stats
+        
         case 0x6B0: // Example: Pack Voltage
             packVoltage = (frame.data[0] << 8 | frame.data[1]) * 0.1; // Convert to Volts
             Serial.printf("Pack Voltage: %.1f V\n", packVoltage);
@@ -108,9 +111,79 @@ void BMS::parseCANMessage(const twai_message_t &frame) {
             stateOfCharge = frame.data[0];
             Serial.printf("State of Charge: %d%%\n", stateOfCharge);
             break;
-        default:
+
+        // Fault Codes
+
+        case 0x0A1E:
+            Serial.println("Fault: Internal Communication Fault");
+            break;
+        case 0x0A00:
+            Serial.println("Fault: Internal Conversion Fault");
+            break;
+        case 0x0A80:
+            Serial.println("Fault: Weak Cell Fault");
+            break;
+        case 0x0AFA:
+            Serial.println("Fault: Low Cell Voltage Fault");
+            break;
+        case 0x0A04:
+            Serial.println("Fault: Open Wiring Fault");
+            break;
+        case 0x0AC0:
+            Serial.println("Fault: Current Sensor Fault");
+            break;
+        case 0x0A01:
+            Serial.println("Fault: Pack Voltage Sensor Fault");
+            break;
+        case 0x0A02:
+            Serial.println("Fault: Weak Pack Fault");
+            break;
+        case 0x0A03:
+            Serial.println("Fault: Voltage Redundancy Fault");
+            break;
+        case 0x0A81:
+            Serial.println("Fault: Fan Monitor Fault");
+            break;
+        case 0x0A9C:
+            Serial.println("Fault: Thermistor Fault");
+            break;
+        case 0x100:
+            Serial.println("Fault: CANBUS Communications Fault");
+            break;
+        case 0x0560:
+            Serial.println("Fault: Always-On Supply Fault");
+            break;
+        case 0x0AA6:
+            Serial.println("Fault: High Voltage Isolation Fault");
+            break;
+        case 0x0A05:
+            Serial.println("Fault: 12V Power Supply Fault");
+            break;
+        case 0x0AA6:
+            Serial.println("Fault: Charge Limit Enforcement Fault");
+            break;
+        case 0x0A07:
+            Serial.println("Fault: Discharge Limit Enforcement Fault");
+            break;
+        case 0x0A08:
+            Serial.println("Fault: Charger Safety Relay Fault");
+            break;
+        case 0x0A09:
+            Serial.println("Fault: Internal Memory Fault");
+            break;
+        case 0x0A0A:
+            Serial.println("Fault: Internal Thermistor Fault");
+            break;
+        case 0x0A0B:
+            Serial.println("Fault: Internal Logic Fault");
+            break;
+
+        // Unknown Code
+
+         default:
             Serial.println("Unknown CAN message received.");
             break;
+
     }
 }
 
