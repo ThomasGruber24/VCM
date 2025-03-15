@@ -160,6 +160,63 @@ void BMS::parseCANMessage(const twai_message_t &frame) {
                 break;
             }
 
+        case 0x006: {  // Pack Charge/Discharge Limits
+                float packDCL = frame.data[0] * 0.1;  
+                float packCCL = frame.data[1] * 0.1;  
+                float packCurrent = ((frame.data[2] << 8) | frame.data[3]) * 0.1;  
+                float avgCurrent = ((frame.data[4] << 8) | frame.data[5]) * 0.1;  
+
+                Serial.printf("Pack DCL: %.1f A\n", packDCL);
+                Serial.printf("Pack CCL: %.1f A\n", packCCL);
+                Serial.printf("Pack Current: %.1f A\n", packCurrent);
+                Serial.printf("Average Current: %.1f A\n", avgCurrent);
+                break;
+            }
+
+            case 0x351: {  // Maximum and Minimum Pack Voltage
+                float maxPackVoltage = ((frame.data[0] << 8) | frame.data[1]) * 0.001;  
+                float packDCL = frame.data[2] * 0.1;
+                float minPackVoltage = ((frame.data[3] << 8) | frame.data[4]) * 0.001;  
+
+                Serial.printf("Max Pack Voltage: %.3f V\n", maxPackVoltage);
+                Serial.printf("Pack DCL: %.1f A\n", packDCL);
+                Serial.printf("Min Pack Voltage: %.3f V\n", minPackVoltage);
+                break;
+            }
+
+            case 0x1806E7F4: {  // Maximum Pack Voltage + Custom Flag
+                float maxPackVoltage = ((frame.data[0] << 8) | frame.data[1]) * 0.001;
+                uint8_t customFlag = frame.data[2];
+
+                Serial.printf("Max Pack Voltage: %.3f V\n", maxPackVoltage);
+                Serial.printf("Custom Flag: %d\n", customFlag);
+                break;
+            }
+
+            case 0x1806E5F4: {  // Maximum Cell Voltage + Custom Flag
+                float maxCellVoltage = ((frame.data[0] << 8) | frame.data[1]) * 0.001;
+                uint8_t customFlag = frame.data[2];
+
+                Serial.printf("Max Cell Voltage: %.3f V\n", maxCellVoltage);
+                Serial.printf("Custom Flag: %d\n", customFlag);
+                break;
+            }
+
+            case 0x1806E9F4: {  // Maximum Cell Voltage + Custom Flag (Duplicate but included for logging)
+                float maxCellVoltage = ((frame.data[0] << 8) | frame.data[1]) * 0.001;
+                uint8_t customFlag = frame.data[2];
+
+                Serial.printf("Max Cell Voltage: %.3f V\n", maxCellVoltage);
+                Serial.printf("Custom Flag: %d\n", customFlag);
+                break;
+            }
+
+            case 0x18FF50E5: {  // Blank Message (Log presence)
+                Serial.println("Received Blank CAN Message.");
+                break;
+            }
+
+
 
         // Fault Codes
 
