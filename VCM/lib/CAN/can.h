@@ -9,7 +9,7 @@
 
 class Can {
 public:
-    Can();
+    Can(QueueHandle_t rxQueue);
     ~Can();
 
     void startTask();
@@ -21,15 +21,16 @@ private:
     static const int CAN_TX = 21;
     static const int CAN_RX	= 47;
     // static SemaphoreHandle_t serialMutex;
-
+    
     // CanFrame is a CAN data struct defined by included library
     CanFrame rxFrame;
     CanFrame txFrame;
 
     TaskHandle_t taskHandle;
+    QueueHandle_t rxQueue;
 
     CanFrame createPacket(uint32_t frameID, uint8_t mode, uint8_t PID, uint8_t dataByte1, uint8_t dataByte2);
-    
+    void canInit();
 };
 
 #endif // CAN_H

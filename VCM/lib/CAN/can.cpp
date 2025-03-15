@@ -2,7 +2,7 @@
 
 // SemaphoreHandle_t Can::serialMutex = NULL;
 
-Can::Can() : taskHandle(NULL) {}
+Can::Can(QueueHandle_t queue) : taskHandle(NULL), rxQueue(queue) {}
 
 Can::~Can() {
     if (taskHandle != NULL) {
@@ -23,6 +23,7 @@ void Can::startTask() {
 
 void Can::taskFunction(void *pvParameters) {
     Can *can = static_cast<Can*>(pvParameters);  // Convert void* to Can*
+    can->canInit();
 
     while (true) {
         static uint32_t lastStamp = 0;
@@ -45,18 +46,24 @@ void Can::taskFunction(void *pvParameters) {
         if (ESP32Can.readFrame(can->rxFrame, 1000)) {
             Serial.printf("Received frame: %03X  \r\n", can->rxFrame.identifier);
 
-            if (can->rxFrame.identifier == 0x7E8) {   // Standard OBD2 response ID
-                Serial.printf("Data Received \n");
-
-                int rpm = ((can->rxFrame.data[3] * 256) + can->rxFrame.data[4]) / 4;
-                Serial.printf("Engine RPM: %d \n", rpm);
-
-                if (rpm > 600) {
-                    // rgbLedWrite(38, 60, 0, 0);
-                } else {
-                    // rgbLedWrite(38, 0, 0, 0);
-                }
+            // Send frame to queue to 
+            if (xQueueSend(can->rxQueue, &can->rxFrame, portMAX_DELAY) == pdTRUE) {
+                Serial.println("CAN frame added to queue.");
+            } else {
+                Serial.println("Failed to add CAN frame to queue!");
             }
+            // if (can->rxFrame.identifier == 0x7E8) {   // Standard OBD2 response ID
+            //     Serial.printf("Data Received \n");
+
+            //     int rpm = ((can->rxFrame.data[3] * 256) + can->rxFrame.data[4]) / 4;
+            //     Serial.printf("Engine RPM: %d \n", rpm);
+
+            //     if (rpm > 600) {
+            //         // rgbLedWrite(38, 60, 0, 0);
+            //     } else {
+            //         // rgbLedWrite(38, 0, 0, 0);
+            //     }
+            // }
         }
 
         vTaskDelay(pdMS_TO_TICKS(1000));
@@ -79,4 +86,25 @@ CanFrame Can::createPacket(uint32_t frameID, uint8_t mode, uint8_t PID, uint8_t 
     packet.data[6] = 0;
     packet.data[7] = 0;
     return packet;                  // timeout is 1ms
+}
+
+void Can::canInit() {
+    // Set the pins
+    ESP32Can.setPins (CAN_TX, CAN_RX);
+
+    ESP32Can.setRxQueueSize(5);
+    ESP32Can.setTxQueueSize(5);
+
+    ESP32Can.setSpeed(ESP32Can.convertSpeed(500));
+
+    if (ESP32Can.begin()) {
+
+        Serial.println ("CAN initialized");
+
+    }
+    else {
+
+        Serial.println ("CAN failure");
+
+    }
 }

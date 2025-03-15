@@ -17,7 +17,6 @@ QueueHandle_t uartQueue;
 
 // Initialize task classes
 Dashboard dashboard;
-Can can;
 //Imd imd;
 // Inverter inverter;
 
@@ -38,11 +37,21 @@ struct DashMessage {
  * @brief Initializes the CAN bus and tasks
  ******************************************/
 void setup() {
-    // canQueue = xQueueCreate(10, sizeof(CANMessage));
+    dashboard.initUart();
+
+    canQueue = xQueueCreate(10, sizeof(CanFrame));
     // dashQueue = xQueueCreate(5, sizeof(DashMessage));
     // uartQueue = xQueueCreate(5, sizeof(DashMessage));
+    if (canQueue == NULL) {
+        Serial.println("Failed to create CAN queue!");
+        return;
+    } else {
+        Serial.println("CAN queue created successfully!");
+    }
+
+    Can can(canQueue);
+
     
-    dashboard.initUart();
     dashboard.startTask();
 
     can.startTask();
@@ -57,5 +66,9 @@ void setup() {
  * @brief Main loop that does nothing
  ******************************************/
 void loop() {
-    vTaskDelay(portMAX_DELAY);
+    // vTaskDelay(portMAX_DELAY);
+    CanFrame receivedFrame;
+    if (xQueueReceive(canQueue, &receivedFrame, pdMS_TO_TICKS(500)) == pdTRUE) {
+        Serial.printf("Processing CAN frame: %03X\n", receivedFrame.identifier);
+    }
 }
