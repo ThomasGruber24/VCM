@@ -1,5 +1,7 @@
 #include "dashboard.h"
 
+SemaphoreHandle_t Dashboard::serialMutex = NULL;
+
 Dashboard::Dashboard() : taskHandle(NULL) {}
 
 Dashboard::~Dashboard() {
@@ -9,17 +11,16 @@ Dashboard::~Dashboard() {
 }
 
 void Dashboard::initUart() {
-    // const uart_config_t uart_config = {
-    //     .baud_rate = BAUD_RATE,
-    //     .data_bits = UART_DATA_8_BITS,
-    //     .parity = UART_PARITY_DISABLE,
-    //     .stop_bits = UART_STOP_BITS_1,
-    //     .flow_ctrl = UART_HW_FLOWCTRL_DISABLE
-    // };
-    // uart_param_config(UART_NUM, &uart_config);
-    // uart_set_pin(UART_NUM, TX_PIN, RX_PIN, UART_PIN_NO_CHANGE, UART_PIN_NO_CHANGE);
-    // uart_driver_install(UART_NUM, 1024 * 2, 0, 0, NULL, 0);
+    // Initialize UART0 (default Serial)
     Serial.begin(BAUD_RATE);
+    delay(100); // Short delay to ensure serial is ready
+    
+    if (serialMutex == NULL) {
+        serialMutex = xSemaphoreCreateMutex();
+        if (serialMutex == NULL) {
+            Serial.println("Failed to create serial mutex");
+        }
+    }
 }
 
 void Dashboard::startTask() {
@@ -35,10 +36,16 @@ void Dashboard::startTask() {
 
 void Dashboard::taskFunction(void *pvParameters) {
     Dashboard *dashboard = static_cast<Dashboard*>(pvParameters);
+    
     while (true) {
-        Serial.println("Hello!");
+        if (xSemaphoreTake(serialMutex, portMAX_DELAY) == pdTRUE) {
+            Serial.write("Dashboard Task Running\n", 23);
+            // Serial.flush();
+            // Release the mutex after printing
+            xSemaphoreGive(serialMutex);
+        }
         vTaskDelay(pdMS_TO_TICKS(1000));
     }
 
-    //vTaskDelete(NULL);
+    vTaskDelete(NULL);
 }

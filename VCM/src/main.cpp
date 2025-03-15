@@ -8,6 +8,7 @@
 #include "dashboard.h"
 #include "imd.h" 
 #include "inverter.h"
+#include "can.h"
 
 // Queue Handles
 QueueHandle_t canQueue;
@@ -16,8 +17,9 @@ QueueHandle_t uartQueue;
 
 // Initialize task classes
 Dashboard dashboard;
+Can can;
 //Imd imd;
-Inverter inverter;
+// Inverter inverter;
 
 struct CANMessage {
     unsigned long id;
@@ -36,8 +38,6 @@ struct DashMessage {
  * @brief Initializes the CAN bus and tasks
  ******************************************/
 void setup() {
-    Serial.begin(115200);
-
     // canQueue = xQueueCreate(10, sizeof(CANMessage));
     // dashQueue = xQueueCreate(5, sizeof(DashMessage));
     // uartQueue = xQueueCreate(5, sizeof(DashMessage));
@@ -45,9 +45,11 @@ void setup() {
     dashboard.initUart();
     dashboard.startTask();
 
+    can.startTask();
+
     //imd.startTask();
 
-    inverter.startTask();
+    // inverter.startTask();
 }
 
 /******************************************

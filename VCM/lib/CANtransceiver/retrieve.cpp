@@ -58,7 +58,6 @@ void setup() {
 
 // Switch MCU roles by commenting out here
 void loop() {
-
   canRetriever();
 
 }
