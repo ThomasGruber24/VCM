@@ -19,7 +19,11 @@ BMS::~BMS() {
     }
 }
 
-/******************************************
+/*****************************************
+Creates a FreeRTOS task "BMS Task" Then
+continously calls taskFunction() to read
+CAN data
+*****************************************/
 
 void BMS::startTask() {
     xTaskCreate(
@@ -32,6 +36,12 @@ void BMS::startTask() {
     );
 }
 
+/*****************************************
+Runs in a 500ms continous loop
+Calls readCANData for new messages
+Delays for 500ms between loops to avoid CPU overload
+*****************************************/
+
 void BMS::taskFunction(void *pvParameters) {
     BMS *bms = static_cast<BMS*>(pvParameters);
     while (true) {
@@ -40,6 +50,15 @@ void BMS::taskFunction(void *pvParameters) {
     }
     vTaskDelete(NULL);
 }
+
+/*****************************************
+Configures CAN then Sets TX = GPIO16 and RX to GPIO 17
+Initiates TWAI_MODE_NORMAL which is the standard two-wire CAN mode
+Sets CAN speed to 500kbps
+Uses TWAI filter to accept all can messages
+This can be custimezed for specific message IDs
+Installs and starts CAN Driver
+*****************************************/
 
 // Initialize the ESP32 CAN (TWAI) driver
 void BMS::initializeCAN() {
@@ -55,6 +74,11 @@ void BMS::initializeCAN() {
     }
 }
 
+/*****************************************
+This is going to store recieved data and then reads from CAN bus
+If the message is recieved, the ID prints and is sent to parseCANMessage
+*****************************************/
+
 // Read a CAN message
 void BMS::readCANData() {
     twai_message_t rxMessage;
@@ -63,6 +87,11 @@ void BMS::readCANData() {
         parseCANMessage(rxMessage);
     }
 }
+
+/*****************************************
+Here we extract and decode the data to handle different CAN message IDs
+Then we print this to the Serial Monitor
+*****************************************/
 
 // Parse received CAN messages
 void BMS::parseCANMessage(const twai_message_t &frame) {
@@ -84,6 +113,11 @@ void BMS::parseCANMessage(const twai_message_t &frame) {
             break;
     }
 }
+
+/*****************************************
+Here we allow for other parts of the ESP32
+to have access to this information
+*****************************************/
 
 // Getter functions
 float BMS::getPackVoltage() { return packVoltage; }
