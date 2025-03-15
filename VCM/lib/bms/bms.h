@@ -1,20 +1,29 @@
-#ifndef IMD_H
-#define IMD_H
+#ifndef BMS_H
+#define BMS_H
 
-// Add all includes here
-#include "freertos/FreeRTOS.h"
-#include "freertos/task.h"
+#include <Arduino.h>
 
-class IMD {
+class BMS {
 public:
-    IMD();
-    ~IMD();
+    BMS();
+    ~BMS();
 
     void startTask();
-    static void taskFunction(void *pvParameters);
+    void initializeCAN();
+    void readCANData();
+    void parseCANMessage(const CanFrame &frame);
+
+    float getPackVoltage();
+    float getPackCurrent();
+    uint8_t getStateOfCharge();
 
 private:
+    static void taskFunction(void *pvParameters);
+
     TaskHandle_t taskHandle;
+    float packVoltage = 0.0;
+    float packCurrent = 0.0;
+    uint8_t stateOfCharge = 0;
 };
 
-#endif // IMD_H
+#endif
