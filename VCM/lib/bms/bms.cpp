@@ -4,6 +4,13 @@
 #define CAN_TX 16
 #define CAN_RX 17
 
+
+
+/******************************************
+Below we have our constructor and destructor
+these allow us to initialize the taskhandle
+or delete the task if running
+*******************************************/
 BMS::BMS() : taskHandle(NULL) {}
 
 BMS::~BMS() {
@@ -11,6 +18,8 @@ BMS::~BMS() {
         vTaskDelete(taskHandle);
     }
 }
+
+/******************************************
 
 void BMS::startTask() {
     xTaskCreate(
