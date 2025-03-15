@@ -99,18 +99,67 @@ void BMS::parseCANMessage(const twai_message_t &frame) {
 
         // Pack Stats
         
-        case 0x6B0: // Example: Pack Voltage
-            packVoltage = (frame.data[0] << 8 | frame.data[1]) * 0.1; // Convert to Volts
-            Serial.printf("Pack Voltage: %.1f V\n", packVoltage);
-            break;
-        case 0x6B1: // Example: Pack Current
-            packCurrent = (frame.data[0] << 8 | frame.data[1]) * 0.1;
-            Serial.printf("Pack Current: %.1f A\n", packCurrent);
-            break;
-        case 0x6B2: // Example: State of Charge
-            stateOfCharge = frame.data[0];
-            Serial.printf("State of Charge: %d%%\n", stateOfCharge);
-            break;
+ case 0x001: {  // Pack Instantaneous Voltage and Current
+                float packVoltage = ((frame.data[0] << 8) | frame.data[1]) * 0.1;  // Convert to Volts
+                float packCurrent = ((frame.data[2] << 8) | frame.data[3]) * 0.1;  // Convert to Amps
+                float packAmpHours = ((frame.data[4] << 8) | frame.data[5]) * 0.1; // Amp-hour capacity
+
+                Serial.printf("Pack Voltage: %.1f V\n", packVoltage);
+                Serial.printf("Pack Current: %.1f A\n", packCurrent);
+                Serial.printf("Pack Amp-hours: %.1f Ah\n", packAmpHours);
+                break;
+            }
+            
+            case 0x002: {  // Failsafe & DTC Flags
+                uint16_t dtcFlags1 = (frame.data[1] << 8) | frame.data[2];
+                uint16_t dtcFlags2 = (frame.data[3] << 8) | frame.data[4];
+                float currentLimit = frame.data[5] * 0.1;  // Convert to Amps
+
+                Serial.printf("DTC Flags #1: 0x%04X\n", dtcFlags1);
+                Serial.printf("DTC Flags #2: 0x%04X\n", dtcFlags2);
+                Serial.printf("Current Limit: %.1f A\n", currentLimit);
+                break;
+            }
+
+            case 0x003: {  // MPE State
+                uint8_t mpeState = frame.data[0];
+                Serial.printf("MPE State: %d\n", mpeState);
+                break;
+            }
+
+            case 0x004: {  // High and Low Cell Voltages
+                float highCellVoltage = frame.data[0] * 0.001;  // Convert mV to V
+                float lowCellVoltage = frame.data[1] * 0.001;   // Convert mV to V
+
+                Serial.printf("High Cell Voltage: %.3f V\n", highCellVoltage);
+                Serial.printf("Low Cell Voltage: %.3f V\n", lowCellVoltage);
+                break;
+            }
+
+            case 0x005: {  // Constant Value
+                uint8_t constantValue = frame.data[0];
+                Serial.printf("Constant Value: %d\n", constantValue);
+                break;
+            }
+
+            case 0x202: {  // Dynamic Charge Limits
+                float packDCL = frame.data[0] * 0.1;  // Convert to Amps
+                float packCCL = frame.data[1] * 0.1;  // Convert to Amps
+
+                Serial.printf("Pack DCL: %.1f A\n", packDCL);
+                Serial.printf("Pack CCL: %.1f A\n", packCCL);
+                break;
+            }
+
+            case 0x355: {  // Pack SOC, Health, and Temperature
+                uint8_t packSOC = frame.data[0];  // 0-100%
+                uint8_t packHealth = frame.data[1];  // 0-100%
+
+                Serial.printf("Pack SOC: %d%%\n", packSOC);
+                Serial.printf("Pack Health: %d%%\n", packHealth);
+                break;
+            }
+
 
         // Fault Codes
 
