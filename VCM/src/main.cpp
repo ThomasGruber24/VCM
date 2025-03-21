@@ -19,6 +19,8 @@ QueueHandle_t uartQueue;
 Dashboard dashboard;
 //Imd imd;
 // Inverter inverter;
+Can can;
+
 
 struct CANMessage {
     unsigned long id;
@@ -49,8 +51,7 @@ void setup() {
         Serial.println("CAN queue created successfully!");
     }
 
-    Can can(canQueue);
-
+    can.setQueue(canQueue);
     
     dashboard.startTask();
 
@@ -66,9 +67,5 @@ void setup() {
  * @brief Main loop that does nothing
  ******************************************/
 void loop() {
-    // vTaskDelay(portMAX_DELAY);
-    CanFrame receivedFrame;
-    if (xQueueReceive(canQueue, &receivedFrame, pdMS_TO_TICKS(500)) == pdTRUE) {
-        Serial.printf("Processing CAN frame: %03X\n", receivedFrame.identifier);
-    }
+    vTaskDelay(portMAX_DELAY);
 }

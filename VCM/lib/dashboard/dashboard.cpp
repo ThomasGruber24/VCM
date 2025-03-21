@@ -13,8 +13,9 @@ Dashboard::~Dashboard() {
 void Dashboard::initUart() {
     // Initialize UART0 (default Serial)
     Serial.begin(BAUD_RATE);
+    Serial.println("Serial Initialized");
     delay(100); // Short delay to ensure serial is ready
-    
+
     if (serialMutex == NULL) {
         serialMutex = xSemaphoreCreateMutex();
         if (serialMutex == NULL) {

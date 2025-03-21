@@ -9,11 +9,13 @@
 
 class Can {
 public:
-    Can(QueueHandle_t rxQueue);
+    Can(QueueHandle_t queue = NULL);
     ~Can();
 
     void startTask();
+    // void canInit();
     static void taskFunction(void *pvParameters);
+    void setQueue(QueueHandle_t queue) { rxQueue = queue; }
 
 private:
     static const int TASK_STACK_SIZE = 4096;

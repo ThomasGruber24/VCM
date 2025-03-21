@@ -10,6 +10,12 @@ Can::~Can() {
     }
 }
 
+/******************************************
+ * startTask
+ * @brief Function to start the CAN task
+ * @param None
+ * @return None
+ ******************************************/
 void Can::startTask() {
     xTaskCreate(
         taskFunction,       // Task function
@@ -21,18 +27,19 @@ void Can::startTask() {
     );
 }
 
+/******************************************
+ * taskFunction
+ * @brief Task function for the CAN bus
+ * @param pvParameters: Task parameters
+ * @return None
+ ******************************************/
 void Can::taskFunction(void *pvParameters) {
     Can *can = static_cast<Can*>(pvParameters);  // Convert void* to Can*
     can->canInit();
 
     while (true) {
         static uint32_t lastStamp = 0;
-        // uint32_t currentStamp = millis();
 
-        // if (currentStamp - lastStamp > 1000) {   // Sends OBD2 request every second
-        // lastStamp = currentStamp;
-
-        // Use `can->` to access instance members
         can->txFrame = can->createPacket(0x7DF, 0x01, 0x0C, 0xAA, 0XAA);
 
         if (ESP32Can.writeFrame(can->txFrame)) {  // Request engine RPM data
@@ -40,7 +47,6 @@ void Can::taskFunction(void *pvParameters) {
         } else {
             Serial.printf("Failed to send frame \n");
         }
-        // }
 
         // Use `can->` for `rxFrame`
         if (ESP32Can.readFrame(can->rxFrame, 1000)) {
@@ -52,18 +58,6 @@ void Can::taskFunction(void *pvParameters) {
             } else {
                 Serial.println("Failed to add CAN frame to queue!");
             }
-            // if (can->rxFrame.identifier == 0x7E8) {   // Standard OBD2 response ID
-            //     Serial.printf("Data Received \n");
-
-            //     int rpm = ((can->rxFrame.data[3] * 256) + can->rxFrame.data[4]) / 4;
-            //     Serial.printf("Engine RPM: %d \n", rpm);
-
-            //     if (rpm > 600) {
-            //         // rgbLedWrite(38, 60, 0, 0);
-            //     } else {
-            //         // rgbLedWrite(38, 0, 0, 0);
-            //     }
-            // }
         }
 
         vTaskDelay(pdMS_TO_TICKS(1000));
@@ -72,6 +66,17 @@ void Can::taskFunction(void *pvParameters) {
     vTaskDelete(NULL);
 }
 
+
+/******************************************
+ * createPacket
+ * @brief Creates a CAN packet with the given parameters
+ * @param frameID: CAN frame ID
+ * @param mode: Mode of operation
+ * @param PID: Parameter ID
+ * @param dataByte1: First data byte
+ * @param dataByte2: Second data byte
+ * @return CanFrame: CAN frame with the given parameters
+ ******************************************/
 CanFrame Can::createPacket(uint32_t frameID, uint8_t mode, uint8_t PID, uint8_t dataByte1, uint8_t dataByte2) {
     CanFrame packet = { 0 };
     packet.identifier = frameID;    // Default OBD2 address
@@ -88,6 +93,12 @@ CanFrame Can::createPacket(uint32_t frameID, uint8_t mode, uint8_t PID, uint8_t 
     return packet;                  // timeout is 1ms
 }
 
+/******************************************
+ * canInit
+ * @brief Initializes the CAN bus
+ * @param None
+ * @return None
+ ******************************************/
 void Can::canInit() {
     // Set the pins
     ESP32Can.setPins (CAN_TX, CAN_RX);
