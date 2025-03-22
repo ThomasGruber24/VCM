@@ -1,29 +1,12 @@
 #include "bms.h"
-#include "driver/twai.h"  // ESP32 native CAN driver
 
-#define CAN_TX 16
-#define CAN_RX 17
-
-
-
-/******************************************
-Below we have our constructor and destructor
-these allow us to initialize the taskhandle
-or delete the task if running
-*******************************************/
-BMS::BMS() : taskHandle(NULL) {}
+BMS::BMS(QueueHandle_t queue) : taskHandle(NULL), rxQueue(queue) {}
 
 BMS::~BMS() {
     if (taskHandle != NULL) {
         vTaskDelete(taskHandle);
     }
 }
-
-/*****************************************
-Creates a FreeRTOS task "BMS Task" Then
-continously calls taskFunction() to read
-CAN data
-*****************************************/
 
 void BMS::startTask() {
     xTaskCreate(
@@ -36,12 +19,6 @@ void BMS::startTask() {
     );
 }
 
-/*****************************************
-Runs in a 500ms continous loop
-Calls readCANData for new messages
-Delays for 500ms between loops to avoid CPU overload
-*****************************************/
-
 void BMS::taskFunction(void *pvParameters) {
     BMS *bms = static_cast<BMS*>(pvParameters);
     while (true) {
@@ -51,47 +28,28 @@ void BMS::taskFunction(void *pvParameters) {
     vTaskDelete(NULL);
 }
 
-/*****************************************
-Configures CAN then Sets TX = GPIO16 and RX to GPIO 17
-Initiates TWAI_MODE_NORMAL which is the standard two-wire CAN mode
-Sets CAN speed to 500kbps
-Uses TWAI filter to accept all can messages
-This can be custimezed for specific message IDs
-Installs and starts CAN Driver
-*****************************************/
+void BMS::readCANData() {
+    twai_message_t rxMessage;
 
-// Initialize the ESP32 CAN (TWAI) driver
+    // Pull message from queue instead of CAN driver
+    if (xQueueReceive(rxQueue, &rxMessage, pdMS_TO_TICKS(1000)) == pdTRUE) {
+        Serial.printf("Received CAN frame from queue: ID = 0x%03X\n", rxMessage.identifier);
+        parseCANMessage(rxMessage);
+    }
+}
+
+// Optional: only needed if using BMS standalone
 void BMS::initializeCAN() {
-    twai_general_config_t g_config = TWAI_GENERAL_CONFIG_DEFAULT((gpio_num_t)CAN_TX, (gpio_num_t)CAN_RX, TWAI_MODE_NORMAL);
-    twai_timing_config_t t_config = TWAI_TIMING_CONFIG_500KBITS(); // Set baud rate to 500 kbps
-    twai_filter_config_t f_config = TWAI_FILTER_CONFIG_ACCEPT_ALL(); // Accept all messages
+    twai_general_config_t g_config = TWAI_GENERAL_CONFIG_DEFAULT((gpio_num_t)16, (gpio_num_t)17, TWAI_MODE_NORMAL);
+    twai_timing_config_t t_config = TWAI_TIMING_CONFIG_500KBITS();
+    twai_filter_config_t f_config = TWAI_FILTER_CONFIG_ACCEPT_ALL();
 
-    if (twai_driver_install(&g_config, &t_config, &f_config) == ESP_OK &&
-        twai_start() == ESP_OK) {
+    if (twai_driver_install(&g_config, &t_config, &f_config) == ESP_OK && twai_start() == ESP_OK) {
         Serial.println("CAN initialized successfully.");
     } else {
         Serial.println("CAN initialization failed!");
     }
 }
-
-/*****************************************
-This is going to store recieved data and then reads from CAN bus
-If the message is recieved, the ID prints and is sent to parseCANMessage
-*****************************************/
-
-// Read a CAN message
-void BMS::readCANData() {
-    twai_message_t rxMessage;
-    if (twai_receive(&rxMessage, pdMS_TO_TICKS(1000)) == ESP_OK) {
-        Serial.printf("Received CAN frame: ID = 0x%03X\n", rxMessage.identifier);
-        parseCANMessage(rxMessage);
-    }
-}
-
-/*****************************************
-Here we extract and decode the data to handle different CAN message IDs
-Then we print this to the Serial Monitor
-*****************************************/
 
 // Parse received CAN messages
 void BMS::parseCANMessage(const twai_message_t &frame) {
