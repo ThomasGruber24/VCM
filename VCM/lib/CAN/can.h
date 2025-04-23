@@ -20,8 +20,8 @@ public:
 private:
     static const int TASK_STACK_SIZE = 4096;
     static const int TASK_PRIORITY = 5;
-    static const int CAN_TX = 21;
-    static const int CAN_RX	= 47;
+    static const int CAN_TX = 47;
+    static const int CAN_RX	= 21;
     // static SemaphoreHandle_t serialMutex;
     
     // CanFrame is a CAN data struct defined by included library

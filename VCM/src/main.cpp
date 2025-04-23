@@ -43,7 +43,6 @@ void setup() {
 
     canQueue = xQueueCreate(10, sizeof(CanFrame));
     // dashQueue = xQueueCreate(5, sizeof(DashMessage));
-    // uartQueue = xQueueCreate(5, sizeof(DashMessage));
     if (canQueue == NULL) {
         Serial.println("Failed to create CAN queue!");
         return;

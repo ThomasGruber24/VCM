@@ -3,7 +3,7 @@
 #include <URTouch.h>
 #include <math.h>
 
-// SoftwareSerial mySerial(10, 11); // RX, TX
+SoftwareSerial mySerial(10, 11); // RX, TX
 
 UTFT myGLCD(SSD1289, 38, 39, 40, 41);
 URTouch myTouch(6, 5, 4, 3, 2);
@@ -51,15 +51,15 @@ void setup() {
   drawHomeScreen();
   currentPage = '0';
   selectedUnit = '0';
-  Serial.begin(38400); // Initialize serial communication
-  // mySerial.begin(9600); // Initialize software serial
+  Serial.begin(115200); // Initialize serial communication
+  mySerial.begin(9600); // Initialize software serial
 }
 
 void loop() {
   // Check if data is available to read
-  if (Serial.available() > 0) {
+  if (mySerial.available() > 0) {
     // Read the incoming byte
-    char incomingByte = Serial.read();
+    char incomingByte = mySerial.read();
 
     // Check if message buffer is not full
     if (messageIndex < MAX_MESSAGE_LENGTH - 1) {

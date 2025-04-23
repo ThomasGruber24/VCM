@@ -2,6 +2,11 @@
 
 SemaphoreHandle_t Dashboard::serialMutex = NULL;
 
+// Define the hardware serial port and pins
+HardwareSerial SerialPort(1); // Use Serial1 (or another available hardware serial port)
+// #define TX_PIN 19             // Replace with your desired TX pin
+// #define RX_PIN 20             // Replace with your desired RX pin
+
 Dashboard::Dashboard() : taskHandle(NULL) {}
 
 Dashboard::~Dashboard() {
@@ -11,15 +16,15 @@ Dashboard::~Dashboard() {
 }
 
 void Dashboard::initUart() {
-    // Initialize UART0 (default Serial)
-    Serial.begin(BAUD_RATE);
-    Serial.println("Serial Initialized");
-    delay(100); // Short delay to ensure serial is ready
+    // Initialize UART on specified TX and RX pins
+    SerialPort.begin(BAUD_RATE, SERIAL_8N1, RX_PIN, TX_PIN);
+    SerialPort.println("Serial Initialized");
+    delay(100); // Short stopping delay to ensure serial is ready
 
     if (serialMutex == NULL) {
         serialMutex = xSemaphoreCreateMutex();
         if (serialMutex == NULL) {
-            Serial.println("Failed to create serial mutex");
+            SerialPort.println("Failed to create serial mutex");
         }
     }
 }
@@ -40,8 +45,7 @@ void Dashboard::taskFunction(void *pvParameters) {
     
     while (true) {
         if (xSemaphoreTake(serialMutex, portMAX_DELAY) == pdTRUE) {
-            Serial.write("Dashboard Task Running\n", 23);
-            // Serial.flush();
+            SerialPort.write("<60,60>\0", 8);
             // Release the mutex after printing
             xSemaphoreGive(serialMutex);
         }
