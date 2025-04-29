@@ -30,6 +30,7 @@ void Dashboard::initUart() {
 }
 
 void Dashboard::startTask() {
+    pinMode(4, INPUT); // Set GPIO 43 as input for the potentiometer (speed pedal)
     xTaskCreate(
         taskFunction,       // Task function
         "Dashboard Task",   // Task name
@@ -45,7 +46,23 @@ void Dashboard::taskFunction(void *pvParameters) {
     
     while (true) {
         if (xSemaphoreTake(serialMutex, portMAX_DELAY) == pdTRUE) {
-            SerialPort.write("<60,60>\0", 8);
+            int potValue = analogRead(4); // Read the potentiometer value from GPIO 43(speed pedal)
+            potValue = map(potValue, 0, 4095, 0, 100); // Map the value to a percentage (0-100%)
+            // potValue = map(potValue, 0, 4095, 120, 0); // Map the value so 63% is 0mph and 58% is 120mph
+            potValue = abs(20*(potValue - 61));
+            // char buffer[16];
+            // snprintf(buffer, sizeof(buffer), "<%d,60>\0", potValue); // Format the string with the potentiometer value
+            // Serial.println(potValue); // Print the formatted string to Serial Monitor
+            // SerialPort.write(buffer, strlen(buffer)); // Send the formatted string over Serial
+            int batteryCharge = 75; // Replace with actual battery charge value
+            // int speed = 60; // Replace with actual speed value
+            
+            SerialPort.print("<");
+            SerialPort.print(batteryCharge); // Replace with actual battery charge value
+            SerialPort.print(",");
+            SerialPort.print(potValue); // Replace with actual speed value
+            SerialPort.print(">\0"); // Send the formatted string over Serial
+            SerialPort.flush(); // Ensure all data is sent
             // Release the mutex after printing
             xSemaphoreGive(serialMutex);
         }
