@@ -1,7 +1,15 @@
 import serial
 import time
 
-def receive_data(ser):
+
+def receive_data(ser) -> str:
+    '''
+    Reads data from the serial port and returns it as a string.
+    Args:   
+        ser (serial.Serial): The serial port object.
+    Returns:
+        str: The data received from the serial port.
+    '''
     try: 
         # Read data from serial port
         data = ser.readline().decode('utf-8')
@@ -12,6 +20,12 @@ def receive_data(ser):
         return "Error"
 
 def send_data(ser, data):
+    '''
+    Sends data to the serial port.
+    Args:
+        ser (serial.Serial): The Serial Port object.
+        data (str): The data to be sent.
+    '''
     # Send data
     ser.write(data.encode())
     print("Sent:", data)
@@ -28,7 +42,7 @@ try:
         for speed in range(121):
             # Create data string
             data = f"<{battery},{speed}>"
-            # print("Received:", receive_data(ser))
+            print("Received:", receive_data(ser))
             # print("Received:", receive_data(ser))
 
             # Send data

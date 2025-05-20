@@ -33,7 +33,7 @@ void Can::startTask() {
  * @param pvParameters: Task parameters
  * @return None
  ******************************************/
-void Can::taskFunction(void *pvParameters) {
+void Can::taskFunction(void *pvParameters){
     Can *can = static_cast<Can*>(pvParameters);  // Convert void* to Can*
     can->canInit();
 
