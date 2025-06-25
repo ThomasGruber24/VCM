@@ -23,7 +23,6 @@ lv_obj_t * ui_LabeL_PM2 = NULL;
 lv_obj_t * ui_Label_Temp2 = NULL;
 lv_obj_t * ui_Label_Celsius2 = NULL;
 lv_obj_t * ui_Group_Footer = NULL;
-lv_obj_t * ui_RPM_Background = NULL;
 lv_obj_t * ui_Image_Battery_icon = NULL;
 lv_obj_t * ui_Label_Battery_Number = NULL;
 lv_obj_t * ui_Label_Battery_Percent = NULL;
@@ -33,7 +32,6 @@ lv_obj_t * ui_Speed_Number_1 = NULL;
 lv_obj_t * ui_Menu = NULL;
 lv_obj_t * ui_BTN_Settings = NULL;
 lv_obj_t * ui_Label_kmh1 = NULL;
-lv_obj_t * ui_Status_Panel = NULL;
 lv_obj_t * ui_Gear = NULL;
 lv_obj_t * ui_Lap = NULL;
 lv_obj_t * ui_Last_Lap = NULL;
@@ -58,26 +56,6 @@ lv_obj_t * ui_Message_Warning = NULL;
 lv_obj_t * ui_Message_Error = NULL;
 lv_obj_t * ui_Message = NULL;
 // event funtions
-void ui_event_Slider_Battery(lv_event_t * e)
-{
-    lv_event_code_t event_code = lv_event_get_code(e);
-    lv_obj_t * target = lv_event_get_target(e);
-
-    if(event_code == LV_EVENT_VALUE_CHANGED) {
-        _ui_slider_set_text_value(ui_Label_Battery_Number, target, "", "");
-    }
-}
-
-void ui_event_Slider_Speed(lv_event_t * e)
-{
-    lv_event_code_t event_code = lv_event_get_code(e);
-    lv_obj_t * target = lv_event_get_target(e);
-
-    if(event_code == LV_EVENT_VALUE_CHANGED) {
-        _ui_slider_set_text_value(ui_Speed_Number_2, target, "", "");
-        _ui_slider_set_text_value(ui_Speed_Number_1, target, "", "");
-    }
-}
 
 // build funtions
 
@@ -93,7 +71,7 @@ void ui_Home_screen_init(void)
     lv_obj_set_style_pad_bottom(ui_Home, 13, LV_PART_MAIN | LV_STATE_DEFAULT);
 
     ui_BG1 = lv_img_create(ui_Home);
-    lv_img_set_src(ui_BG1, &ui_img_ebike_bg_png);
+    lv_img_set_src(ui_BG1, &ui_img_comb_background_png);
     lv_obj_set_width(ui_BG1, LV_SIZE_CONTENT);   /// 1
     lv_obj_set_height(ui_BG1, LV_SIZE_CONTENT);    /// 1
     lv_obj_set_align(ui_BG1, LV_ALIGN_CENTER);
@@ -121,6 +99,10 @@ void ui_Home_screen_init(void)
     lv_obj_set_x(ui_Slider_Battery, -245);
     lv_obj_set_y(ui_Slider_Battery, 2);
     lv_obj_set_align(ui_Slider_Battery, LV_ALIGN_CENTER);
+    lv_obj_clear_flag(ui_Slider_Battery,
+                      LV_OBJ_FLAG_CLICKABLE | LV_OBJ_FLAG_PRESS_LOCK | LV_OBJ_FLAG_CLICK_FOCUSABLE | LV_OBJ_FLAG_GESTURE_BUBBLE |
+                      LV_OBJ_FLAG_SNAPPABLE | LV_OBJ_FLAG_SCROLLABLE | LV_OBJ_FLAG_SCROLL_ELASTIC | LV_OBJ_FLAG_SCROLL_MOMENTUM |
+                      LV_OBJ_FLAG_SCROLL_CHAIN);     /// Flags
     lv_obj_set_style_bg_color(ui_Slider_Battery, lv_color_hex(0xFFFFFF), LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_bg_opa(ui_Slider_Battery, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
 
@@ -141,6 +123,9 @@ void ui_Home_screen_init(void)
     lv_obj_set_x(ui_Slider_Speed, -167);
     lv_obj_set_y(ui_Slider_Speed, -2);
     lv_obj_set_align(ui_Slider_Speed, LV_ALIGN_CENTER);
+    lv_obj_clear_flag(ui_Slider_Speed, LV_OBJ_FLAG_CLICKABLE | LV_OBJ_FLAG_PRESS_LOCK | LV_OBJ_FLAG_CLICK_FOCUSABLE |
+                      LV_OBJ_FLAG_GESTURE_BUBBLE | LV_OBJ_FLAG_SNAPPABLE | LV_OBJ_FLAG_SCROLLABLE | LV_OBJ_FLAG_SCROLL_ELASTIC |
+                      LV_OBJ_FLAG_SCROLL_MOMENTUM | LV_OBJ_FLAG_SCROLL_CHAIN);     /// Flags
     lv_obj_set_style_bg_color(ui_Slider_Speed, lv_color_hex(0xFFFFFF), LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_bg_opa(ui_Slider_Speed, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
 
@@ -155,7 +140,9 @@ void ui_Home_screen_init(void)
     lv_obj_set_width(ui_Group_Battery_Percent, 179);
     lv_obj_set_height(ui_Group_Battery_Percent, 334);
     lv_obj_set_align(ui_Group_Battery_Percent, LV_ALIGN_LEFT_MID);
-    lv_obj_clear_flag(ui_Group_Battery_Percent, LV_OBJ_FLAG_CLICKABLE | LV_OBJ_FLAG_SCROLLABLE);      /// Flags
+    lv_obj_clear_flag(ui_Group_Battery_Percent,
+                      LV_OBJ_FLAG_CLICKABLE | LV_OBJ_FLAG_PRESS_LOCK | LV_OBJ_FLAG_CLICK_FOCUSABLE | LV_OBJ_FLAG_GESTURE_BUBBLE |
+                      LV_OBJ_FLAG_SNAPPABLE | LV_OBJ_FLAG_SCROLLABLE);     /// Flags
     lv_obj_set_style_bg_color(ui_Group_Battery_Percent, lv_color_hex(0xFFFFFF), LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_bg_opa(ui_Group_Battery_Percent, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
 
@@ -288,17 +275,6 @@ void ui_Home_screen_init(void)
     lv_obj_set_style_bg_color(ui_Group_Footer, lv_color_hex(0xFFFFFF), LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_bg_opa(ui_Group_Footer, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
 
-    ui_RPM_Background = lv_img_create(ui_Group_Footer);
-    lv_img_set_src(ui_RPM_Background, &ui_img_fhebackgroundrpm_png);
-    lv_obj_set_width(ui_RPM_Background, LV_SIZE_CONTENT);   /// 1
-    lv_obj_set_height(ui_RPM_Background, LV_SIZE_CONTENT);    /// 1
-    lv_obj_set_x(ui_RPM_Background, 199);
-    lv_obj_set_y(ui_RPM_Background, 1);
-    lv_obj_set_align(ui_RPM_Background, LV_ALIGN_CENTER);
-    lv_obj_add_flag(ui_RPM_Background, LV_OBJ_FLAG_ADV_HITTEST);     /// Flags
-    lv_obj_clear_flag(ui_RPM_Background, LV_OBJ_FLAG_SCROLLABLE);      /// Flags
-    lv_img_set_zoom(ui_RPM_Background, 260);
-
     ui_Image_Battery_icon = lv_img_create(ui_Group_Footer);
     lv_img_set_src(ui_Image_Battery_icon, &ui_img_icn_flash_png);
     lv_obj_set_width(ui_Image_Battery_icon, LV_SIZE_CONTENT);   /// 1
@@ -334,12 +310,15 @@ void ui_Home_screen_init(void)
 
     ui_Slider_RPM = lv_slider_create(ui_Home);
     lv_slider_set_range(ui_Slider_RPM, 0, 99);
-    lv_slider_set_value(ui_Slider_RPM, 60, LV_ANIM_OFF);
+    lv_slider_set_value(ui_Slider_RPM, 99, LV_ANIM_OFF);
     if(lv_slider_get_mode(ui_Slider_RPM) == LV_SLIDER_MODE_RANGE) lv_slider_set_left_value(ui_Slider_RPM, 0, LV_ANIM_OFF);
     lv_obj_set_width(ui_Slider_RPM, 362);
     lv_obj_set_height(ui_Slider_RPM, 45);
-    lv_obj_set_x(ui_Slider_RPM, 419);
-    lv_obj_set_y(ui_Slider_RPM, 399);
+    lv_obj_set_x(ui_Slider_RPM, 422);
+    lv_obj_set_y(ui_Slider_RPM, 396);
+    lv_obj_clear_flag(ui_Slider_RPM, LV_OBJ_FLAG_CLICKABLE | LV_OBJ_FLAG_PRESS_LOCK | LV_OBJ_FLAG_CLICK_FOCUSABLE |
+                      LV_OBJ_FLAG_GESTURE_BUBBLE | LV_OBJ_FLAG_SNAPPABLE | LV_OBJ_FLAG_SCROLLABLE | LV_OBJ_FLAG_SCROLL_ELASTIC |
+                      LV_OBJ_FLAG_SCROLL_MOMENTUM | LV_OBJ_FLAG_SCROLL_CHAIN);     /// Flags
     lv_obj_set_style_bg_color(ui_Slider_RPM, lv_color_hex(0xFFFFFF), LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_bg_opa(ui_Slider_RPM, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
 
@@ -373,6 +352,8 @@ void ui_Home_screen_init(void)
     lv_obj_set_style_text_opa(ui_Speed_Number_1, 255, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_text_align(ui_Speed_Number_1, LV_TEXT_ALIGN_CENTER, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_text_font(ui_Speed_Number_1, &ui_font_Number, LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_shadow_color(ui_Speed_Number_1, lv_color_hex(0x000000), LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_shadow_opa(ui_Speed_Number_1, 255, LV_PART_MAIN | LV_STATE_DEFAULT);
 
     ui_Menu = lv_img_create(ui_Home);
     lv_img_set_src(ui_Menu, &ui_img_settings_corner_png);
@@ -404,16 +385,6 @@ void ui_Home_screen_init(void)
     lv_obj_set_style_text_color(ui_Label_kmh1, lv_color_hex(0x94AEB4), LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_text_opa(ui_Label_kmh1, 255, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_text_font(ui_Label_kmh1, &ui_font_Medium, LV_PART_MAIN | LV_STATE_DEFAULT);
-
-    ui_Status_Panel = lv_img_create(ui_Home);
-    lv_img_set_src(ui_Status_Panel, &ui_img_status_panel_png);
-    lv_obj_set_width(ui_Status_Panel, LV_SIZE_CONTENT);   /// 1
-    lv_obj_set_height(ui_Status_Panel, LV_SIZE_CONTENT);    /// 1
-    lv_obj_set_x(ui_Status_Panel, 210);
-    lv_obj_set_y(ui_Status_Panel, -3);
-    lv_obj_set_align(ui_Status_Panel, LV_ALIGN_CENTER);
-    lv_obj_add_flag(ui_Status_Panel, LV_OBJ_FLAG_ADV_HITTEST);     /// Flags
-    lv_obj_clear_flag(ui_Status_Panel, LV_OBJ_FLAG_SCROLLABLE);      /// Flags
 
     ui_Gear = lv_label_create(ui_Home);
     lv_obj_set_width(ui_Gear, LV_SIZE_CONTENT);   /// 1
@@ -652,9 +623,6 @@ void ui_Home_screen_init(void)
     lv_obj_set_style_text_align(ui_Message, LV_TEXT_ALIGN_CENTER, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_text_font(ui_Message, &lv_font_montserrat_14, LV_PART_MAIN | LV_STATE_DEFAULT);
 
-    lv_obj_add_event_cb(ui_Slider_Battery, ui_event_Slider_Battery, LV_EVENT_ALL, NULL);
-    lv_obj_add_event_cb(ui_Slider_Speed, ui_event_Slider_Speed, LV_EVENT_ALL, NULL);
-
 }
 
 void ui_Home_screen_destroy(void)
@@ -680,7 +648,6 @@ void ui_Home_screen_destroy(void)
     ui_Label_Temp2 = NULL;
     ui_Label_Celsius2 = NULL;
     ui_Group_Footer = NULL;
-    ui_RPM_Background = NULL;
     ui_Image_Battery_icon = NULL;
     ui_Label_Battery_Number = NULL;
     ui_Label_Battery_Percent = NULL;
@@ -690,7 +657,6 @@ void ui_Home_screen_destroy(void)
     ui_Menu = NULL;
     ui_BTN_Settings = NULL;
     ui_Label_kmh1 = NULL;
-    ui_Status_Panel = NULL;
     ui_Gear = NULL;
     ui_Lap = NULL;
     ui_Last_Lap = NULL;

@@ -40,15 +40,13 @@ extern lv_anim_t * Knob_Animation(lv_obj_t * TargetObject, int delay);
 extern lv_obj_t * ui____initial_actions0;
 
 // IMAGES AND IMAGE SETS
-LV_IMG_DECLARE(ui_img_ebike_bg_png);    // assets/ebike_bg.png
+LV_IMG_DECLARE(ui_img_comb_background_png);    // assets/comb_background.png
 LV_IMG_DECLARE(ui_img_slider_battery_png);    // assets/slider_battery.png
 LV_IMG_DECLARE(ui_img_speed_slider_png);    // assets/speed_slider.png
-LV_IMG_DECLARE(ui_img_fhebackgroundrpm_png);    // assets/FHEbackgroundRPM.png
 LV_IMG_DECLARE(ui_img_icn_flash_png);    // assets/icn_flash.png
 LV_IMG_DECLARE(ui_img_fhecolorrpm_png);    // assets/FHEcolorRPM.png
 LV_IMG_DECLARE(ui_img_settings_corner_png);    // assets/settings_corner.png
 LV_IMG_DECLARE(ui_img_icn_settings_png);    // assets/icn_settings.png
-LV_IMG_DECLARE(ui_img_status_panel_png);    // assets/Status Panel.png
 LV_IMG_DECLARE(ui_img_canstatusb_png);    // assets/CANStatusB.png
 LV_IMG_DECLARE(ui_img_canstatusy_png);    // assets/CANStatusY.png
 LV_IMG_DECLARE(ui_img_canstatusr_png);    // assets/CANStatusR.png

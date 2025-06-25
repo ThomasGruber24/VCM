@@ -184,7 +184,7 @@
               {
                 "nid": -209006438,
                 "strtype": "IMAGE/Asset",
-                "strval": "assets/ebike_bg.png",
+                "strval": "assets/comb_background.png",
                 "InheritedType": 5
               },
               {
@@ -533,6 +533,24 @@
                 "InheritedType": 1
               },
               {
+                "nid": 110,
+                "strtype": "OBJECT/Clickable",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 130,
+                "strtype": "OBJECT/Press_lock",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 140,
+                "strtype": "OBJECT/Click_focusable",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
                 "nid": 1362331832,
                 "strtype": "SLIDER/Overflow_visible",
                 "strval": "False",
@@ -545,10 +563,46 @@
                 "InheritedType": 2
               },
               {
+                "nid": 210,
+                "strtype": "OBJECT/Gesture_bubble",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 220,
+                "strtype": "OBJECT/Snappable",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
                 "nid": 225,
                 "flags": 1048576,
                 "strtype": "OBJECT/Scrolling",
                 "InheritedType": 1
+              },
+              {
+                "nid": 230,
+                "strtype": "OBJECT/Scrollable",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 240,
+                "strtype": "OBJECT/Scroll_elastic",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 250,
+                "strtype": "OBJECT/Scroll_momentum",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 270,
+                "strtype": "OBJECT/Scroll_chain",
+                "strval": "False",
+                "InheritedType": 2
               },
               {
                 "nid": -462523452,
@@ -618,6 +672,7 @@
               },
               {
                 "nid": 1252645624,
+                "flags": 1048576,
                 "strtype": "SLIDER/Slider",
                 "InheritedType": 1
               },
@@ -809,77 +864,6 @@
                 "strtype": "SLIDER/Style_knob",
                 "strval": "lv.PART.KNOB, Rectangle, Pad",
                 "InheritedType": 11
-              },
-              {
-                "disabled": false,
-                "nid": -2057162526,
-                "strtype": "_event/EventHandler",
-                "strval": "VALUE_CHANGED",
-                "childs": [
-                  {
-                    "nid": 378312438,
-                    "strtype": "_custom/name",
-                    "strval": "Event3",
-                    "InheritedType": 10
-                  },
-                  {
-                    "nid": -1349006633,
-                    "strtype": "_custom/condition_C",
-                    "strval": "",
-                    "InheritedType": 10
-                  },
-                  {
-                    "nid": 393105454,
-                    "strtype": "_custom/condition_P",
-                    "strval": "",
-                    "InheritedType": 10
-                  },
-                  {
-                    "nid": 339769446,
-                    "strtype": "_event/action",
-                    "strval": "SET TEXT VALUE FROM SLIDER",
-                    "childs": [
-                      {
-                        "nid": 5033951,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Name",
-                        "strval": "SET TEXT VALUE FROM SLIDER",
-                        "InheritedType": 10
-                      },
-                      {
-                        "nid": -1857169613,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Call",
-                        "strval": "SetTextValueSlider( <{Target}>, event_struct.get_target(), \"<{Prefix}>\", \"<{Postfix}>\")",
-                        "InheritedType": 10
-                      },
-                      {
-                        "nid": 957778802,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/CallC",
-                        "strval": "_ui_slider_set_text_value( <{Target}>, target, \"<{Prefix}>\", \"<{Postfix}>\");",
-                        "InheritedType": 10
-                      },
-                      {
-                        "nid": -1397528384,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Target",
-                        "strval": "GUID35478863-994738S9821150",
-                        "InheritedType": 9
-                      },
-                      {
-                        "nid": -1695967265,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Prefix",
-                        "strval": "",
-                        "InheritedType": 10
-                      },
-                      {
-                        "nid": -1597151611,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Postfix",
-                        "strval": "",
-                        "InheritedType": 10
-                      }
-                    ],
-                    "InheritedType": 10
-                  }
-                ],
-                "InheritedType": 4
               }
             ],
             "saved_objtypeKey": "SLIDER",
@@ -953,6 +937,24 @@
                 "InheritedType": 1
               },
               {
+                "nid": 110,
+                "strtype": "OBJECT/Clickable",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 130,
+                "strtype": "OBJECT/Press_lock",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 140,
+                "strtype": "OBJECT/Click_focusable",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
                 "nid": -402298024,
                 "strtype": "SLIDER/Overflow_visible",
                 "strval": "False",
@@ -965,10 +967,45 @@
                 "InheritedType": 2
               },
               {
+                "nid": 210,
+                "strtype": "OBJECT/Gesture_bubble",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 220,
+                "strtype": "OBJECT/Snappable",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
                 "nid": 225,
-                "flags": 1048576,
                 "strtype": "OBJECT/Scrolling",
                 "InheritedType": 1
+              },
+              {
+                "nid": 230,
+                "strtype": "OBJECT/Scrollable",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 240,
+                "strtype": "OBJECT/Scroll_elastic",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 250,
+                "strtype": "OBJECT/Scroll_momentum",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 270,
+                "strtype": "OBJECT/Scroll_chain",
+                "strval": "False",
+                "InheritedType": 2
               },
               {
                 "nid": -2098839277,
@@ -1164,6 +1201,7 @@
                       },
                       {
                         "nid": 973593633,
+                        "flags": 1048576,
                         "strtype": "_style/Shadow",
                         "InheritedType": 1
                       },
@@ -1238,121 +1276,6 @@
                 "strtype": "SLIDER/Style_knob",
                 "strval": "lv.PART.KNOB, Rectangle, Pad",
                 "InheritedType": 11
-              },
-              {
-                "disabled": false,
-                "nid": 880841125,
-                "strtype": "_event/EventHandler",
-                "strval": "VALUE_CHANGED",
-                "childs": [
-                  {
-                    "nid": -45874073,
-                    "strtype": "_custom/name",
-                    "strval": "Event2",
-                    "InheritedType": 10
-                  },
-                  {
-                    "nid": 45358693,
-                    "strtype": "_custom/condition_C",
-                    "strval": "",
-                    "InheritedType": 10
-                  },
-                  {
-                    "nid": -1111880298,
-                    "strtype": "_custom/condition_P",
-                    "strval": "",
-                    "InheritedType": 10
-                  },
-                  {
-                    "nid": 908357749,
-                    "strtype": "_event/action",
-                    "strval": "SET TEXT VALUE FROM SLIDER",
-                    "childs": [
-                      {
-                        "nid": 2000462367,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Name",
-                        "strval": "SET TEXT VALUE FROM SLIDER",
-                        "InheritedType": 10
-                      },
-                      {
-                        "nid": -197668990,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Call",
-                        "strval": "SetTextValueSlider( <{Target}>, event_struct.get_target(), \"<{Prefix}>\", \"<{Postfix}>\")",
-                        "InheritedType": 10
-                      },
-                      {
-                        "nid": 462109391,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/CallC",
-                        "strval": "_ui_slider_set_text_value( <{Target}>, target, \"<{Prefix}>\", \"<{Postfix}>\");",
-                        "InheritedType": 10
-                      },
-                      {
-                        "nid": -266944704,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Target",
-                        "strval": "GUID70658507-991814S3581150",
-                        "InheritedType": 9
-                      },
-                      {
-                        "nid": 1205818769,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Prefix",
-                        "strval": "",
-                        "InheritedType": 10
-                      },
-                      {
-                        "nid": 363359717,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Postfix",
-                        "strval": "",
-                        "InheritedType": 10
-                      }
-                    ],
-                    "InheritedType": 10
-                  },
-                  {
-                    "nid": -1483514530,
-                    "strtype": "_event/action",
-                    "strval": "SET TEXT VALUE FROM SLIDER",
-                    "childs": [
-                      {
-                        "nid": 1971015349,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Name",
-                        "strval": "SET TEXT VALUE FROM SLIDER",
-                        "InheritedType": 10
-                      },
-                      {
-                        "nid": 1832654252,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Call",
-                        "strval": "SetTextValueSlider( <{Target}>, event_struct.get_target(), \"<{Prefix}>\", \"<{Postfix}>\")",
-                        "InheritedType": 10
-                      },
-                      {
-                        "nid": -996052146,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/CallC",
-                        "strval": "_ui_slider_set_text_value( <{Target}>, target, \"<{Prefix}>\", \"<{Postfix}>\");",
-                        "InheritedType": 10
-                      },
-                      {
-                        "nid": -1755023895,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Target",
-                        "strval": "GUID47696782-991311S2011150",
-                        "InheritedType": 9
-                      },
-                      {
-                        "nid": -1601865968,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Prefix",
-                        "strval": "",
-                        "InheritedType": 10
-                      },
-                      {
-                        "nid": 686709958,
-                        "strtype": "SET TEXT VALUE FROM SLIDER/Postfix",
-                        "strval": "",
-                        "InheritedType": 10
-                      }
-                    ],
-                    "InheritedType": 10
-                  }
-                ],
-                "InheritedType": 4
               }
             ],
             "saved_objtypeKey": "SLIDER"
@@ -2658,12 +2581,25 @@
               },
               {
                 "nid": 1183155174,
+                "flags": 1048576,
                 "strtype": "OBJECT/Flags",
                 "InheritedType": 1
               },
               {
                 "nid": -925914263,
                 "strtype": "OBJECT/Clickable",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 130,
+                "strtype": "OBJECT/Press_lock",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 140,
+                "strtype": "OBJECT/Click_focusable",
                 "strval": "False",
                 "InheritedType": 2
               },
@@ -2676,6 +2612,18 @@
               {
                 "nid": 855662307,
                 "strtype": "PANEL/Flex_in_new_track",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 210,
+                "strtype": "OBJECT/Gesture_bubble",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 220,
+                "strtype": "OBJECT/Snappable",
                 "strval": "False",
                 "InheritedType": 2
               },
@@ -2723,6 +2671,7 @@
               },
               {
                 "nid": 326719266,
+                "flags": 1048576,
                 "strtype": "OBJECT/States",
                 "InheritedType": 1
               },
@@ -4286,169 +4235,6 @@
             "deepid": 0,
             "children": [
               {
-                "guid": "GUID13245057-858748S1734170",
-                "deepid": 1560424864,
-                "dont_export": false,
-                "locked": false,
-                "properties": [
-                  {
-                    "nid": 10,
-                    "strtype": "OBJECT/Name",
-                    "strval": "RPM Background",
-                    "InheritedType": 10
-                  },
-                  {
-                    "nid": 20,
-                    "strtype": "OBJECT/Layout",
-                    "InheritedType": 1
-                  },
-                  {
-                    "Flow": 0,
-                    "Wrap": false,
-                    "Reversed": false,
-                    "MainAlignment": 0,
-                    "CrossAlignment": 0,
-                    "TrackAlignment": 0,
-                    "LayoutType": 0,
-                    "nid": 30,
-                    "strtype": "OBJECT/Layout_type",
-                    "strval": "No_layout",
-                    "InheritedType": 13
-                  },
-                  {
-                    "nid": 40,
-                    "strtype": "OBJECT/Transform",
-                    "InheritedType": 1
-                  },
-                  {
-                    "nid": 50,
-                    "flags": 17,
-                    "strtype": "OBJECT/Position",
-                    "intarray": [
-                      199,
-                      1
-                    ],
-                    "InheritedType": 7
-                  },
-                  {
-                    "nid": 60,
-                    "flags": 51,
-                    "strtype": "OBJECT/Size",
-                    "intarray": [
-                      1,
-                      1
-                    ],
-                    "InheritedType": 7
-                  },
-                  {
-                    "nid": 70,
-                    "strtype": "OBJECT/Align",
-                    "strval": "CENTER",
-                    "InheritedType": 3
-                  },
-                  {
-                    "nid": 90,
-                    "flags": 1048576,
-                    "strtype": "OBJECT/Flags",
-                    "InheritedType": 1
-                  },
-                  {
-                    "nid": 110,
-                    "strtype": "OBJECT/Clickable",
-                    "strval": "False",
-                    "InheritedType": 2
-                  },
-                  {
-                    "nid": 150,
-                    "strtype": "OBJECT/Adv_hittest",
-                    "strval": "True",
-                    "InheritedType": 2
-                  },
-                  {
-                    "nid": 225,
-                    "flags": 1048576,
-                    "strtype": "OBJECT/Scrolling",
-                    "InheritedType": 1
-                  },
-                  {
-                    "nid": 230,
-                    "strtype": "OBJECT/Scrollable",
-                    "strval": "False",
-                    "InheritedType": 2
-                  },
-                  {
-                    "nid": 300,
-                    "strtype": "OBJECT/Scrollbar_mode",
-                    "strval": "AUTO",
-                    "InheritedType": 3
-                  },
-                  {
-                    "nid": 310,
-                    "strtype": "OBJECT/Scroll_direction",
-                    "strval": "ALL",
-                    "InheritedType": 3
-                  },
-                  {
-                    "nid": 314,
-                    "strtype": "OBJECT/Scroll_snap_x",
-                    "strval": "NONE",
-                    "InheritedType": 3
-                  },
-                  {
-                    "nid": 315,
-                    "strtype": "OBJECT/Scroll_snap_y",
-                    "strval": "NONE",
-                    "InheritedType": 3
-                  },
-                  {
-                    "nid": 320,
-                    "flags": 1048576,
-                    "strtype": "OBJECT/States",
-                    "InheritedType": 1
-                  },
-                  {
-                    "nid": 1010,
-                    "strtype": "IMAGE/Image",
-                    "InheritedType": 1
-                  },
-                  {
-                    "nid": 1020,
-                    "strtype": "IMAGE/Asset",
-                    "strval": "assets/FHEbackgroundRPM.png",
-                    "InheritedType": 5
-                  },
-                  {
-                    "nid": 1030,
-                    "strtype": "IMAGE/Pivot",
-                    "intarray": [
-                      0,
-                      0
-                    ],
-                    "InheritedType": 7
-                  },
-                  {
-                    "nid": 1040,
-                    "strtype": "IMAGE/Rotation",
-                    "InheritedType": 6
-                  },
-                  {
-                    "nid": 1050,
-                    "strtype": "IMAGE/Scale",
-                    "integer": 260,
-                    "InheritedType": 6
-                  },
-                  {
-                    "part": "lv.PART.MAIN",
-                    "childs": [],
-                    "nid": 1060,
-                    "strtype": "IMAGE/Style_main",
-                    "strval": "lv.PART.MAIN, Rectangle, Image, Transform",
-                    "InheritedType": 11
-                  }
-                ],
-                "saved_objtypeKey": "IMAGE"
-              },
-              {
                 "guid": "GUID86491211-994276S4071150",
                 "deepid": 0,
                 "dont_export": false,
@@ -5423,8 +5209,8 @@
                 "flags": 17,
                 "strtype": "OBJECT/Position",
                 "intarray": [
-                  419,
-                  399
+                  422,
+                  396
                 ],
                 "InheritedType": 7
               },
@@ -5451,6 +5237,24 @@
                 "InheritedType": 1
               },
               {
+                "nid": 110,
+                "strtype": "OBJECT/Clickable",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 130,
+                "strtype": "OBJECT/Press_lock",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 140,
+                "strtype": "OBJECT/Click_focusable",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
                 "nid": -402298024,
                 "strtype": "SLIDER/Overflow_visible",
                 "strval": "False",
@@ -5463,10 +5267,46 @@
                 "InheritedType": 2
               },
               {
+                "nid": 210,
+                "strtype": "OBJECT/Gesture_bubble",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 220,
+                "strtype": "OBJECT/Snappable",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
                 "nid": 225,
                 "flags": 1048576,
                 "strtype": "OBJECT/Scrolling",
                 "InheritedType": 1
+              },
+              {
+                "nid": 230,
+                "strtype": "OBJECT/Scrollable",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 240,
+                "strtype": "OBJECT/Scroll_elastic",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 250,
+                "strtype": "OBJECT/Scroll_momentum",
+                "strval": "False",
+                "InheritedType": 2
+              },
+              {
+                "nid": 270,
+                "strtype": "OBJECT/Scroll_chain",
+                "strval": "False",
+                "InheritedType": 2
               },
               {
                 "nid": -2098839277,
@@ -5557,7 +5397,7 @@
               {
                 "nid": -417623257,
                 "strtype": "SLIDER/Value",
-                "integer": 60,
+                "integer": 99,
                 "InheritedType": 6
               },
               {
@@ -5933,7 +5773,6 @@
                     "childs": [
                       {
                         "nid": -729510163,
-                        "flags": 1048576,
                         "strtype": "_style/Text",
                         "InheritedType": 1
                       },
@@ -6217,11 +6056,13 @@
                       },
                       {
                         "nid": 1555261678,
+                        "flags": 1048576,
                         "strtype": "_style/Border",
                         "InheritedType": 1
                       },
                       {
                         "nid": -723646627,
+                        "flags": 1048576,
                         "strtype": "_style/Outline",
                         "InheritedType": 1
                       },
@@ -6229,6 +6070,17 @@
                         "nid": -417044382,
                         "strtype": "_style/Shadow",
                         "InheritedType": 1
+                      },
+                      {
+                        "nid": 10910,
+                        "strtype": "_style/Shadow_Color",
+                        "intarray": [
+                          0,
+                          0,
+                          0,
+                          255
+                        ],
+                        "InheritedType": 7
                       },
                       {
                         "nid": -407218310,
@@ -7005,170 +6857,6 @@
               }
             ],
             "saved_objtypeKey": "LABEL",
-            "tree_closed": true
-          },
-          {
-            "guid": "GUID74976873-858755S9894170",
-            "deepid": -130414534,
-            "dont_export": false,
-            "locked": false,
-            "properties": [
-              {
-                "nid": 10,
-                "strtype": "OBJECT/Name",
-                "strval": "Status Panel",
-                "InheritedType": 10
-              },
-              {
-                "nid": 20,
-                "strtype": "OBJECT/Layout",
-                "InheritedType": 1
-              },
-              {
-                "Flow": 0,
-                "Wrap": false,
-                "Reversed": false,
-                "MainAlignment": 0,
-                "CrossAlignment": 0,
-                "TrackAlignment": 0,
-                "LayoutType": 0,
-                "nid": 30,
-                "strtype": "OBJECT/Layout_type",
-                "strval": "No_layout",
-                "InheritedType": 13
-              },
-              {
-                "nid": 40,
-                "strtype": "OBJECT/Transform",
-                "InheritedType": 1
-              },
-              {
-                "nid": 50,
-                "flags": 17,
-                "strtype": "OBJECT/Position",
-                "intarray": [
-                  210,
-                  -3
-                ],
-                "InheritedType": 7
-              },
-              {
-                "nid": 60,
-                "flags": 51,
-                "strtype": "OBJECT/Size",
-                "intarray": [
-                  1,
-                  1
-                ],
-                "InheritedType": 7
-              },
-              {
-                "nid": 70,
-                "strtype": "OBJECT/Align",
-                "strval": "CENTER",
-                "InheritedType": 3
-              },
-              {
-                "nid": 90,
-                "flags": 1048576,
-                "strtype": "OBJECT/Flags",
-                "InheritedType": 1
-              },
-              {
-                "nid": 110,
-                "strtype": "OBJECT/Clickable",
-                "strval": "False",
-                "InheritedType": 2
-              },
-              {
-                "nid": 150,
-                "strtype": "OBJECT/Adv_hittest",
-                "strval": "True",
-                "InheritedType": 2
-              },
-              {
-                "nid": 225,
-                "flags": 1048576,
-                "strtype": "OBJECT/Scrolling",
-                "InheritedType": 1
-              },
-              {
-                "nid": 230,
-                "strtype": "OBJECT/Scrollable",
-                "strval": "False",
-                "InheritedType": 2
-              },
-              {
-                "nid": 300,
-                "strtype": "OBJECT/Scrollbar_mode",
-                "strval": "AUTO",
-                "InheritedType": 3
-              },
-              {
-                "nid": 310,
-                "strtype": "OBJECT/Scroll_direction",
-                "strval": "ALL",
-                "InheritedType": 3
-              },
-              {
-                "nid": 314,
-                "strtype": "OBJECT/Scroll_snap_x",
-                "strval": "NONE",
-                "InheritedType": 3
-              },
-              {
-                "nid": 315,
-                "strtype": "OBJECT/Scroll_snap_y",
-                "strval": "NONE",
-                "InheritedType": 3
-              },
-              {
-                "nid": 320,
-                "flags": 1048576,
-                "strtype": "OBJECT/States",
-                "InheritedType": 1
-              },
-              {
-                "nid": 1010,
-                "strtype": "IMAGE/Image",
-                "InheritedType": 1
-              },
-              {
-                "nid": 1020,
-                "strtype": "IMAGE/Asset",
-                "strval": "assets/Status Panel.png",
-                "InheritedType": 5
-              },
-              {
-                "nid": 1030,
-                "strtype": "IMAGE/Pivot",
-                "intarray": [
-                  0,
-                  0
-                ],
-                "InheritedType": 7
-              },
-              {
-                "nid": 1040,
-                "strtype": "IMAGE/Rotation",
-                "InheritedType": 6
-              },
-              {
-                "nid": 1050,
-                "strtype": "IMAGE/Scale",
-                "integer": 256,
-                "InheritedType": 6
-              },
-              {
-                "part": "lv.PART.MAIN",
-                "childs": [],
-                "nid": 1060,
-                "strtype": "IMAGE/Style_main",
-                "strval": "lv.PART.MAIN, Rectangle, Image, Transform",
-                "InheritedType": 11
-              }
-            ],
-            "saved_objtypeKey": "IMAGE",
             "tree_closed": true
           },
           {
@@ -13900,7 +13588,7 @@
     "uiExportFolderPath": "C:\\Users\\amsb9\\Documents\\GitHub\\vcu\\dashboardDisplay\\dashboardCanDisplay\\lib\\ui",
     "projectExportFolderPath": "",
     "custom_variable_prefix": "uic",
-    "backup_cnt": 406,
+    "backup_cnt": 482,
     "autosave_cnt": 0,
     "group_color_cnt": 2,
     "lvgl_version": "8.3.11",

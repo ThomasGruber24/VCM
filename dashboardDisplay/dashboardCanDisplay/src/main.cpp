@@ -1,8 +1,12 @@
+/******************************************
+ * ESP32 Display Panel - Dashboard Display
+ * 
+ * This code initializes the ESP32 Display Panel with LVGL and sets up a simple dashboard display.
+ * It simulates a car dashboard with speed, RPM, gear, battery, and lap count displays.
+ ******************************************/
 #include <Arduino.h>
 #include "twai_port.h"
 #include <esp_display_panel.hpp>
-#include <WiFi.h>
-#include <time.h>
 
 #include <lvgl.h>
 #include "lvgl_v8_port.h"
@@ -49,20 +53,6 @@ void setup()
         while (1); // Halt execution
     }
 
-    // Try to connect to Wi-Fi 10 times, with a 1 second delay between attempts
-    Serial.println("Connecting to Wi-Fi...");
-    WiFi.begin("Walking BCD", "Alexander");
-    int attempts = 0;
-    while (WiFi.status() != WL_CONNECTED && attempts < 10) {
-        delay(1000);
-        Serial.print(".");
-        attempts++;
-    }
-    
-    if(WiFi.status() == WL_CONNECTED) {
-        configTime(0, 0, "pool.ntp.org");
-    }
-
     #if LVGL_PORT_AVOID_TEARING_MODE
     auto lcd = board->getLCD();
     if (!lcd) {
@@ -79,7 +69,7 @@ void setup()
      * This feature will consume `bounce_buffer_size * bytes_per_pixel * 2` of SRAM memory.
      */
     if (lcd_bus->getBasicAttributes().type == ESP_PANEL_BUS_TYPE_RGB) {
-        static_cast<BusRGB *>(lcd_bus)->configRGB_BounceBufferSize(lcd->getFrameWidth() * 10);
+        static_cast<BusRGB *>(lcd_bus)->configRGB_BounceBufferSize(lcd->getFrameWidth() * 20);
     }
 #endif
 #endif
@@ -121,21 +111,6 @@ void setup()
     // lv_obj_set_style_text_font(label_3, &lv_font_montserrat_16, 0);
     // lv_obj_align_to(label_3, label_2, LV_ALIGN_OUT_BOTTOM_MID, 0, 10);
 
-    /**
-     * Try an example. Don't forget to uncomment header.
-     * See all the examples online: https://docs.lvgl.io/master/examples.html
-     * source codes: https://github.com/lvgl/lvgl/tree/e7f88efa5853128bf871dde335c0ca8da9eb7731/examples
-     */
-    //  lv_example_btn_1();
-
-    /**
-     * Or try out a demo.
-     * Don't forget to uncomment header and enable the demos in `lv_conf.h`. E.g. `LV_USE_DEMO_WIDGETS`
-     */
-    // lv_demo_widgets();
-    // lv_demo_benchmark();
-    // lv_demo_music();
-    // lv_demo_stress();
     init_ui();
     Serial.println("6");
     /* Release the mutex */
@@ -149,8 +124,8 @@ void loop()
     lv_timer_handler(); // Call the LVGL timer handler to process events and animations
     
     set_speed(current_speed); // Update the speed display with the current speed
-    set_battery(current_speed); // Update the battery display (for demonstration purposes, set to 100%)  
-    update_time(); // Update the time display
+    // set_battery(100-current_speed); // Update the battery display (for demonstration purposes, set to 100%)  
+    // update_time(); // Update the time display
     set_rpm(current_speed); // Update the RPM display (for demonstration purposes, RPM is 10 times the speed)  
     
     
@@ -159,7 +134,7 @@ void loop()
         if (current_speed < 99) {
             current_speed += 1;
         } else {
-            set_message("Maximum\nspeed reached", INFO);
+            // set_message("Maximum\nspeed reached", INFO);
             set_gear(GEAR_REVERSE); // Switch to neutral gear
             is_accelerating = false; // Switch to deceleration
         }
@@ -168,7 +143,7 @@ void loop()
         if (current_speed > 1) {
             current_speed -= 1;
         } else {
-            set_message("Minimum\nspeed reached", INFO);
+            // set_message("Minimum\nspeed reached", INFO);
             set_gear(GEAR_DRIVE); // Switch to drive gear
             lap_count++; // Increment lap count
             set_lap(lap_count); // Update lap display
@@ -176,6 +151,5 @@ void loop()
         }
     }
     
-    Serial.println("IDLE loop");
-    delay(100);
+    delay(5);
 }
