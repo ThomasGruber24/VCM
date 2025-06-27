@@ -14,6 +14,7 @@
 #include "esp_heap_caps.h"
 // #include "ui.h"
 #include "dash_controller.h"
+#include "twai_port.h"
 
 
 using namespace esp_panel::drivers;
@@ -121,35 +122,45 @@ void setup()
 
 void loop()
 {
+    lvgl_port_lock(-1); // Lock the LVGL mutex to ensure thread safety
     lv_timer_handler(); // Call the LVGL timer handler to process events and animations
-    
-    set_speed(current_speed); // Update the speed display with the current speed
+    lvgl_port_unlock(); // Unlock the LVGL mutex after processing
+
+    lvgl_port_lock(-1); // Lock the LVGL mutex again for CAN operations
+    can_receive(); // Call the CAN receive function to handle incoming messages
+    lvgl_port_unlock(); // Unlock the LVGL mutex after CAN operations
+
+    static int count = 0;
+    count++;
+    set_lap(count); // Update the lap count display
+
+    // set_speed(current_speed); // Update the speed display with the current speed
     // set_battery(100-current_speed); // Update the battery display (for demonstration purposes, set to 100%)  
     // update_time(); // Update the time display
-    set_rpm(current_speed); // Update the RPM display (for demonstration purposes, RPM is 10 times the speed)  
+    // set_rpm(current_speed); // Update the RPM display (for demonstration purposes, RPM is 10 times the speed)  
     
     
-    if (is_accelerating) {
-        // Simulate acceleration
-        if (current_speed < 99) {
-            current_speed += 1;
-        } else {
-            // set_message("Maximum\nspeed reached", INFO);
-            set_gear(GEAR_REVERSE); // Switch to neutral gear
-            is_accelerating = false; // Switch to deceleration
-        }
-    } else {
-        // Simulate deceleration
-        if (current_speed > 1) {
-            current_speed -= 1;
-        } else {
-            // set_message("Minimum\nspeed reached", INFO);
-            set_gear(GEAR_DRIVE); // Switch to drive gear
-            lap_count++; // Increment lap count
-            set_lap(lap_count); // Update lap display
-            is_accelerating = true; // Switch to acceleration
-        }
-    }
+    // if (is_accelerating) {
+    //     // Simulate acceleration
+    //     if (current_speed < 99) {
+    //         current_speed += 1;
+    //     } else {
+    //         // set_message("Maximum\nspeed reached", INFO);
+    //         set_gear(GEAR_REVERSE); // Switch to neutral gear
+    //         is_accelerating = false; // Switch to deceleration
+    //     }
+    // } else {
+    //     // Simulate deceleration
+    //     if (current_speed > 1) {
+    //         current_speed -= 1;
+    //     } else {
+    //         // set_message("Minimum\nspeed reached", INFO);
+    //         set_gear(GEAR_DRIVE); // Switch to drive gear
+    //         lap_count++; // Increment lap count
+    //         set_lap(lap_count); // Update lap display
+    //         is_accelerating = true; // Switch to acceleration
+    //     }
+    // }
     
-    delay(5);
+    delay(100);
 }

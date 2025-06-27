@@ -5,7 +5,7 @@
 
 #include <Arduino.h>
 #include "driver/twai.h"
-#include <ESP_IOExpander_Library.h>
+#include <esp_io_expander.hpp>
 
 // Pins used to connect to CAN bus transceiver:
 #define RX_PIN 19
@@ -31,6 +31,9 @@
 
 bool can_init();
 void can_transmit();
+void can_receive();
+// Function to handle received messages
+static void handle_rx_message(twai_message_t &message);
 
 
 
