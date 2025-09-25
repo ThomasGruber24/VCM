@@ -165,6 +165,14 @@ void parse_temperature_fault(const uint8_t *data) {
   }
 }
 
+/******************************************
+ * messageSorter
+ * @brief Sorts and processes received CAN messages based on their identifier.
+ * This function checks the identifier of the received message and processes it accordingly.
+ * It handles messages with identifier 0x412 by extracting RPM data and updating the dashboard.
+ * @param message The received CAN message to process.
+ * @note This function is called from handle_rx_message to process specific messages.
+ ******************************************/
 static void messageSorter(twai_message_t &message) {
   uint32_t combined = 0;
   switch (message.identifier) {
